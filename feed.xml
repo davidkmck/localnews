@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 28 Nov 2026 11:18:22 EST</lastBuildDate>
+      <lastBuildDate>Sat, 28 Nov 2026 17:17:38 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Brampton mayor seeking more seats on Peel Region Council]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/brampton-peel-regional-council-seats-9.7440052?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/a39ced92-0932-448f-bb31-0aeade2245e8,1795828172988/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Man in blazer and shirt sitting at desk with backdrop' width='620' height='349' title=''/><p>Brampton is asking the province for two additional seats on Peel Region Council, with Mayor Patrick Brown arguing that the city’s growing population is underrepresented.</p>]]></description>
+         <pubDate>Sat, 28 Nov 2026 15:20:54 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7440052</guid>
+         <dc:creator>Gabriela Silva Ponte</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[50 cabin-style homes could provide 'a pathway out of homelessness' in Durham Region]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/clarington-cabins-bowmanville-9.7439280?cmp=rss</link>
@@ -31,6 +42,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7440214</guid>
          <dc:creator>Sharif Hassan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Woman in her 70s in hospital after being struck by TTC streetcar near The Junction: police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/woman-struck-ttc-streetcar-9.7440358?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/6f372111-1714-416e-8baa-d8a78e6d61e6,1795904137744/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B' alt='A TTC streetcar and police vehicles in the street.' width='620' height='349' title='A woman in her 70s is in hospital with life-threatening injuries after being struck by a TTC streetcar, according to police, on November 28, 2026.'/><p>A woman in her 70s was hospitalized with life-threatening injuries after being struck by a TTC streetcar Saturday morning, according to Toronto police.</p>]]></description>
+         <pubDate>Sat, 28 Nov 2026 17:08:30 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7440358</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -195,27 +216,6 @@
          <pubDate>Thu, 26 Nov 2026 18:37:13 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7438052</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Ontario will soon require licence, registration, insurance for some e-bikes]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/ontario-ebike-sarkaria-restriction-9.7436932?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/da9f3897-707e-407e-ac00-f08ba2153577,1795714730840/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C4920%2C2767%29%3B' alt='A man rides on an e-bike with snow in the back.' width='620' height='349' title='Generic Montreal during Covid on 12 Feb 2021. See person with large knapsack on scooter or e-bike.'/><p>Some e-bike drivers will soon have to get a driver’s licence, vehicle registration and insurance to ride on Ontario's roads, Transportation Minister Prabmeet Sarkaria announced Wednesday.</p>]]></description>
-         <pubDate>Thu, 26 Nov 2026 12:41:32 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7436932</guid>
-         <dc:creator>Eleanor Yuneun Park</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[How to protect your pipes from costly winter damage]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/tips-preventing-frozen-pipes-9.7438215?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.3409419,1453158367000/full/max/0/default.jpg?im=Crop%2Crect%3D%2813%2C331%2C2356%2C1325%29%3B' alt='' width='620' height='349' title=''/><p>As temperatures start to dip below freezing, the city says now is the time for Toronto homeowners to take steps to prevent frozen pipes this winter.</p>]]></description>
-         <pubDate>Thu, 26 Nov 2026 20:35:13 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7438215</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
