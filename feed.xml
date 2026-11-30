@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sun, 29 Nov 2026 18:00:06 EST</lastBuildDate>
+      <lastBuildDate>Sun, 29 Nov 2026 20:00:08 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Toronto police, security units shut down event allegedly run by listed terrorist group: TPS]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/66bd0e1a-2381-46f4-823b-3a28d599d081,1795999093113/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Nighttime police cars in front of building.' width='620' height='349' title='Toronto police, supported by the RCMP and OPP, has shut down an event allegedly organized by listed terrorist group Masar Badil on Sunday, November 29, 2026.'/><p>Toronto police say an event allegedly organized by proscribed terrorist organization Masar Badil was shut down Sunday afternoon, with nearly 70 people in attendance.</p>]]></description>
+         <pubDate>Sun, 29 Nov 2026 17:38:59 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7441226</guid>
+         <dc:creator>Amy van den Berg</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[905-area leaders ask Queen's Park for $1.4B to boost struggling services]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/905-area-leaders-ask-queen-s-park-for-1-4b-to-boost-struggling-services-9.7439863?cmp=rss</link>
@@ -21,16 +32,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7439863</guid>
          <dc:creator>Isha Bhargava</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto police, security units shut down event allegedly run by listed terrorist group: TPS]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.5439802,1579897345000/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C714%2C401%29%3B' alt='' width='620' height='349' title='Toronto police were called to a property on Brunswick Ave., south of Dupont St. on Wedensday afternoon after contractors unearthed remains.'/><p>Toronto police say an event allegedly organized by proscribed terrorist organization Masar Badil was shut down Sunday afternoon.</p>]]></description>
-         <pubDate>Sun, 29 Nov 2026 17:38:59 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7441226</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -203,7 +204,7 @@ But as CBC's Kate McGillivray explains, even if the country recognizes there's a
       <item>
          <title><![CDATA[The future of the notwithstanding clause is now up to political leaders]]></title>
          <link>https://www.cbc.ca/news/politics/supreme-court-notwithstanding-bill21-analysis-9.7439500?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/cdc05f65-bbc4-4268-bf45-250b29999a03,1795816649826/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C521%2C6582%2C3702%29%3B' alt='A large grey building is reflected in a puddle.' width='620' height='349' title='The Supreme Court of Canada Building in seen in Ottawa, on Friday, Nov. 27, 2026. THE CANADIAN PRESS/Justin Tang'/><p>The task of governing the use of the notwithstanding clause has been left to the players in the political arena. If invoking the clause is to become politically difficult again, it will be up to political actors.</p>]]></description>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/cdc05f65-bbc4-4268-bf45-250b29999a03,1795998250081/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C521%2C6582%2C3702%29%3B' alt='A large grey building is reflected in a puddle.' width='620' height='349' title='The Supreme Court of Canada Building in seen in Ottawa, on Friday, Nov. 27, 2026. THE CANADIAN PRESS/Justin Tang'/><p>The task of governing the use of the notwithstanding clause has been left to the players in the political arena. If invoking the clause is to become politically difficult again, it will be up to political actors.</p>]]></description>
          <pubDate>Fri, 27 Nov 2026 17:05:42 EST</pubDate>
          <category>News/Politics</category>
          <guid isPermaLink="false">9.7439500</guid>
