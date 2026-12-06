@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 05 Dec 2026 17:37:53 EST</lastBuildDate>
+      <lastBuildDate>Sun, 06 Dec 2026 04:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Toronto Zoo projects $1M deficit as extreme weather takes toll on attendance]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-zoo-deficit-extreme-weather-9.7445175?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.6935000,1691864132000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C159%2C1440%2C810%29%3B' alt='Exterior shot of the Toronto Zoo welcome sign.' width='620' height='349' title='Exterior shot of the Toronto Zoo welcome sign.'/><p>The Toronto Zoo is projecting a $1-million operating deficit for 2026 after extreme weather and rising costs impacted early-year attendance and revenue. Despite these challenges, recent attendance has rebounded strongly, driven by new programs and a record-breaking November.</p>]]></description>
+         <pubDate>Sun, 06 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7445175</guid>
+         <dc:creator>Talia Ricci</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Toronto police shoot man carrying replica gun in North York: SIU]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/siu-investigation-toronto-police-shooting-9.7449544?cmp=rss</link>
@@ -208,17 +219,6 @@
          <pubDate>Fri, 04 Dec 2026 10:07:00 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7447924</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[GTA food bank, shelter struggle with rising price and demand for baby formula]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/baby-formula-demand-rising-cost-toronto-gta-9.7448495?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/60acaf91-2d01-4fda-bbaa-bff7dbb478c5,1763153667633/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C191%2C2048%2C1152%29%3B' alt='Store shelves with baby formula kept behind glass' width='620' height='349' title='Some baby formula is kept under lock and key at a downtown London, Ont. drugstore. '/><p>Some Toronto non-profits are speaking out on the rising demand and costs for baby formula, which they say has risen exponentially in recent years. According to Statistics Canada, the average cost of a 900-gram pack of infant formula in Ontario rose from $27.99 in October 2017 to $50.43 in October in 2026.</p>]]></description>
-         <pubDate>Fri, 04 Dec 2026 13:24:37 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7448495</guid>
-         <dc:creator>Arrthy Thayaparan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
