@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sun, 06 Dec 2026 17:45:46 EST</lastBuildDate>
+      <lastBuildDate>Mon, 07 Dec 2026 04:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Some Ontarians learned about nuclear plants from The Simpsons: Internal poll]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/ontario-nuclear-poll-simpsons-9.7447019?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/2ebd0e04-56b7-4352-94e3-19bead0385a4,1796328682869/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='An aerial view of Darlington Nuclear Generating Station with construction in the foreground.' width='620' height='349' title='An internal government poll obtained by CBC News shows Ontarians knew little about nuclear energy ahead of a major build-out planned by the provincial government, like the work shown here at Darlington Nuclear Generating Station, along Lake Ontario. Construction of the new small modular reactors facilities is underway.'/><p>Ontarians don't know much about nuclear technology — with many saying they learned about it from The Simpsons — and don't trust the Ford government to explain it to them, internal government polling obtained by CBC News shows. The research was done in 2024, just ahead of Ontario spending billions of dollars to expand and refurbish nuclear plants across the province.</p>]]></description>
+         <pubDate>Mon, 07 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7447019</guid>
+         <dc:creator>Shawn Jeffords</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Toronto Zoo projects $1M deficit as extreme weather takes toll on attendance]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/toronto-zoo-deficit-extreme-weather-9.7445175?cmp=rss</link>
@@ -206,17 +217,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7448250</guid>
          <dc:creator>Gabriela Silva Ponte</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Pickering woman charged after fatal Richmond Hill hit-and-run]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/woman-charged-fatal-richmond-hill-hit-and-run-9.7448581?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/a61a1f56-934a-4b43-ad0f-f5dea5886c71,1793268447845/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Police at pedestrian-vehicle crash scene' width='620' height='349' title='A man has died after being struck by a driver in a vehicle on the evening of Oct. 28, 2026 in Richmond Hill, said York police'/><p>A Pickering woman has been charged after failing to remain at the scene of a collision involving two vehicles that killed a 27-year-old man in Richmond Hill in October, police say.</p>]]></description>
-         <pubDate>Fri, 04 Dec 2026 14:30:48 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7448581</guid>
-         <dc:creator>Linus Mulherin</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
