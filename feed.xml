@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 08 Dec 2026 01:07:15 EST</lastBuildDate>
+      <lastBuildDate>Tue, 08 Dec 2026 15:47:16 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,13 +14,77 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[NDP flips Montreal seat, Liberals flip Brantford, Ont., in major upsets]]></title>
-         <link>https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/a3583a69-f892-4399-bdb4-98a2777584c9,1796711705268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C816%2C5712%2C3213%29%3B' alt='A woman wearing glasses smiles and hugs someone.' width='620' height='349' title='NDP candidate Nimâ Machouf hugs a supporter Monday night.'/><p></p>]]></description>
-         <pubDate>Mon, 07 Dec 2026 20:28:40 EST</pubDate>
-         <category>News/Politics</category>
-         <guid isPermaLink="false">9.7445608</guid>
-         <dc:type>livestory</dc:type>
+         <title><![CDATA[Mother of toddler killed in Richmond Hill daycare crash says she will never forgive driver]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/richmond-hill-daycare-crash-sentencing-hearing-9.7452822?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.7633540,1757853511000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1152%2C648%29%3B' alt='A toddler sits on a chair on a balcony.' width='620' height='349' title='A public memorial is being held to remember Liam Riazati, the toddler killed after a vehicle crashed into a daycare, and to demand accountability, said his family.'/><p>The mother of a toddler who was killed after a 70-year-old man crashed an SUV into a daycare north of Toronto last year said in a statement read out in court Tuesday that she will never forgive the driver for the “mistake."</p>]]></description>
+         <pubDate>Tue, 08 Dec 2026 13:56:50 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7452822</guid>
+         <dc:creator>Gabriela Silva Ponte</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Why community support workers are sounding the alarm about addiction at Toronto's Queen and Bathurst]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/overdose-drug-queen-bathurst-9.7442169?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/fb259608-be63-4961-8973-3548daaafc73,1796666216184/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C371%2C4183%2C2352%29%3B' alt='A man holds a glass pipe with one hand and uses a torch to light the pipe for his other hand.' width='620' height='349' title='A person lights up a glass pipe in the laneway behind the businesses at Queen and Bathurst, a hot spot of the city&apos;s drug and homelessness crisis. Outreach workers and businesses say it&apos;s escalated since the corner&apos;s supervised consumption site closed in 2025.'/><p>Outreach workers and businesses say drug and homelessness concerns at Queen and Bathurst have escalated since the corner's supervised consumption site closed. CBC News shadowed a team responding to overdoses and trying to ease the pain.</p>]]></description>
+         <pubDate>Tue, 08 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7442169</guid>
+         <dc:creator>Haydn Watters</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Man dead after wrong-way crash on Highway 401 near Pearson airport: OPP]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/401-wrong-way-collision-1-dead-9.7452191?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/f1a1e40f-88cb-45b0-a92c-6d57fc89d7d5,1796737698569/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Traffic, two cops in fluorescent yellow in distance on highway.' width='620' height='349' title='One person is dead after a car drove the wrong way in the westbound lanes of Highway 401 near Pearson airport on the morning of Tuesday, December 7, 2026, causing a multi-vehicle collision, Ontario Provincial Police (OPP) say.'/><p>One person is dead after a car drove the wrong way in the westbound lanes of Highway 401 near Pearson airport Tuesday morning, causing a multi-vehicle collision, Ontario Provincial Police say.</p>]]></description>
+         <pubDate>Tue, 08 Dec 2026 08:18:38 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7452191</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Bell begins restoring wireless service after customers in Ontario, Manitoba hit by outage]]></title>
+         <link>https://www.cbc.ca/news/business/bell-cell-service-outage-9.7452761?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/bb4a15db-e67c-432c-ab9b-7d4678806a23,1796754582825/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C341%2C5472%2C3078%29%3B' alt='hands with red painted fingernails type on a phone screen' width='620' height='349' title='A person types on a cellphone in Ottawa on, Dec. 15, 2025. Bell says some customers in Ontario and Manitoba are experiencing service outages, including cell service disruptions.'/><p>Thousands of Bell customers reported issues on Down Detector and social media, while Telus said some Telus, Koodo and Public Mobile customers were also affected by a "network outage" at Bell. Landlines and internet were not impacted and remain operational, according to Bell.</p>]]></description>
+         <pubDate>Tue, 08 Dec 2026 12:40:00 EST</pubDate>
+         <category>News/Business</category>
+         <guid isPermaLink="false">9.7452761</guid>
+         <dc:creator>Abby Hughes</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Police issue public warning after several stop signs stolen across Oshawa, Clarington]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/police-warn-stop-signs-stolen-oshawa-clarington-9.7452685?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.3753322,1473354697000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C23%2C498%2C280%29%3B' alt='' width='620' height='349' title=''/><p>Police are warning residents after at least seven stop signs were recently cut down and stolen from intersections in Durham Region.</p>]]></description>
+         <pubDate>Tue, 08 Dec 2026 12:51:47 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7452685</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Environment Canada forecasts a warmer-than-average winter across the country]]></title>
+         <link>https://www.cbc.ca/news/climate/eccc-2026-winter-forecast-9.7452878?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/f7726b0e-7c55-46db-8fa7-078cbf0e5abe,1796255423715/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C603%2C5791%2C3257%29%3B' alt='A runner enjoys a warm fall day at High Park, in Toronto, Ont., on Nov. 3, 2026. According to Environment Canada, temperatures reached 23 degrees.' width='620' height='349' title='A runner enjoys a warm fall day at High Park, in Toronto, Ont., on Nov. 3, 2026. According to Environment Canada, temperatures reached 23 degrees.'/><p>You may have heard that this year’s El Niño is being called “super,” “mega” or even “Godzilla” — and that it’s behind the unusually above-normal seasonal weather. Well, Environment and Climate Change Canada said the milder weather isn’t going anywhere soon.</p>]]></description>
+         <pubDate>Tue, 08 Dec 2026 14:23:30 EST</pubDate>
+         <category>News/Climate</category>
+         <guid isPermaLink="false">9.7452878</guid>
+         <dc:creator>Nicole Mortillaro</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Liberals keep hold on Scarborough North in federal byelection]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/liberals-scarborough-north-byelection-9.7452207?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/05ac4e38-f72d-4a89-b2af-0c221f2ed173,1796736140579/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Man speaking into a microphone in a conference hall' width='620' height='349' title='Liberal candidate James Li spoke with CBC&apos;s Dale Manucdoc after his projected win in Monday&apos;s byelection in Scarborough North, a riding where a shooting took place earlier in the evening. Toronto police said a man was shot and sustained injuries.'/><p>The Liberals have won the Toronto riding of Scarborough North, one of six byelections held Monday.</p>]]></description>
+         <pubDate>Tue, 08 Dec 2026 08:24:01 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7452207</guid>
+         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
@@ -45,12 +109,23 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Travel plans disrupted for some Via Rail passengers due to downed utility poles, infrastructure issues]]></title>
-         <link>https://www.cbc.ca/news/canada/ottawa/ottawa-toronto-travel-plans-via-rail-9.7451985?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.5714929,1599500140000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C310%2C6000%2C3375%29%3B' alt='' width='620' height='349' title='A sign at the Tremblay LRT station in Ottawa directs transit users to the nearby Via Rail station on Sept. 4, 2020.'/><p>Some Via Rail passengers had their travel plans upended Monday evening, after what the company described as downed utility poles and infrastructure issues.</p>]]></description>
+         <title><![CDATA[NDP flips Montreal seat, Liberals flip Brantford, Ont., in major upsets]]></title>
+         <link>https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/a3583a69-f892-4399-bdb4-98a2777584c9,1796711705268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C816%2C5712%2C3213%29%3B' alt='A woman wearing glasses smiles and hugs someone.' width='620' height='349' title='NDP candidate Nimâ Machouf hugs a supporter Monday night.'/><p></p>]]></description>
+         <pubDate>Mon, 07 Dec 2026 20:28:40 EST</pubDate>
+         <category>News/Politics</category>
+         <guid isPermaLink="false">9.7445608</guid>
+         <dc:type>livestory</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Via Rail travel disrupted Monday night by downed poles, wires in Belleville, Ont.]]></title>
+         <link>https://www.cbc.ca/news/canada/ottawa/ottawa-toronto-belleville-travel-plans-via-rail-9.7451985?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.5714929,1599500140000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C310%2C6000%2C3375%29%3B' alt='' width='620' height='349' title='A sign at the Tremblay LRT station in Ottawa directs transit users to the nearby Via Rail station on Sept. 4, 2020.'/><p>Some Via Rail passengers had their travel plans upended Monday evening by what the company described as downed utility poles and infrastructure issues. Tracks reopened early Tuesday.</p>]]></description>
          <pubDate>Mon, 07 Dec 2026 22:00:28 EST</pubDate>
          <category>News/Canada/Ottawa</category>
          <guid isPermaLink="false">9.7451985</guid>
+         <dc:creator>Jenna Legge</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -144,81 +219,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7447019</guid>
          <dc:creator>Shawn Jeffords</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Trading card shop break-in latest in series of GTA robberies where vehicles rammed into storefronts]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/card-shop-break-in-gta-9.7450872?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/c8776629-9354-41bc-89ef-f858ea028f97,1796667725564/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Plaza with storefront smashed in.' width='620' height='349' title='Trading card shop Rival Cards in Ajax, Ont., has been broken into again after a vehicle rammed into its storefront on the morning of Dec. 7, 2026, according to Durham police. It&apos;s the fourth time this year the location has been targeted, and follows similar break-ins at other Toronto-area trading card shops in recent weeks.'/><p>Rival Cards has been broken into again this year after a vehicle rammed into its storefront Monday morning, according to Durham police. It follows similar break-ins at other Toronto-area trading card shops in recent weeks.</p>]]></description>
-         <pubDate>Mon, 07 Dec 2026 10:50:22 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7450872</guid>
-         <dc:creator>Amy van den Berg, Alina Snisarenko</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan]]></title>
-         <link>https://www.cbc.ca/news/politics/byelections-quebec-saskatchewan-ontario-9.7450269?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/671866a7-a4ca-4f35-9c75-b3501d525658,1796584485048/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C293%2C5070%2C2851%29%3B' alt='Elections Canada signage is seen as voters arrive at a polling station in Halifax on Monday, April 28, 2025' width='620' height='349' title='Elections Canada signage is seen as voters arrive at a polling station in Halifax on Monday, April 28, 2025. THE CANADIAN PRESS/Darren Calabrese'/><p>Voters in six ridings in Ontario, Quebec and Saskatchewan are heading to the polls to choose new MPs — byelections that could show how broad Prime Minister Mark Carney's electoral appeal is and test Conservative Leader Pierre Poilievre's political future.</p>]]></description>
-         <pubDate>Mon, 07 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Politics</category>
-         <guid isPermaLink="false">9.7450269</guid>
-         <dc:creator>Benjamin Lopez Steven</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto Zoo projects $1M deficit as extreme weather takes toll on attendance]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-zoo-deficit-extreme-weather-9.7445175?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.6935000,1691864132000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C159%2C1440%2C810%29%3B' alt='Exterior shot of the Toronto Zoo welcome sign.' width='620' height='349' title='Exterior shot of the Toronto Zoo welcome sign.'/><p>The Toronto Zoo is projecting a $1-million operating deficit for 2026 after extreme weather and rising costs impacted early-year attendance and revenue. Despite these challenges, recent attendance has rebounded strongly, driven by new programs and a record-breaking November.</p>]]></description>
-         <pubDate>Sun, 06 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7445175</guid>
-         <dc:creator>Talia Ricci</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Hockey Canada names 13 first-round NHL draft picks to world junior roster for Alberta tourney]]></title>
-         <link>https://www.cbc.ca/sports/hockey/canada-world-juniors-roster-2027-edmonton-red-deer-9.7450992?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/75757fe0-1aba-4963-9999-dbecaf6ed733,1796663263417/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B' alt='Canada forward Cole Reschny reacts after scoring a third-period goal in the world junior hockey semifinals against Czechia in St. Paul, Minnesota on January 4, 2026.' width='620' height='349' title='Forward Cole Reschny of Macklin, Sask., is among eight returning players to a Canadian squad that grabbed a bronze medal at last year&apos;s world juniors in St. Paul, Minn. The Calgary Flames drafted him 18th overall in 2025.'/><p>Hockey Canada named 22 players to its team for the world junior hockey championship in Alberta on Monday. Canada opens the 10-team tournament Dec. 26 against Switzerland.</p>]]></description>
-         <pubDate>Mon, 07 Dec 2026 11:31:36 EST</pubDate>
-         <category>Sports/Hockey</category>
-         <guid isPermaLink="false">9.7450992</guid>
-         <dc:creator>Donna Spencer</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Cellphone retailers fail university researchers' secret shopper test — again]]></title>
-         <link>https://www.cbc.ca/news/gopublic/cellphone-contract-details-fees-9.7447190?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/20dcff75-41fa-4460-a675-21bad99eb22a,1796343475688/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C6941%2C3904%29%3B' alt='Man in beige coat, standing outside' width='620' height='349' title='Law student Adam Alana spoke with Go Public about his research on cellphone shopping'/><p>Out of 96 secret shopper visits to cellphone stores and kiosks, only one handed over a blank contract when asked. Most sales reps scribbled terms on sticky notes and scraps of paper. Some sales agents also exposed other customers' private information.</p>]]></description>
-         <pubDate>Mon, 07 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Go Public</category>
-         <guid isPermaLink="false">9.7447190</guid>
-         <dc:creator>Erica Johnson, Ana Komnenic</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[All signs point to Bank of Canada raising interest rates this week]]></title>
-         <link>https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/229b304b-7265-4166-9076-169147182461,1793211726274/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B' alt='A person in a dark suit, tie, and glasses speaks in front of a blue background with a microphone and a red lapel pin.' width='620' height='349' title='Bank of Canada Governor Tiff Macklem responds to a question during a news conference in Ottawa, Wednesday, Oct. 28, 2026. THE CANADIAN PRESS/Adrian Wyld'/><p></p>]]></description>
-         <pubDate>Wed, 29 Oct 2025 10:14:46 EDT</pubDate>
-         <category>News/Business</category>
-         <guid isPermaLink="false">9.6958182</guid>
-         <dc:type>contentpackage</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto conservation authority urges residents to avoid riverbanks, shorelines ahead of rainy weather]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-conservation-authority-water-safety-rain-weather-system-9.7450328?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.6479940,1688239732000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C138%2C5116%2C2877%29%3B' alt='Commuters walk through downtown Toronto during a rainstorm on Jun. 6, 2022. ' width='620' height='349' title='Commuters walk through downtown Toronto during a rainstorm on Jun. 6, 2022. Environment Canada issued a Special Weather Statement with up to 50mm of rain expected to fall in parts of the city.'/><p>Toronto and Region Conservation Authority is urging people to avoid riverbanks, shorelines and nearby trails as a weather system moves in that could bring up to 40 millimetres of rain in some areas by Monday.</p>]]></description>
-         <pubDate>Sun, 06 Dec 2026 15:12:34 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7450328</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
