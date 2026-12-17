@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 16 Dec 2026 19:31:44 EST</lastBuildDate>
+      <lastBuildDate>Thu, 17 Dec 2026 01:53:26 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Porter reaches deal with pilots, averting a holiday travel strike]]></title>
+         <link>https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/14ae7aa5-d44f-4dcd-97e1-41b4fb25fec9,1797477373780/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C123%2C4166%2C2343%29%3B' alt='White plane on tarmac with Porter on it' width='620' height='349' title='A Porter plane taxi&apos;s at the airport in Ottawa, Sunday, Mar 30, 2025.'/><p>The union representing Porter Airlines pilots says they have struck a deal with the carrier, averting a strike less than a day before the deadline at the height of the holiday travel period.</p>]]></description>
+         <pubDate>Wed, 16 Dec 2026 22:11:58 EST</pubDate>
+         <category>News/Canada</category>
+         <guid isPermaLink="false">9.7465034</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Ontario overdose deaths were declining. Their renewed rise coincides with consumption site closures: study]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/ontario-supervised-consumption-sites-closure-overdose-deaths-9.7464915?cmp=rss</link>
@@ -214,15 +224,6 @@
          <guid isPermaLink="false">9.7463184</guid>
          <dc:creator>Liam Casey</dc:creator>
          <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Crypto King's accused kidnappers: 5 takeaways from the trial]]></title>
-         <link>https://www.cbc.ca/player/play/9.7463154?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/022489d2-3d09-4578-80df-4d72858d3ea5,1797376257338/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='From left, Alfredo Paladino and Aiden Pleterski' width='620' height='349' title='From left, Alfredo Paladino and Aiden Pleterski'/><p>If you didn’t follow the trial of the accused kidnappers of the so-called "Crypto King" Aiden Pleterski, CBC’s Angelina King and Nicole Brockbank have you covered with the top five takeaways.</p>]]></description>
-         <pubDate>Tue, 15 Dec 2026 18:11:22 EST</pubDate>
-         <guid isPermaLink="false">9.7463154</guid>
-         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
