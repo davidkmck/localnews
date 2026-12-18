@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 17 Dec 2026 16:28:38 EST</lastBuildDate>
+      <lastBuildDate>Thu, 17 Dec 2026 21:44:34 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,14 +14,23 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[Man charged with arranging shootings in Project South denied bail again]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/man-charged-with-arranging-shootings-in-project-south-denied-bail-again-9.7466044?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/fd87d7ac-d60f-4616-8c81-bfa193b4490b,1772827738138/full/max/0/default.jpg?im=Crop%2Crect%3D%2811%2C10%2C1761%2C990%29%3B' alt='Still from security footage showing a shooting at a house.' width='620' height='349' title='York Regional Police say this Sept. 2025 shooting at a house in Vaughan, Ont.,  is connected to the Project South investigation.'/><p>A Richmond Hill, Ont., man who is accused of arranging several shootings connected with the Project South corruption probe was denied bail again Thursday in Superior Court in Toronto.</p>]]></description>
-         <pubDate>Thu, 17 Dec 2026 15:05:28 EST</pubDate>
+         <title><![CDATA[Women's shelter workers' strike nears 7 months as calls continue for cost-of-living wage]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/social-workers-rally-bargain-9.7466803?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/3be12c58-3928-480a-a973-c1748ea12741,1797555913406/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A blue and white sign is held in front of a crowd wearing winter coats.' width='620' height='349' title=''/><p>Nearly 7 months into a strike, social workers and Ontario Public Service Employees Union members gathered Thursday around women's shelters, saying the situation they are in isn’t “sustainable at all.”</p>]]></description>
+         <pubDate>Thu, 17 Dec 2026 21:44:34 EST</pubDate>
          <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7466044</guid>
-         <dc:creator>Nicole Brockbank</dc:creator>
+         <guid isPermaLink="false">9.7466803</guid>
+         <dc:creator>Eleanor Yuneun Park</dc:creator>
          <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[What will Toronto's housing market look like in 2027? Experts weigh in]]></title>
+         <link>https://www.cbc.ca/player/play/9.7466705?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/d484e5fa-373d-4a93-9fa7-34ce9b0c342f,1777985204474/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C285%2C5472%2C3078%29%3B' alt='Image of Toronto detached homes on a spring day, taken from the street.' width='620' height='349' title='Homes in Toronto’s Beaches neighbourhood sport flags as part of the ‘elbows up’ anti-U.S. tariff sentiment, on May 12, 2025.'/><p>As 2026 comes to a close, Toronto and the GTA saw another year of falling prices and fewer sales in the real estate market. So, where do experts think 2027 is headed? CBC’s Talia Ricci finds out and also tells us how affordability plays a role.</p>]]></description>
+         <pubDate>Thu, 17 Dec 2026 19:00:31 EST</pubDate>
+         <guid isPermaLink="false">9.7466705</guid>
+         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
@@ -32,6 +41,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7466282</guid>
          <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Man charged with arranging shootings in Project South denied bail again]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/man-charged-with-arranging-shootings-in-project-south-denied-bail-again-9.7466044?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/fd87d7ac-d60f-4616-8c81-bfa193b4490b,1772827738138/full/max/0/default.jpg?im=Crop%2Crect%3D%2811%2C10%2C1761%2C990%29%3B' alt='Still from security footage showing a shooting at a house.' width='620' height='349' title='York Regional Police say this Sept. 2025 shooting at a house in Vaughan, Ont.,  is connected to the Project South investigation.'/><p>A Richmond Hill, Ont., man who is accused of arranging several shootings connected with the Project South corruption probe was denied bail again Thursday in Superior Court in Toronto.</p>]]></description>
+         <pubDate>Thu, 17 Dec 2026 15:05:28 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7466044</guid>
+         <dc:creator>Nicole Brockbank</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -47,6 +67,17 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
+         <title><![CDATA[Liberals' lawful access bill receives royal assent, but its troubles aren't over]]></title>
+         <link>https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/abe0a66c-3b55-4f0b-8a90-2331a6e5a4a7,1797537002923/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C202%2C5472%2C3078%29%3B' alt='Sean Kilpatrick' width='620' height='349' title='A person types on a cellphone in Ottawa on, Dec. 15, 2025. THE CANADIAN PRESS/'/><p>After a year-and-a-half of heated debate and rewrites, the Liberal government's bill giving police and spies easier access to Canadians' information during investigations is now law.</p>]]></description>
+         <pubDate>Thu, 17 Dec 2026 16:20:55 EST</pubDate>
+         <category>News/Politics</category>
+         <guid isPermaLink="false">9.7466004</guid>
+         <dc:creator>Catharine Tunney</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
          <title><![CDATA[Don Valley Parkway on-ramp to close for construction until early 2028]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/don-valley-parkway-on-ramp-construction-closure-9.7465849?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/5b47bb39-aaa4-44a5-bb62-cd2f7e7f389d,1759854707141/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C320%2C6153%2C3461%29%3B' alt='Cars drive on the Don Valley Parkway, in Toronto, on May 6, 2022. ' width='620' height='349' title='Cars drive on the Don Valley Parkway, in Toronto, on May 6, 2022. Gas prices are expected to continue to rise across Ontario.'/><p>Construction on the northbound on-ramp connecting Eastern Avenue to the Don Valley Parkway is set to begin on Jan. 4, 2027, and is expected to last about a year, the city said Thursday.</p>]]></description>
@@ -58,7 +89,7 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Man dies 10 days after Ajax, Ont. arrest involving police taser use, SIU investigating]]></title>
+         <title><![CDATA[Man dies 10 days after Ajax arrest involving police Taser use, SIU investigating]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/siu-investigating-death-of-man-following-arrest-in-ajax-9.7466180?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/1.4558654,1779821904460/full/max/0/default.jpg?im=Crop%2Crect%3D%2861%2C25%2C460%2C258%29%3B' alt='SIU logo' width='620' height='349' title='The province&apos;s Special Investigations Unit (SIU) has invoked its mandate, following an arrest in the Town of Kingsville that resulted in police having to deploy a taser.'/><p>Ontario's police watchdog is investigating after a man died in hospital 10 days after being arrested by police east of Toronto.</p>]]></description>
          <pubDate>Thu, 17 Dec 2026 15:33:58 EST</pubDate>
@@ -190,39 +221,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7464325</guid>
          <dc:creator>Alina Snisarenko</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Ford pushes Carney for stronger home invasion self-defence rules in letter]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/ford-carney-letter-self-defence-home-invasions-9.7463587?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/41b6b0c0-aa5f-4943-82a4-b74186633538,1797427521030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C148%2C5512%2C3100%29%3B' alt='doug ford' width='620' height='349' title='Ontario Premier Doug Ford has previously said he wouldn&apos;t hesitate to shoot a home invader and encouraged residents encountering one to &apos;fight back.&apos;'/><p>Ontario Premier Doug Ford is urging Prime Minister Mark Carney to amend the Criminal Code to provide stronger protections for residents who defend themselves using force during a home invasion.</p>]]></description>
-         <pubDate>Wed, 16 Dec 2026 09:16:41 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7463587</guid>
-         <dc:creator>Linus Mulherin</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[4 charged in GTA auto theft investigation after 40 vehicles recovered: Peel police]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/peel-police-arrest-auto-theft-network-9.7463852?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/0c5fbf01-a04e-4298-bb3c-b2ad684381f4,1797442846076/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A man in black outfit dangles out of a white car, after jumping into the vehicle head first.' width='620' height='349' title=''/><p>The four men face 158 charges combined, including trafficking property obtained by crime, robbery, and disguise with intent, with one man facing 53 motor vehicle theft charges alone, Peel police say.</p>]]></description>
-         <pubDate>Wed, 16 Dec 2026 13:21:24 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7463852</guid>
-         <dc:creator>Eleanor Yuneun Park</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA['Lake Ontario' is the 2026 Canadian Word of the Year after Trump tried to rename it]]></title>
-         <link>https://www.cbc.ca/news/canada/lake-ontario-word-of-the-year-9.7464369?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/4bfc5476-4f01-4d52-b22a-8e054acdff30,1797448960862/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5013%2C2819%29%3B' alt='A blue sign that says lake ontario now and always' width='620' height='349' title='A person takes a picture of the newly unveiled sign for Lake Ontario at Fifty Point Conservation Area in Grimsby, Ont., on Saturday, Aug. 29, 2026. T'/><p>Lake Ontario leapt into public consciousness in late August, after U.S. President Donald Trump signed an executive order to re-name it "Lake America" amid the trade war between the two countries.</p>]]></description>
-         <pubDate>Wed, 16 Dec 2026 15:37:38 EST</pubDate>
-         <category>News/Canada</category>
-         <guid isPermaLink="false">9.7464369</guid>
-         <dc:creator>Natalie Stechyson</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
