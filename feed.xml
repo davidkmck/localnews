@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Fri, 18 Dec 2026 10:07:35 EST</lastBuildDate>
+      <lastBuildDate>Fri, 18 Dec 2026 14:49:14 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Mandeep Lali out as TTC CEO, controversial contracts with British consultant scrapped]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/ttc-mandeep-lali-out-board-chair-9.7467514?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/9e327b90-536a-4dc0-b499-cb64284077f1,1797392850372/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C50%2C1616%2C909%29%3B' alt='TTC CEO Mandeep Lali attends the commission’s board meeting at Toronto City Hall on Dec. 15, 2026.' width='620' height='349' title='TTC CEO Mandeep Lali attends the commission’s board meeting at Toronto City Hall on Dec. 15, 2026.'/><p></p>]]></description>
+         <pubDate>Fri, 18 Dec 2026 14:42:49 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7467874</guid>
+         <dc:type>contentpackage</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Chow satisfied if Toronto mayoral legacy is permanent new revenue raising tools]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/olivia-chow-legacy-revenue-tools-9.7466247?cmp=rss</link>
@@ -21,6 +31,28 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7466247</guid>
          <dc:creator>Isaac Callan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Toronto '100% ready' for winter weather, despite mild start to season and a looming budget gap]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-winter-weather-preparation-budget-cost-save-9.7467288?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/5c469ce8-62d6-40ad-aa1a-f58583494d8f,1797609275684/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C538%2C5174%2C2910%29%3B' alt='Snow plow by a pile of snow.' width='620' height='349' title='The City of Toronto said it&apos;s getting ready for potential winter weather, despite a milder start to the season so far.'/><p>While Torontonians are still waiting for winter weather to make an appearance, the city has wasted no time in preparing for potential snow and storms. But planning coincides with the city's evaluation of cost-saving measures due to an expected $1.1-billion budget gap.</p>]]></description>
+         <pubDate>Fri, 18 Dec 2026 11:11:47 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7467288</guid>
+         <dc:creator>Arrthy Thayaparan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[3rd man sentenced to life in connection with Regent Park youth worker's homicide]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/third-man-sentenced-regent-park-youth-worker-homicide-9.7467422?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.6513440,1797616716576/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C149%2C2613%2C1469%29%3B' alt='Man mug shot.' width='620' height='349' title='Jabreel Elmi, 28, is wanted for the murder of Thane Murray in September 2021.'/><p>A third man was sentenced to life in prison in connection with the killing of a Regent Park youth worker in 2021, but one man remains on a most-wanted list in connection with the case.</p>]]></description>
+         <pubDate>Fri, 18 Dec 2026 12:35:25 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7467422</guid>
+         <dc:creator>Gabriela Silva Ponte</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -191,37 +223,6 @@
          <category>News/Business</category>
          <guid isPermaLink="false">9.7464941</guid>
          <dc:creator>Jeff Lagerquist</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Porter reaches deal with pilots, averting a holiday travel strike]]></title>
-         <link>https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/14ae7aa5-d44f-4dcd-97e1-41b4fb25fec9,1797477373780/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C123%2C4166%2C2343%29%3B' alt='White plane on tarmac with Porter on it' width='620' height='349' title='A Porter plane taxi&apos;s at the airport in Ottawa, Sunday, Mar 30, 2025.'/><p>The union representing Porter Airlines pilots says they have struck a deal with the carrier, averting a strike less than a day before the deadline at the height of the holiday travel period.</p>]]></description>
-         <pubDate>Wed, 16 Dec 2026 22:11:58 EST</pubDate>
-         <category>News/Canada</category>
-         <guid isPermaLink="false">9.7465034</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Ontario overdose deaths were declining. Their renewed rise coincides with consumption site closures: study]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/ontario-supervised-consumption-sites-closure-overdose-deaths-9.7464915?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/68a07615-8bc0-488d-950e-e38632fa6a16,1797389110326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C832%2C7992%2C4495%29%3B' alt='A view of The Neighbourhood Group Community Services building in Toronto on Thursday, July 31, 2025. THE CANADIAN PRESS/Chris Young' width='620' height='349' title='A view of The Neighbourhood Group Community Services building in Toronto on Thursday, July 31, 2025. THE CANADIAN PRESS/Chris Young'/><p>Opioid overdose deaths and emergency department visits had been on the decline in Ontario until the trend reversed in early 2025, coinciding with the closure of numerous supervised consumption sites, according to a new study by the Ontario Drug Policy Research Network.</p>]]></description>
-         <pubDate>Wed, 16 Dec 2026 19:30:30 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7464915</guid>
-         <dc:creator>Kathryn Mannie</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Woman in her 30s dead after being struck by pickup truck in East York, police say]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/pedestrian-fatal-collision-toronto-9.7464892?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/46b2dc61-d8c8-4d3e-966c-2e0e2724c9c5,1797466077382/full/max/0/default.jpg?im=Crop%2Crect%3D%282%2C0%2C1058%2C595%29%3B' alt='fatal pedestrian collision East York' width='620' height='349' title='fatal pedestrian collision East York'/><p>A woman in her 30s is dead after she was struck by a pickup truck in East York on Wednesday, police say.</p>]]></description>
-         <pubDate>Wed, 16 Dec 2026 19:03:27 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7464892</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
