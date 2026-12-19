@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 19 Dec 2026 14:13:37 EST</lastBuildDate>
+      <lastBuildDate>Sat, 19 Dec 2026 15:08:07 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -32,6 +32,15 @@
          <guid isPermaLink="false">9.7465719</guid>
          <dc:creator>Olivia Piercey</dc:creator>
          <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Daily Bread Food Bank hosts holiday sort]]></title>
+         <link>https://www.cbc.ca/player/play/9.7468952?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/57b3aca7-efe0-4f4e-a20d-7db5f9d7a2ad,1797710607682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='The Daily Bread Food Bank hosted nearly 200 volunteers on Saturday for their annual holiday food sort. Families and politicians alike rolled up their sleeves to package donations.' width='620' height='349' title='The Daily Bread Food Bank hosted nearly 200 volunteers on Saturday for their annual holiday food sort. Families and politicians alike rolled up their sleeves to package donations.'/><p>The Daily Bread Food Bank hosted nearly 200 volunteers on Saturday for their annual holiday food sort. Families and politicians alike rolled up their sleeves to package donations. CBC Toronto spoke with some of those who took part.</p>]]></description>
+         <pubDate>Sat, 19 Dec 2026 15:08:07 EST</pubDate>
+         <guid isPermaLink="false">9.7468952</guid>
+         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
@@ -211,17 +220,6 @@
          <category>News/Health</category>
          <guid isPermaLink="false">9.7464073</guid>
          <dc:creator>Nick Logan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Workers rally outside women's shelters amid months-long strike for cost-of-living wage]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/social-workers-rally-bargain-9.7466803?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/3be12c58-3928-480a-a973-c1748ea12741,1797555913406/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A blue and white sign is held in front of a crowd wearing winter coats.' width='620' height='349' title=''/><p>Nearly 7 months into a strike, social workers and Ontario Public Service Employees Union members gathered Thursday around women's shelters, saying the situation they are in isn’t “sustainable at all.”</p>]]></description>
-         <pubDate>Thu, 17 Dec 2026 21:44:34 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7466803</guid>
-         <dc:creator>Eleanor Yuneun Park</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
