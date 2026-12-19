@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Fri, 18 Dec 2026 22:47:41 EST</lastBuildDate>
+      <lastBuildDate>Sat, 19 Dec 2026 05:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Home invasions, guns-for-hire and cops in handcuffs: Toronto's police chief on the force's dramatic year]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-police-2026-chief-talks-year-end-9.7465719?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7f3dc26a-5e09-48ba-abcb-44c3bdfd912d,1797526552608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C361%2C6928%2C3897%29%3B' alt='Chief Myron Demkiw speaking at a press conference at police headquarters, in Toronto.' width='620' height='349' title='Toronto police officers responded to hundreds of thousands of calls this year, according to police Chief Myron Demkiw. But this year the force was also the subject of scandal.'/><p>After an eventful year for Toronto police, where officers found themselves both fighting and being accused of crime, the chief of police says the force is building trust in the community.</p>]]></description>
+         <pubDate>Sat, 19 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7465719</guid>
+         <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Ottawa again extends deadline for Ontario to create child-care spaces]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss</link>
@@ -212,17 +223,6 @@
          <pubDate>Thu, 17 Dec 2026 19:00:31 EST</pubDate>
          <guid isPermaLink="false">9.7466705</guid>
          <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto launches long-awaited housing facility for seniors previously homeless]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/willow-place-opening-toronto-seniors-housing-9.7466282?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/7a3fe09e-07ac-4839-98e2-98bce9d03cef,1797540740939/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='The outside of supportive housing facility, Willow Place.' width='620' height='349' title='Willow Place, a three-story modular building on Cummer Avenue is made up of 59 studio-style apartments and has support staff on site 24/7, according to the city'/><p>A long-awaited supportive housing facility for seniors exiting homelessness finally launched on Thursday after being in development for years, Toronto Mayor Olivia Chow announced.</p>]]></description>
-         <pubDate>Thu, 17 Dec 2026 16:22:12 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7466282</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
-         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
