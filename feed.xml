@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 19 Dec 2026 08:34:58 EST</lastBuildDate>
+      <lastBuildDate>Sat, 19 Dec 2026 13:30:13 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[2 women injured in shooting in Toronto's downtown core: police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/downtown-toronto-shooting-2-women-9.7468874?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/dd1b4f71-afb5-46aa-a322-e90317ab6415,1797704777700/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='Police vehicle and a black vehicle on a Toronto street.' width='620' height='349' title='Toronto police are investigating a shooting in the downtown core that injured two women on Dec. 19, 2026.'/><p>Toronto police said they found two women with gunshot wounds after a shooting near Richmond Street W. and University Avenue Saturday morning.</p>]]></description>
+         <pubDate>Sat, 19 Dec 2026 13:30:13 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7468874</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Home invasions, guns-for-hire and cops in handcuffs: Toronto's police chief on the force's dramatic year]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/toronto-police-2026-chief-talks-year-end-9.7465719?cmp=rss</link>
@@ -214,15 +224,6 @@
          <guid isPermaLink="false">9.7464307</guid>
          <dc:creator>Eleanor Yuneun Park</dc:creator>
          <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[What will Toronto's housing market look like in 2027? Experts weigh in]]></title>
-         <link>https://www.cbc.ca/player/play/9.7466705?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/d484e5fa-373d-4a93-9fa7-34ce9b0c342f,1777985204474/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C285%2C5472%2C3078%29%3B' alt='Image of Toronto detached homes on a spring day, taken from the street.' width='620' height='349' title='Homes in Toronto’s Beaches neighbourhood sport flags as part of the ‘elbows up’ anti-U.S. tariff sentiment, on May 12, 2025.'/><p>As 2026 comes to a close, Toronto and the GTA saw another year of falling prices and fewer sales in the real estate market. So, where do experts think 2027 is headed? CBC’s Talia Ricci finds out and also tells us how affordability plays a role.</p>]]></description>
-         <pubDate>Thu, 17 Dec 2026 19:00:31 EST</pubDate>
-         <guid isPermaLink="false">9.7466705</guid>
-         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
