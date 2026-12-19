@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Fri, 18 Dec 2026 18:52:43 EST</lastBuildDate>
+      <lastBuildDate>Fri, 18 Dec 2026 21:22:23 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Ottawa again extends deadline for Ontario to create child-care spaces]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7e65c713-e6d3-4a94-b082-383c4508d7be,1797646526478/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C93%2C4800%2C2700%29%3B' alt='Ontario Minister of Education Paul Calandra, left, visits children at the Blessed Chiara Badano Child Care Centre in Stouffville, Ont., Friday, May 2, 2025. THE CANADIAN PRESS/Nathan Denette' width='620' height='349' title='Ontario Minister of Education Paul Calandra, left, visits children at the Blessed Chiara Badano Child Care Centre in Stouffville, Ont., Friday, May 2, 2025. THE CANADIAN PRESS/Nathan Denette'/><p>The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces. The nine-month extension comes after the original deadline of Dec. 31, 2026, was pushed to March 31, 2027.</p>]]></description>
+         <pubDate>Fri, 18 Dec 2026 21:22:23 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7468582</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[TTC CEO Mandeep Lali fired: board chair]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/ttc-mandeep-lali-out-board-chair-9.7467514?cmp=rss</link>
@@ -212,17 +222,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7466282</guid>
          <dc:creator>Olivia Piercey</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Man charged with arranging shootings in Project South denied bail again]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/man-charged-with-arranging-shootings-in-project-south-denied-bail-again-9.7466044?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/fd87d7ac-d60f-4616-8c81-bfa193b4490b,1772827738138/full/max/0/default.jpg?im=Crop%2Crect%3D%2811%2C10%2C1761%2C990%29%3B' alt='Still from security footage showing a shooting at a house.' width='620' height='349' title='York Regional Police say this Sept. 2025 shooting at a house in Vaughan, Ont.,  is connected to the Project South investigation.'/><p>A Richmond Hill, Ont., man who is accused of arranging several shootings connected with the Project South corruption probe was denied bail again Thursday in Superior Court in Toronto.</p>]]></description>
-         <pubDate>Thu, 17 Dec 2026 15:05:28 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7466044</guid>
-         <dc:creator>Nicole Brockbank</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
