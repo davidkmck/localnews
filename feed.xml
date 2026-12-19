@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 19 Dec 2026 13:30:13 EST</lastBuildDate>
+      <lastBuildDate>Sat, 19 Dec 2026 14:13:37 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,12 +14,12 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[2 women injured in shooting in Toronto's downtown core: police]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/downtown-toronto-shooting-2-women-9.7468874?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/dd1b4f71-afb5-46aa-a322-e90317ab6415,1797704777700/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='Police vehicle and a black vehicle on a Toronto street.' width='620' height='349' title='Toronto police are investigating a shooting in the downtown core that injured two women on Dec. 19, 2026.'/><p>Toronto police said they found two women with gunshot wounds after a shooting near Richmond Street W. and University Avenue Saturday morning.</p>]]></description>
-         <pubDate>Sat, 19 Dec 2026 13:30:13 EST</pubDate>
+         <title><![CDATA[Passenger dies, driver facing new charges after crash in downtown Toronto last Sunday: police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/woman-dead-downtown-toronto-crash-9.7468899?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/25da11dd-016c-49b6-8078-6c6e2bb247cc,1797706713691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='Two black vehicles lined up back-to-back, with the second vehicle disformed. A police officer has its back towards the camera, standing in front of the vehicles.' width='620' height='349' title=''/><p>A 27-year-old woman has died after a crash in the city's downtown core last Sunday, Toronto police say.</p>]]></description>
+         <pubDate>Sat, 19 Dec 2026 14:07:51 EST</pubDate>
          <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7468874</guid>
+         <guid isPermaLink="false">9.7468899</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -31,6 +31,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7465719</guid>
          <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[2 women injured in shooting in Toronto's downtown core: police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/downtown-toronto-shooting-2-women-9.7468874?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/dd1b4f71-afb5-46aa-a322-e90317ab6415,1797704777700/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='Police vehicle and a black vehicle on a Toronto street.' width='620' height='349' title='Toronto police are investigating a shooting in the downtown core that injured two women on Dec. 19, 2026.'/><p>Toronto police said they found two women with gunshot wounds after a shooting near Richmond Street W. and University Avenue Saturday morning.</p>]]></description>
+         <pubDate>Sat, 19 Dec 2026 13:30:13 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7468874</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -211,17 +221,6 @@
          <pubDate>Thu, 17 Dec 2026 21:44:34 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7466803</guid>
-         <dc:creator>Eleanor Yuneun Park</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Ontario backtracks on blue box plan that would have ended flexible plastics, overflow recycling pick-up]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/blue-box-ontario-change-cancelled-9.7464307?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/3ade3aa7-61e5-4f8b-8b13-85fc86715e3c,1797447746223/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C89%2C5306%2C2984%29%3B' alt='A blue bin sits on the sidewalk, with cardboard boxes surrounding it.' width='620' height='349' title='Recycling bins and other refuse are seen at the side of the street on a weekly collection day in Toronto, Tuesday, June 17, 2025. THE CANADIAN PRESS/Giordano Ciampini'/><p>Following backlash, the Ontario government says it won’t be rolling out changes to the provincewide blue box program that would have ended the collection of overflow materials and flexible plastics.</p>]]></description>
-         <pubDate>Thu, 17 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7464307</guid>
          <dc:creator>Eleanor Yuneun Park</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
