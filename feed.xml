@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 19 Dec 2026 18:35:28 EST</lastBuildDate>
+      <lastBuildDate>Sun, 20 Dec 2026 04:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Caledon food bank faces pressure as approximately 20 new families seek support every month]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/caledon-food-bank-pressure-food-insecurity-9.7448820?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/13ffd34c-4e5e-41ec-93d6-e7e3b79ae15a,1796512077676/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B' alt='An elderly man wearing a holiday shirt stands in front of a mural painted at Caledon Community Services in Caledon, Ont.' width='620' height='349' title='Frank Miklos, 75, is among a growing number of Caledon residents using the town&apos;s only food bank as the cost of living and food insecurity put pressure on families. The food bank says its seeing 20 new households register for its services each month.'/><p>Caledon Community Services, the Ontario town's largest social service agency, says its food bank is serving 20 new families each month as food insecurity in the area rises. The organization has launched a fundraiser campaign with Mars Canada who will match community donations dollar-for-dollar up to $25,000.</p>]]></description>
+         <pubDate>Sun, 20 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7448820</guid>
+         <dc:creator>Isha Bhargava</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Passenger dies, driver facing new charges after crash in downtown Toronto last Sunday: police]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/woman-dead-downtown-toronto-crash-9.7468899?cmp=rss</link>
@@ -207,17 +218,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7466286</guid>
          <dc:creator>Alina Snisarenko</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Funeral home sanctioned in U.S. over alleged Mafia ties is tenant of Canadian senator's family]]></title>
-         <link>https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/b2eb50b5-9d54-492b-8627-f8d45ec55395,1797466022646/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C3066%2C1724%29%3B' alt='A man in a suit and black tie.' width='620' height='349' title='Senator Toni Varone is pictured before he was sworn in to the Senate on Feb. 6, 2024.'/><p>One of the family-owned funeral homes sanctioned by the U.S. government over alleged links to the Mafia has leased from a Canadian senator's family company for more than 20 years, CBC News has learned.</p>]]></description>
-         <pubDate>Fri, 18 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Politics</category>
-         <guid isPermaLink="false">9.7464916</guid>
-         <dc:creator>Rhianna Schmunk</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
