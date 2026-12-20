@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sun, 20 Dec 2026 13:48:57 EST</lastBuildDate>
+      <lastBuildDate>Sun, 20 Dec 2026 14:31:20 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -31,6 +31,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7448820</guid>
          <dc:creator>Isha Bhargava</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Raptors' Scottie Barnes has no structural damage in knee, will miss at least a week]]></title>
+         <link>https://www.cbc.ca/sports/basketball/nba/raptors-scottie-barnes-injury-update-9.7469684?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1b6691a7-6d42-46e2-823b-a684e30fb811,1797795026227/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C8404%2C4727%29%3B' alt='A male basketball player is helped off the court by athletic trainers.' width='620' height='349' title='Raptors forward Scottie Barnes is helped off the court after hyperextending his right knee during the second half of Toronto&apos;s 106-93 loss to the visiting Spurs on Wednesday at Scotiabank Arena.'/><p>Two-time all-star Scottie Barnes will be out at least a week for the Toronto Raptors. Head coach Darko Rajakovic says that further tests found no structural damage to Barnes's knee after he hyperextended it on Wednesday.</p>]]></description>
+         <pubDate>Sun, 20 Dec 2026 14:30:39 EST</pubDate>
+         <category>Sports/Basketball/NBA</category>
+         <guid isPermaLink="false">9.7469684</guid>
+         <dc:creator>John Chidley-Hill</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -206,17 +217,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7467288</guid>
          <dc:creator>Arrthy Thayaparan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[3rd man sentenced to life in connection with Regent Park youth worker's homicide]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/third-man-sentenced-regent-park-youth-worker-homicide-9.7467422?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.6513440,1797616716576/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C149%2C2613%2C1469%29%3B' alt='Man mug shot.' width='620' height='349' title='Jabreel Elmi, 28, is wanted for the murder of Thane Murray in September 2021.'/><p>A third man was sentenced to life in prison in connection with the killing of a Regent Park youth worker in 2021, but one man remains on a most-wanted list in connection with the case.</p>]]></description>
-         <pubDate>Fri, 18 Dec 2026 12:35:25 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7467422</guid>
-         <dc:creator>Gabriela Silva Ponte</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
