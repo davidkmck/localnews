@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sun, 20 Dec 2026 06:42:04 EST</lastBuildDate>
+      <lastBuildDate>Sun, 20 Dec 2026 12:54:22 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Second teen charged with murder of Toronto musician during home invasion: police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.5491108,1584712952000/full/max/0/default.jpg?im=Crop%2Crect%3D%28895%2C157%2C3915%2C2202%29%3B' alt='' width='620' height='349' title='Toronto Police Cruiser.'/><p>A 16-year-old boy has been arrested in connection with the death of a 39-year-old musician, who was killed during a midtown Toronto home invasion last month, police say.</p>]]></description>
+         <pubDate>Sun, 20 Dec 2026 12:41:30 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7469620</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Caledon food bank faces pressure as approximately 20 new families seek support every month]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/caledon-food-bank-pressure-food-insecurity-9.7448820?cmp=rss</link>
@@ -207,17 +217,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7467422</guid>
          <dc:creator>Gabriela Silva Ponte</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Small majority of Torontonians support stronger home invasion self-defence rules: poll]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-home-invasions-self-defence-liaison-strategies-poll-9.7466286?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/600594da-d912-4bd0-be46-3cef7933c87b,1796953058616/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A 16-year-old girl has been charged with second-degree murder in the fatal shooting of a 39-year-old musician during a home invasion last month.' width='620' height='349' title=''/><p>A small majority of Torontonians support stronger legal protections for people who defend themselves against home intruders, new polling from Liaison Strategies suggests.</p>]]></description>
-         <pubDate>Fri, 18 Dec 2026 05:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7466286</guid>
-         <dc:creator>Alina Snisarenko</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
