@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Mon, 21 Dec 2026 04:00:00 EST</lastBuildDate>
+      <lastBuildDate>Mon, 21 Dec 2026 11:43:18 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -33,6 +33,16 @@ Notable events in Toronto&apos;s year included a big snow dump in January that s
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7463051</guid>
          <dc:creator>Christian D'Avino</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Woman dead after Scarborough apartment building fire: Toronto police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/scarborough-toronto-fatal-fire-9.7470312?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/00baceaf-2fab-412a-9f1e-1e454e7f0af0,1797447720280/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C138%2C2653%2C1492%29%3B' alt='A yellow, circular badge on a navy sleeve.' width='620' height='349' title='A Toronto Police Service logo patch is shown in Toronto, on Tuesday, Sept. 5, 2023. THE CANADIAN PRESS/Spencer Colby'/><p>A woman is dead after a two-alarm fire broke out in a Scarborough apartment building Monday morning, Toronto police say.</p>]]></description>
+         <pubDate>Mon, 21 Dec 2026 11:43:18 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7470312</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -211,17 +221,6 @@ Notable events in Toronto&apos;s year included a big snow dump in January that s
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7468281</guid>
          <dc:creator>Paola Loriggio</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Who is Fortunato Monaco, the TTC's interim CEO?]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/fort-monaco-profile-ttc-interim-ceo-9.7467784?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.7519148,1745614012000/full/max/0/default.jpg?im=Crop%2Crect%3D%285%2C0%2C6708%2C3773%29%3B' alt='Fort Monaco, the TTC&apos;s chief operations and infrastructure officer, wearing a bright orange vest and standing outdoors in front of a TTC subway track. ' width='620' height='349' title='Fort Monaco, the TTC&apos;s chief operations and infrastructure officer, says it&apos;s possible for the TTC to have no slow zones if there were longer closures allowing employees to work on repairs.'/><p>With Toronto Transit Commission CEO Mandeep Lali out, the public transit agency has tapped Fortunato Monaco to take on the role in the interim. But what do we know about him?</p>]]></description>
-         <pubDate>Fri, 18 Dec 2026 14:02:16 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7467784</guid>
-         <dc:creator>Gabriela Silva Ponte, Alina Snisarenko</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
