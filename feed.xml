@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Mon, 21 Dec 2026 16:42:23 EST</lastBuildDate>
+      <lastBuildDate>Mon, 21 Dec 2026 17:05:31 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7470773</guid>
          <dc:creator>Jayden Dill</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Charlotte and Noah most popular baby names for girls and boys in 2025, province says]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/ontario-most-popular-baby-names-girls-boys-2025-9.7470839?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/4e1eb547-0a30-4e18-8328-29a7c0d260b1,1797890107260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C350%2C6720%2C3780%29%3B' alt='Baby feet.' width='620' height='349' title='Close-up of unrecognizable cute baby shaking feet while lying in bed, innocence concept. Photo ID: 1426845299'/><p>It's official. Old names are popular for baby girls and baby boys. In a news release Monday, the Ontario government revealed the top 10 most popular baby names for girls and boys in 2025. Charlotte is number one for girls, Noah is number one for boys.</p>]]></description>
+         <pubDate>Mon, 21 Dec 2026 16:59:07 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7470839</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -211,16 +221,6 @@ homers and had career lows in average (.260), on-base-plus slugging percentage (
          <pubDate>Sat, 19 Dec 2026 17:30:31 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7469085</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[2 women injured in shooting in Toronto's downtown core: police]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/downtown-toronto-shooting-2-women-9.7468874?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/dd1b4f71-afb5-46aa-a322-e90317ab6415,1797704777700/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='Police vehicle and a black vehicle on a Toronto street.' width='620' height='349' title='Toronto police are investigating a shooting in the downtown core that injured two women on Dec. 19, 2026.'/><p>Toronto police said they found two women with gunshot wounds after a shooting near Richmond Street W. and University Avenue Saturday morning.</p>]]></description>
-         <pubDate>Sat, 19 Dec 2026 13:30:13 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7468874</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
