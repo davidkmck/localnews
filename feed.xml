@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 22 Dec 2026 10:54:40 EST</lastBuildDate>
+      <lastBuildDate>Tue, 22 Dec 2026 11:16:10 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -25,13 +25,13 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Still not sure how to prepare for a cyberattack? Your questions, answered]]></title>
-         <link>https://www.cbc.ca/news/canada/emergency-preparedness-cyberattack-9.7471038?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/ef67c7e4-2f21-42ef-ab37-227b0fe042c7,1797893506376/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C4000%2C2250%29%3B' alt='A screen with coding in which the words cyber attack can be seen' width='620' height='349' title='&quot;Cyber Attack&quot; phrase and PHP code appears in this illustration taken October 22, 2026.'/><p>How to be prepared in the event of a cyberattack has become a major topic of conversation in light of a recent string of artificial intelligence-driven attacks, and after the federal government advised Canadians to make a plan.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada</category>
-         <guid isPermaLink="false">9.7471038</guid>
-         <dc:creator>Stephanie Hogan</dc:creator>
+         <title><![CDATA[Auto thefts down, safety concerns persist: Peel's police chief reflects on 2026]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/peel-police-chief-year-ender-2026-2027-9.7469480?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/9b160ed1-daa8-4312-aee2-8500262b00c2,1797776925382/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B' alt='two men sitting at a table' width='620' height='349' title='Peel Regional Police Chief Nishan Duraiappah sits down with CBC News Peel for a one-on-one interview looking back at 2026 and highlighting his priorities for 2027.'/><p>In a year-end interview with CBC News Peel, the region's police Chief Nishan Duraiappah says 2026 saw some key progress made while adding that officers have learned lessons about how they can address some of the region's biggest crime issues.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 11:16:10 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7469480</guid>
+         <dc:creator>Dana Roberts</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -52,6 +52,27 @@
          <pubDate>Tue, 22 Dec 2026 10:54:40 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471574</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Toronto Sceptres place captain Renata Fast on long-term injured reserve after crash at the boards]]></title>
+         <link>https://www.cbc.ca/news/canada/hamilton/toronto-sceptres-burlington-renata-fast-pwhl-9.7471605?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7764c783-e83c-4314-828e-e383b82a885b,1797954159006/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C222%2C3239%2C1821%29%3B' alt='Toronto Sceptres&apos; Renata Fast (14) is attended to by an athletic therapist after colliding headfirst into the boards against the Ottawa Charge during third period PWHL hockey action in Ottawa, on Sunday, Dec. 6, 2026.' width='620' height='349' title='Toronto Sceptres&apos; Renata Fast (14) is attended to by an athletic therapist after colliding headfirst into the boards against the Ottawa Charge during third period PWHL hockey action in Ottawa, on Sunday, Dec. 6, 2026.'/><p>The Toronto Sceptres have placed captain Renata Fast on long-term injured reserve, the PWHL club announced Monday.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 10:54:03 EST</pubDate>
+         <category>News/Canada/Hamilton</category>
+         <guid isPermaLink="false">9.7471605</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Still not sure how to prepare for a cyberattack? Your questions, answered]]></title>
+         <link>https://www.cbc.ca/news/canada/emergency-preparedness-cyberattack-9.7471038?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/ef67c7e4-2f21-42ef-ab37-227b0fe042c7,1797893506376/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C4000%2C2250%29%3B' alt='A screen with coding in which the words cyber attack can be seen' width='620' height='349' title='&quot;Cyber Attack&quot; phrase and PHP code appears in this illustration taken October 22, 2026.'/><p>How to be prepared in the event of a cyberattack has become a major topic of conversation in light of a recent string of artificial intelligence-driven attacks, and after the federal government advised Canadians to make a plan.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada</category>
+         <guid isPermaLink="false">9.7471038</guid>
+         <dc:creator>Stephanie Hogan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -198,28 +219,6 @@ Notable events in Toronto&apos;s year included a big snow dump in January that s
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7469688</guid>
          <dc:creator>Arrthy Thayaparan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Home invasions, guns-for-hire and cops in handcuffs: Toronto's police chief on the force's dramatic year]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-police-2026-chief-talks-year-end-9.7465719?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/7f3dc26a-5e09-48ba-abcb-44c3bdfd912d,1797526552608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C361%2C6928%2C3897%29%3B' alt='Chief Myron Demkiw speaking at a press conference at police headquarters, in Toronto.' width='620' height='349' title='Toronto police officers responded to hundreds of thousands of calls this year, according to police Chief Myron Demkiw. But this year the force was also the subject of scandal.'/><p>After an eventful year for Toronto police, where officers found themselves both fighting and being accused of crime, the chief of police says the force is building trust in the community.</p>]]></description>
-         <pubDate>Sat, 19 Dec 2026 05:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7465719</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Why it took months — and a U.S. court deadline — for Crime Stoppers' tech vendor to warn victims of its hack]]></title>
-         <link>https://www.cbc.ca/news/investigates/navigate-360-crime-stoppers-court-case-us-filings-9.7467612?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/6da73d09-6397-4c32-b3d6-d9442acf38fd,1797620975125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B' alt='Hands type on a lit-up keyboard.' width='620' height='349' title='BERLIN, GERMANY - JANUARY 25: In this photo illustration a young man types on an illuminated computer keyboard typically favored by computer coders on January 25, 2021 in Berlin, Germany. 2020 saw a sharp rise in global cybercrime that was in part driven by the jump in online retailing that ensued during national lockdowns as governments sought to rein in the coronavirus pandemic. (Photo by Sean Gallup/Getty Images)'/><p>Navigate360 was facing a court-set deadline and mounting judicial pressure when it publicly admitted on Oct. 23 it had been hacked, more than seven months after it discovered the breach, according to U.S. federal court filings obtained by CBC News.</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Investigates</category>
-         <guid isPermaLink="false">9.7467612</guid>
-         <dc:creator>Valérie Ouellet</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
