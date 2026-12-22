@@ -6,13 +6,35 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 22 Dec 2026 11:16:10 EST</lastBuildDate>
+      <lastBuildDate>Tue, 22 Dec 2026 12:57:12 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Toronto man charged after police discover $1M worth of illegal drugs]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-man-charged-one-million-dollars-drugs-found-9.7471810?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/b311b298-db07-46a1-b742-0c45692fe7d9,1797958068639/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Stacks of seized drugs displayed around a Peel Regional Police podium at police headquarters.' width='620' height='349' title='While executing two search warrants, police found a large amount of illicit substances including one kilogram of fentanyl, one kilogram of cocaine, 1.2 kilograms of ecstasy, 200 grams of methamphetamines and firearm-related paraphernalia, Peel police say.'/><p>A 37-year-old Toronto man is facing dozens of charges after a Peel police investigation discovered about $1 million worth of drugs, a firearm and ammunition, police said Tuesday.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 12:09:25 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7471810</guid>
+         <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[OpenAI launching new office in Toronto]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/openai-toronto-office-new-9.7471845?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/56f21e6f-3ef4-43f5-9d61-85f85962bdaa,1797959489034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C47%2C5163%2C2904%29%3B' alt='A white background with black letters reading Open AI, with a black shadow on the left.' width='620' height='349' title='Attendees gather at the OpenAI DevDay 2026 conference, Tuesday, Sept. 29, 2026, in San Francisco. (AP Photo/Jeff Chiu)'/><p>The country is 'one of the go-to places' that has 'exceptional talent,' says head of OpenAI for Countries.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 12:28:22 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7471845</guid>
+         <dc:creator>Eleanor Yuneun Park</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Tiny worlds: why some Torontonians are taking refuge in miniatures]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/toronto-miniatures-resurgence-popularity-social-media-9.7460554?cmp=rss</link>
@@ -199,26 +221,6 @@ Notable events in Toronto&apos;s year included a big snow dump in January that s
          <pubDate>Mon, 21 Dec 2026 11:43:18 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7470312</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Here's how much the city's New Year's Eve celebration will cost]]></title>
-         <link>https://www.cbc.ca/player/play/9.7470623?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.3916837,1797370543017/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C799%2C449%29%3B' alt='Fireworks at Nathan Phillips Square' width='620' height='349' title='Robert Kerr says the City of Toronto`s NYE line up is a `mix of culture and artistic diversity.`'/><p>The City of Toronto is spending $566K on its outdoor New Year's Eve event along the waterfront. CBC's Dwight Drummond breaks down the cost.</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 14:35:54 EST</pubDate>
-         <guid isPermaLink="false">9.7470623</guid>
-         <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[University of Toronto warns staff to prepare for offline work in case of cyberattacks]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/cyber-attacks-university-of-toronto-york-9.7469688?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/efe9e8c8-a1b0-4518-8f1c-f33e4a948ffb,1797795730149/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C88%2C5616%2C3159%29%3B' alt='Closeup of someone typing on a laptop' width='620' height='349' title='A person types on a laptop computers as President of the Treasury Board Anita Anand speaks during an Artificial Intelligence roundtable attended by AI experts and leaders from across Canada in Gatineau, Que., on Monday, May 27, 2024.'/><p>The University of Toronto has warned staff to prepare to have classes go offline and to secure their systems in case of cyberattacks, while York University has also urged its IT department to review the systems they're responsible for.</p>]]></description>
-         <pubDate>Sun, 20 Dec 2026 15:18:34 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7469688</guid>
-         <dc:creator>Arrthy Thayaparan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
