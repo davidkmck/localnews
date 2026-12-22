@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 22 Dec 2026 14:45:54 EST</lastBuildDate>
+      <lastBuildDate>Tue, 22 Dec 2026 15:57:32 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -58,6 +58,17 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
+         <title><![CDATA[Parts of Ontario will get 'way above average' temperatures just before Christmas]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/rain-warm-weather-christmas-toronto-9.7471574?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/188cab55-72c8-4e05-8b4e-34c32a41f712,1797953292224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C306%2C5881%2C3308%29%3B' alt='Pedestrians crossing King Street on Simcoe with umbrellas in rainy weather.' width='620' height='349' title='Toronto could see up to 15 millimetres of rain on Wednesday with more to come on Christmas eve, according to Environment Canada.'/><p>As the winter holidays begin, Toronto will be enjoying a strange warm weather episode just before flurries kick in.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 10:54:40 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7471574</guid>
+         <dc:creator>Sadeen Mohsen</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
          <title><![CDATA[Auto thefts down, safety concerns persist: Peel's police chief reflects on 2026]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/peel-police-chief-year-ender-2026-2027-9.7469480?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/9b160ed1-daa8-4312-aee2-8500262b00c2,1797776925382/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B' alt='two men sitting at a table' width='620' height='349' title='Peel Regional Police Chief Nishan Duraiappah sits down with CBC News Peel for a one-on-one interview looking back at 2026 and highlighting his priorities for 2027.'/><p>In a year-end interview with CBC News Peel, the region's police Chief Nishan Duraiappah says 2026 saw some key progress made while adding that officers have learned lessons about how they can address some of the region's biggest crime issues.</p>]]></description>
@@ -75,16 +86,6 @@
          <pubDate>Tue, 22 Dec 2026 10:36:31 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471554</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Rain, warm weather expected in Toronto ahead of Christmas Day flurries: Environment Canada]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/rain-warm-weather-christmas-toronto-9.7471574?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/188cab55-72c8-4e05-8b4e-34c32a41f712,1797953292224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C306%2C5881%2C3308%29%3B' alt='Pedestrians crossing King Street on Simcoe with umbrellas in rainy weather.' width='620' height='349' title='Toronto could see up to 15 millimetres of rain on Wednesday with more to come on Christmas eve, according to Environment Canada.'/><p>As the winter holidays begin, Toronto will be enjoying a strange warm weather episode just before flurries kick in.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 10:54:40 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471574</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
