@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Mon, 21 Dec 2026 18:59:20 EST</lastBuildDate>
+      <lastBuildDate>Mon, 21 Dec 2026 19:22:28 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -53,15 +53,6 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Here's how much the city's New Year's Eve celebration will cost]]></title>
-         <link>https://www.cbc.ca/player/play/9.7470623?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.3916837,1797370543017/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C799%2C449%29%3B' alt='Fireworks at Nathan Phillips Square' width='620' height='349' title='Robert Kerr says the City of Toronto`s NYE line up is a `mix of culture and artistic diversity.`'/><p>The City of Toronto is spending $566K on its outdoor New Year's Eve event along the waterfront. CBC's Dwight Drummond breaks down the cost.</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 14:35:54 EST</pubDate>
-         <guid isPermaLink="false">9.7470623</guid>
-         <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
          <title><![CDATA[Oshawa's new mayor says city would benefit 'tremendously' if Durham region disbanded]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/oshawas-new-mayor-sets-sights-on-regional-reform-and-funding-redistribution-in-first-year-of-office-9.7463051?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/5be8075f-b883-4162-a6b6-f4431b4a77d9,1797443950464/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Man in suit sits down for interview in empty office.' width='620' height='349' title='Oshawa mayor Tito-Dante Marimpietri says he is proposing that the federal and provincial governments partner directly with the city on future projects, because of disproportionate funding distribution at the regional government level.'/><p>In a year-end interview with CBC News, in which he outlined his vision to “restore Oshawa’s presence” on the national stage, Oshawa mayor Tito-Dante Marimpietri said the city would benefit “tremendously” if the Region of Durham was disbanded and that he would be advocating for a three-way direct funding split between the federal and provincial governments instead.</p>]]></description>
@@ -70,6 +61,15 @@
          <guid isPermaLink="false">9.7463051</guid>
          <dc:creator>Christian D'Avino</dc:creator>
          <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Here's how much the city's New Year's Eve celebration will cost]]></title>
+         <link>https://www.cbc.ca/player/play/9.7470623?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.3916837,1797370543017/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C799%2C449%29%3B' alt='Fireworks at Nathan Phillips Square' width='620' height='349' title='Robert Kerr says the City of Toronto`s NYE line up is a `mix of culture and artistic diversity.`'/><p>The City of Toronto is spending $566K on its outdoor New Year's Eve event along the waterfront. CBC's Dwight Drummond breaks down the cost.</p>]]></description>
+         <pubDate>Mon, 21 Dec 2026 14:35:54 EST</pubDate>
+         <guid isPermaLink="false">9.7470623</guid>
+         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
