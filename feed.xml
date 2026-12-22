@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 22 Dec 2026 13:02:31 EST</lastBuildDate>
+      <lastBuildDate>Tue, 22 Dec 2026 14:45:54 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471810</guid>
          <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[TTC to close parking lots at 2 uptown Toronto stations]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/ttc-commuter-parking-lots-closing-9.7471893?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/0631a964-d8cb-4576-883a-bc226cdfbabd,1797967913653/full/max/0/default.jpg?im=Crop%2Crect%3D%28285%2C126%2C1601%2C900%29%3B' alt='A big sign bearing a &quot;P&quot; in a red circle with a slash through it that reads &quot;permanent parking lot closure.&quot;' width='620' height='349' title='Starting as early as Dec. 31, the commuter parking lot at Yorkdale Station will be closed, according to the TTC. As early as Jan. 12, the parking lot at Pioneer Village Station will also close.'/><p>The Toronto Transit Commission is closing nearly 3,000 commuter parking lot spaces at two of its uptown Toronto stations over the next month.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 14:45:54 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7471893</guid>
+         <dc:creator>Alina Snisarenko</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -211,16 +222,6 @@ Notable events in Toronto&apos;s year included a big snow dump in January that s
          <pubDate>Mon, 21 Dec 2026 04:00:00 EST</pubDate>
          <category>News/Canada/Toronto/Toronto Photos</category>
          <guid isPermaLink="false">9.7448292</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Woman in her 40s dead after Scarborough condo fire: police]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/scarborough-toronto-fatal-fire-9.7470312?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/949a5051-5bfa-4619-8ded-ee9ae064087b,1797874914655/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A red Toronto Fire Services van stands parked outside a condo unit that has caution tape around it.' width='620' height='349' title='Toronto Fires Services said a woman has died after a two-alarm fire broke out in a Scarborough condo Monday morning.'/><p>A woman in her 40s is dead after a two-alarm fire broke out in a Scarborough condominium Monday morning, Toronto Fire Services said.</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 11:43:18 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7470312</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
