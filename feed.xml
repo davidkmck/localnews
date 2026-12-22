@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 22 Dec 2026 08:59:53 EST</lastBuildDate>
+      <lastBuildDate>Tue, 22 Dec 2026 10:54:40 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -32,6 +32,26 @@
          <category>News/Canada</category>
          <guid isPermaLink="false">9.7471038</guid>
          <dc:creator>Stephanie Hogan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Woman found dead after explosion at Richmond Hill believed to be encampment site: police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/woman-dead-richmond-hill-explosion-9.7471554?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/f356cb50-cd8f-4032-96e9-87515bf6230b,1796865882295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C1790%2C1006%29%3B' alt='Investigators are asking anyone who may have seen or heard anything to contact police or Crime Stoppers. (Jeremy Cohn/CBC)' width='620' height='349' title='Investigators are asking anyone who may have seen or heard anything to contact police or Crime Stoppers. (Jeremy Cohn/CBC)'/><p>A 25-year-old woman is dead after an explosion on Sunday in an area of Richmond Hill believed to be an encampment, York police say.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 10:36:31 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7471554</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Rain, warm weather expected in Toronto ahead of Christmas Day flurries: Environment Canada]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/rain-warm-weather-christmas-toronto-9.7471574?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/188cab55-72c8-4e05-8b4e-34c32a41f712,1797953292224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C306%2C5881%2C3308%29%3B' alt='Pedestrians crossing King Street on Simcoe with umbrellas in rainy weather.' width='620' height='349' title='Toronto could see up to 15 millimetres of rain on Wednesday with more to come on Christmas eve, according to Environment Canada.'/><p>As the winter holidays begin, Toronto will be enjoying a strange warm weather episode just before flurries kick in.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 10:54:40 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7471574</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -200,29 +220,6 @@ Notable events in Toronto&apos;s year included a big snow dump in January that s
          <category>News/Investigates</category>
          <guid isPermaLink="false">9.7467612</guid>
          <dc:creator>Valérie Ouellet</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Blue Jays tumble down standings a year after reaching World Series]]></title>
-         <link>https://www.cbc.ca/sports/baseball/mlb/blue-jays-season-injuries-weak-offence-guerrero-jr-mlb-9.7470374?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/195e721c-92a9-4343-ac1c-650ebf9c19ac,1797871628939/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B' alt='Toronto Blue Jays&apos; Vladimir Guerrero Jr. reacts as he is forced out at first base on a double play during an August 27, 2026 MLB regular-season game against the visiting Kansas City Royals.' width='620' height='349' title='Team offence was the main problem and slugger Vladimir Guerrero Jr., was at the root of it. The first baseman hit just nine
-homers and had career lows in average (.260), on-base-plus slugging percentage (.688) and slugging percentage (.356).'/><p>Fresh off winning their first pennant in 32 years and coming a whisker away from a World Series title, the Toronto Blue Jays went on to sweep the Athletics in their opening series of 2026. It was one of the few high points of a season that quickly turned for the worse.</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 12:17:46 EST</pubDate>
-         <category>Sports/Baseball/MLB</category>
-         <guid isPermaLink="false">9.7470374</guid>
-         <dc:creator>Gregory Strong</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Ski resort in Uxbridge, Ont., opens following season's first light flurries]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/uxbridge-ski-resort-opens-9.7469836?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/6083c410-f641-43bd-8848-21d2738e79fb,1797810831526/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Gondola at ski resort' width='620' height='349' title=''/><p>A ski resort in Uxbridge, Ont., opened for the season Sunday following a few days of flurries, but a climate expert says El Niño will continue to pose a challenge on the hills.</p>]]></description>
-         <pubDate>Sun, 20 Dec 2026 19:40:16 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7469836</guid>
-         <dc:creator>Gabriela Silva Ponte</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
