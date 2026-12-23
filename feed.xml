@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 22 Dec 2026 21:44:48 EST</lastBuildDate>
+      <lastBuildDate>Tue, 22 Dec 2026 22:06:15 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Natalie Spooner scores twice, Sceptres beat Sirens 4-2 in PWHL]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/hkn-sirens-sceptres-9.7472764?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/2bd3bce2-d1c7-4798-8de2-cc18925f5344,1797994851722/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C113%2C5888%2C3312%29%3B' alt='Toronto Sceptres&apos; Natalie Spooner (24) celebrates her goal against the New York Sirens during first period PWHL hockey action in Toronto on Tuesday, Dec. 22, 2026. THE CANADIAN PRESS/Frank Gunn' width='620' height='349' title='Toronto Sceptres&apos; Natalie Spooner (24) celebrates her goal against the New York Sirens during first period PWHL hockey action in Toronto on Tuesday, Dec. 22, 2026. THE CANADIAN PRESS/Frank Gunn'/><p>Natalie Spooner scored twice, including with a short-handed go-ahead goal, as the Toronto Sceptres beat the New York Sirens 4-2 on Tuesday night in the Professional Women’s Hockey League.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 22:06:15 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7472764</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[10 micro-shelters under construction in Scarborough, but local councillor concerned about project]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/tiny-tiny-homes-micro-shelters-unhoused-people-scarborough-site-9.7472430?cmp=rss</link>
@@ -211,17 +221,6 @@ new information came to light during a criminal conviction review, Justice Minis
          <pubDate>Mon, 21 Dec 2026 18:59:20 EST</pubDate>
          <guid isPermaLink="false">9.7471162</guid>
          <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[6 charged after series of carjackings, violent home invasions this spring, Peel police say]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/peel-police-project-atlas-9.7470773?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1a5c744a-e79f-4d3c-a4e7-c716f9a97f8e,1797884294165/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1034%2C5712%2C3213%29%3B' alt='Side of Peel Regional Police car with local and &quot;police&quot; plastered on it.' width='620' height='349' title='Peel Regional Police celebrates the opening of a new police division on Nov. 10, 2026.'/><p>Six people have been charged and 38 charges have been laid following an investigation into a series of violent home invasions and carjackings this spring, Peel Regional Police say.</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 16:42:23 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7470773</guid>
-         <dc:creator>Jayden Dill</dc:creator>
-         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
