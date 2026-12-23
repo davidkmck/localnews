@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 22 Dec 2026 20:45:30 EST</lastBuildDate>
+      <lastBuildDate>Tue, 22 Dec 2026 21:44:48 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7472430</guid>
          <dc:creator>Muriel Draaisma, Dale Manucdoc</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Rain, wind to lash Toronto ahead of Christmas Day, Environment Canada says]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/special-weather-statement-toronto-9.7472755?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/507a182b-fdf7-4090-89bc-203d98e84ab9,1797992968969/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C359%2C4913%2C2763%29%3B' alt='Pedestrians make their way through a period of steady rainfall in Toronto on Dec. 14, 2026. A flood warning has been issued for parts of Southern Ontario.' width='620' height='349' title='Pedestrians make their way through a period of steady rainfall in Toronto on Dec. 14, 2026. A flood warning has been issued for parts of Southern Ontario.'/><p>Environment Canada has issued a special weather statement for Toronto, with rainy and windy conditions in store for the city from Wednesday through Thursday.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 21:44:29 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7472755</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -153,9 +163,9 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Man dead after being struck by vehicle in Newmarket hit and run, police say]]></title>
+         <title><![CDATA[Man, 71, dead after being struck by 2 vehicles in Newmarket, police say]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/pedestrian-fatal-newmarket-police-hit-and-run-9.7471246?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/7b1d019c-467b-441a-9209-089cfd475c81,1797905138030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Newmarket fatal hit and run' width='620' height='349' title='Newmarket fatal hit and run'/><p>A man is dead after he was struck by a vehicle in Newmarket on Monday, in what police say was a hit and run.</p>]]></description>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7b1d019c-467b-441a-9209-089cfd475c81,1797905138030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Newmarket fatal hit and run' width='620' height='349' title='Newmarket fatal hit and run'/><p>A 71-year-old man is dead after he was struck by two vehicles in Newmarket on Monday and police say the second vehicle fled the scene.</p>]]></description>
          <pubDate>Mon, 21 Dec 2026 21:14:30 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471246</guid>
@@ -211,16 +221,6 @@ new information came to light during a criminal conviction review, Justice Minis
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7470773</guid>
          <dc:creator>Jayden Dill</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Charlotte and Noah most popular baby names for girls and boys in 2025, province says]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/ontario-most-popular-baby-names-girls-boys-2025-9.7470839?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/4e1eb547-0a30-4e18-8328-29a7c0d260b1,1797903901998/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C350%2C6720%2C3780%29%3B' alt='Baby feet.' width='620' height='349' title='Close-up of unrecognizable cute baby shaking feet while lying in bed, innocence concept. Photo ID: 1426845299'/><p>It's official. Old names are popular for baby girls and baby boys. In a news release Monday, the Ontario government revealed the top 10 most popular baby names for girls and boys in 2025. Charlotte is number one for girls, Noah is number one for boys.</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 16:59:07 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7470839</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
