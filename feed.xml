@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 23 Dec 2026 12:59:38 EST</lastBuildDate>
+      <lastBuildDate>Wed, 23 Dec 2026 13:25:01 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -53,6 +53,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7472386</guid>
          <dc:creator>Mercedes Gaztambide</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Town of Newmarket's chief positivity officer, who spread optimism through the town, dies at 53]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/town-of-newmarket-jamie-boyle-chief-positivity-officer-dead-9.7473394?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/5a880ffa-8f83-4a58-a119-262b585e29e3,1798049249111/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C620%2C8496%2C4779%29%3B' alt='a man sits on a small hill' width='620' height='349' title='Newmarket&apos;s chief positivity officer Jamie Boyle died last week at 53.'/><p>Jamie Boyle, the Town of Newmarket's chief positivity officer, has died at 53. Boyle was responsible for raising spirits and spreading positivity in the community, a role he began during the COVID-19 pandemic.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 13:25:01 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7473394</guid>
+         <dc:creator>Gregory Strong</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -212,16 +223,6 @@
          <category>News/Politics</category>
          <guid isPermaLink="false">9.7470827</guid>
          <dc:creator>Raffy Boudjikanian</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Man, 71, dead after being struck by 2 vehicles in Newmarket, police say]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/pedestrian-fatal-newmarket-police-hit-and-run-9.7471246?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/7b1d019c-467b-441a-9209-089cfd475c81,1797905138030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Newmarket fatal hit and run' width='620' height='349' title='Newmarket fatal hit and run'/><p>A 71-year-old man is dead after he was struck by two vehicles in Newmarket on Monday and police say the second vehicle fled the scene.</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 21:14:30 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471246</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
