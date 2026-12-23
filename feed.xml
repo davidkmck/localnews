@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 22 Dec 2026 23:22:06 EST</lastBuildDate>
+      <lastBuildDate>Wed, 23 Dec 2026 04:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Should Toronto host more music residencies? This is why the city says yes]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-support-musician-residencies-backstreet-boys-boost-tourism-9.7460637?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/a0df5c01-5bcf-4fc4-a511-305184e7d2d3,1792018100069/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C3741%2C2104%29%3B' alt='Five men stand on a big stage with bright lights, wearing all white and holding microphones, gesturing on stage during a live performance.' width='620' height='349' title='Kevin Richardson, from left, AJ McLean, Nick Carter, Howie Dorough, and Brian Littrell of the Backstreet Boys perform during BottleRock Napa Valley on Sunday, May 24, 2026, at the Napa Valley Expo in Napa, Calif.'/><p>As The Backstreet Boys get ready to perform 12 shows at the Rogers Centre in February, the City of Toronto wants to see more musicians take up residencies in the city, especially during off-peak periods to help boost the city's tourism industry.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7460637</guid>
+         <dc:creator>Kirthana Sasitharan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Natalie Spooner scores twice, Sceptres beat Sirens 4-2 in PWHL]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/hkn-sirens-sceptres-9.7472764?cmp=rss</link>
@@ -212,15 +223,6 @@ new information came to light during a criminal conviction review, Justice Minis
          <guid isPermaLink="false">9.7463051</guid>
          <dc:creator>Christian D'Avino</dc:creator>
          <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Why AI could 'crack the internet' and why Toronto experts want new security 'literally tomorrow']]></title>
-         <link>https://www.cbc.ca/player/play/9.7471162?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/cd00caf5-505e-4244-9d3e-f2cae36a1a12,1797432631389/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C248%2C6000%2C3375%29%3B' alt='Hardware of a computer' width='620' height='349' title='A quantum computer build by Canadian company Xanadu. Existing quantum compters aren&apos;t powerful enough yet to pose a risk to cybersecurity, but experts say they one day could easily crack the encryption systems we rely on to keep sensitive information secure.'/><p>As AI and quantum computing advance, Toronto security experts warn that the race to protect our data can't wait — and defences need to be in place "literally tomorrow.'</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 18:59:20 EST</pubDate>
-         <guid isPermaLink="false">9.7471162</guid>
-         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
