@@ -6,24 +6,13 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 22 Dec 2026 19:52:57 EST</lastBuildDate>
+      <lastBuildDate>Tue, 22 Dec 2026 20:45:30 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
-      <item>
-         <title><![CDATA[OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/openai-toronto-office-new-9.7471845?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/56f21e6f-3ef4-43f5-9d61-85f85962bdaa,1797981231979/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C47%2C5163%2C2904%29%3B' alt='A white background with black letters reading Open AI, with a black shadow on the left.' width='620' height='349' title='Attendees gather at the OpenAI DevDay 2026 conference, Tuesday, Sept. 29, 2026, in San Francisco. (AP Photo/Jeff Chiu)'/><p>OpenAI, the company behind ChatGPT, is launching an office in Toronto in what marks the U.S.-based company’s latest expansion, but experts are divided over what the move means for Canada's AI sovereignty.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 12:28:22 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471845</guid>
-         <dc:creator>Eleanor Yuneun Park</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
       <item>
          <title><![CDATA[10 micro-shelters under construction in Scarborough, but local councillor concerned about project]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/tiny-tiny-homes-micro-shelters-unhoused-people-scarborough-site-9.7472430?cmp=rss</link>
@@ -32,6 +21,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7472430</guid>
          <dc:creator>Muriel Draaisma, Dale Manucdoc</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/openai-toronto-office-new-9.7471845?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/56f21e6f-3ef4-43f5-9d61-85f85962bdaa,1797981231979/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C47%2C5163%2C2904%29%3B' alt='A white background with black letters reading Open AI, with a black shadow on the left.' width='620' height='349' title='Attendees gather at the OpenAI DevDay 2026 conference, Tuesday, Sept. 29, 2026, in San Francisco. (AP Photo/Jeff Chiu)'/><p>OpenAI, the company behind ChatGPT, is launching an office in Toronto in what marks the U.S.-based company’s latest expansion, but experts are divided over what the move means for Canada's AI sovereignty.</p>]]></description>
+         <pubDate>Tue, 22 Dec 2026 12:28:22 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7471845</guid>
+         <dc:creator>Eleanor Yuneun Park</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -46,7 +46,7 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Driver sentenced to prison time for collision involving Doug Ford]]></title>
+         <title><![CDATA[Driver sentenced for collision involving Doug Ford]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/driver-ontario-deadly-crash-doug-ford-collision-9.7472348?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/530bc4de-9c69-4cb2-b33b-bf2ab68804eb,1777315508788/full/max/0/default.jpg?im=Crop%2Crect%3D%2813%2C0%2C3557%2C2000%29%3B' alt='A court sketch.' width='620' height='349' title='L to r: Defence lawyer Barry Fox Crown attorney Sean Doyle Justice Ann Marina Elias Jaiwin Kirubananthan in prisoner’s box Newmarket April 27/26'/><p>Jaiwin Kirubananthan, who is serving a prison sentence for a crash that killed a father of three, has been handed an additional six months in custody for hitting a vehicle carrying Premier Doug Ford nearly a year ago.</p>]]></description>
          <pubDate>Tue, 22 Dec 2026 16:26:44 EST</pubDate>
@@ -78,7 +78,7 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[TTC to close parking lots at 2 uptown Toronto stations]]></title>
+         <title><![CDATA[TTC to close parking lots at 2 North York stations]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/ttc-commuter-parking-lots-closing-9.7471893?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/0631a964-d8cb-4576-883a-bc226cdfbabd,1797967913653/full/max/0/default.jpg?im=Crop%2Crect%3D%28285%2C126%2C1601%2C900%29%3B' alt='A big sign bearing a &quot;P&quot; in a red circle with a slash through it that reads &quot;permanent parking lot closure.&quot;' width='620' height='349' title='Starting as early as Dec. 31, the commuter parking lot at Yorkdale Station will be closed, according to the TTC. As early as Jan. 12, the parking lot at Pioneer Village Station will also close.'/><p>The Toronto Transit Commission is closing nearly 3,000 commuter parking lot spaces at two of its uptown Toronto stations over the next month.</p>]]></description>
          <pubDate>Tue, 22 Dec 2026 14:45:54 EST</pubDate>
