@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 23 Dec 2026 04:00:00 EST</lastBuildDate>
+      <lastBuildDate>Wed, 23 Dec 2026 05:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Metrolinx considering phased openings for 4 major GTA transit projects, CEO says]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-transit-projects-latest-9.7470756?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/81e08c23-e1ed-460d-8f1e-1e187bc5e1c2,1797959052927/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Metrolinx CEO Michael Lindsay sits in his office during an interview.' width='620' height='349' title='Metrolinx CEO Michael Lindsay answers questions from CBC Toronto in his office above Union Station.'/><p>Work is well underway on four major transit expansions in Toronto, but their completion is still years away. Metrolinx CEO Michael Lindsay says he's toying with opening them in phases when construction wraps.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7470756</guid>
+         <dc:creator>Isaac Callan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Should Toronto host more music residencies? This is why the city says yes]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/toronto-support-musician-residencies-backstreet-boys-boost-tourism-9.7460637?cmp=rss</link>
@@ -212,17 +223,6 @@ new information came to light during a criminal conviction review, Justice Minis
          <pubDate>Mon, 21 Dec 2026 18:13:49 EST</pubDate>
          <guid isPermaLink="false">9.7471084</guid>
          <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Oshawa's new mayor says city would benefit 'tremendously' if Durham region disbanded]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/oshawas-new-mayor-sets-sights-on-regional-reform-and-funding-redistribution-in-first-year-of-office-9.7463051?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/5be8075f-b883-4162-a6b6-f4431b4a77d9,1797443950464/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Man in suit sits down for interview in empty office.' width='620' height='349' title='Oshawa mayor Tito-Dante Marimpietri says he is proposing that the federal and provincial governments partner directly with the city on future projects, because of disproportionate funding distribution at the regional government level.'/><p>In a year-end interview with CBC News, in which he outlined his vision to “restore Oshawa’s presence” on the national stage, Oshawa mayor Tito-Dante Marimpietri said the city would benefit “tremendously” if the Region of Durham was disbanded and that he would be advocating for a three-way direct funding split between the federal and provincial governments instead.</p>]]></description>
-         <pubDate>Mon, 21 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7463051</guid>
-         <dc:creator>Christian D'Avino</dc:creator>
-         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
