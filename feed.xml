@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 24 Dec 2026 10:48:46 EST</lastBuildDate>
+      <lastBuildDate>Thu, 24 Dec 2026 11:54:46 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -35,13 +35,12 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[65-year-old man charged after fatal Newmarket hit-and-run]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/65-year-old-man-charged-newmarket-hit-and-run-9.7474338?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/7b1d019c-467b-441a-9209-089cfd475c81,1797905138030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Newmarket fatal hit and run' width='620' height='349' title='Newmarket fatal hit and run'/><p>A 65-year-man from Newmarket has been charged after allegedly failing to remain at the scene of a fatal collision on Monday that left a 71-year-old pedestrian dead.</p>]]></description>
-         <pubDate>Thu, 24 Dec 2026 10:48:46 EST</pubDate>
+         <title><![CDATA[One person dead after hit-and-run involving 2 pedestrians: police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-police-collision-pedestrian-hit-and-run-9.7474405?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/46db2395-18e1-46d4-b363-d8ddfb316727,1798129264772/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A police cruiser parked at the intersection of a city street, with flashing lights in front of yellow caution tape.' width='620' height='349' title='Emergency crews responded to reports of a collision involving two pedestrians at Queen Street W. and Bathurst Street at 1:20 a.m., police said in a post on the social media platform X.'/><p>One person is dead and another remains in hospital with life-threatening injuries after a hit-and-run in Toronto's downtown early Thursday morning, police say.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 11:54:46 EST</pubDate>
          <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7474338</guid>
-         <dc:creator>Linus Mulherin</dc:creator>
+         <guid isPermaLink="false">9.7474405</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -52,6 +51,17 @@
          <pubDate>Thu, 24 Dec 2026 04:00:00 EST</pubDate>
          <guid isPermaLink="false">9.7470743</guid>
          <dc:type>video</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[65-year-old man charged after fatal Newmarket hit-and-run]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/65-year-old-man-charged-newmarket-hit-and-run-9.7474338?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7b1d019c-467b-441a-9209-089cfd475c81,1797905138030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Newmarket fatal hit and run' width='620' height='349' title='Newmarket fatal hit and run'/><p>A 65-year-man from Newmarket has been charged after allegedly failing to remain at the scene of a fatal collision on Monday that left a 71-year-old pedestrian dead.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 10:48:46 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7474338</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
@@ -208,17 +218,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7472430</guid>
          <dc:creator>Muriel Draaisma, Dale Manucdoc</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/openai-toronto-office-new-9.7471845?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/56f21e6f-3ef4-43f5-9d61-85f85962bdaa,1797981231979/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C47%2C5163%2C2904%29%3B' alt='A white background with black letters reading Open AI, with a black shadow on the left.' width='620' height='349' title='Attendees gather at the OpenAI DevDay 2026 conference, Tuesday, Sept. 29, 2026, in San Francisco. (AP Photo/Jeff Chiu)'/><p>OpenAI, the company behind ChatGPT, is launching an office in Toronto in what marks the U.S.-based company’s latest expansion, but experts are divided over what the move means for Canada's AI sovereignty.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 12:28:22 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471845</guid>
-         <dc:creator>Eleanor Yuneun Park</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
