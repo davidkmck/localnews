@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 24 Dec 2026 15:33:59 EST</lastBuildDate>
+      <lastBuildDate>Thu, 24 Dec 2026 16:11:55 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Heavy wind and rains to batter southern Ontario, prompting weather alert]]></title>
+         <link>https://www.cbc.ca/news/canada/ontario/heavy-wind-rains-southern-ontario-christmas-eve-9.7474654?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7af67cdb-439e-43d7-9fd9-becd6260372a,1798146107519/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6000%2C3375%29%3B' alt='the toronto skyline' width='620' height='349' title='Environment Canada is forecasting heavy rain, high winds and freezing temperatures for Toronto on Christmas Eve.'/><p>Southern Ontario could be in for a stormy Christmas Eve as Environment Canada warns of high winds and heavy rain.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 16:11:55 EST</pubDate>
+         <category>News/Canada/Ontario</category>
+         <guid isPermaLink="false">9.7474654</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Toronto may have missed a measles outbreak, but work for Toronto Public Health still piled up]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/toronto-public-health-measles-9.7473426?cmp=rss</link>
@@ -207,17 +217,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471574</guid>
          <dc:creator>Sadeen Mohsen</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Flu, COVID-19 may be unwelcome guests at holiday gatherings. Will hospitals feel a Christmas crunch?]]></title>
-         <link>https://www.cbc.ca/news/health/christmas-holidays-flu-covid-19-hospitalizations-9.7471871?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/97fcdc33-529b-47f1-b8da-7db4cd5f6971,1798043195113/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C138%2C2661%2C1496%29%3B' alt='People sitting in chairs in a hospital emergency department waiting room.' width='620' height='349' title='Salle d’attente de l’urgence de l’hôpital Charles Lemoyne. La salle était très achalandée ce matin.  Sur la photo: Urgence, attente, 811, 8-1-1, Priorité, triage, patients, patient,  Photo prise à l’hôpital Charles Lemoyne, à Longueuil, Québec, Canada.'/><p>As families and friends gather for festive activities, there's a higher likelihood of passing around the flu or COVID-19, respiratory illnesses that doctors say have been on the rise leading into the holidays.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 14:10:38 EST</pubDate>
-         <category>News/Health</category>
-         <guid isPermaLink="false">9.7471871</guid>
-         <dc:creator>Nick Logan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
