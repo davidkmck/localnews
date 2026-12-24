@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 24 Dec 2026 08:13:52 EST</lastBuildDate>
+      <lastBuildDate>Thu, 24 Dec 2026 10:48:46 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -25,15 +25,6 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Blue Jays: Everything that happened in 2026]]></title>
-         <link>https://www.cbc.ca/player/play/9.7470743?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/506b2952-b6ca-4512-a208-4d214236ffd3,1797884403987/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C6000%2C3375%29%3B' alt='Toronto Blue Jays&apos; Jesus Sanchez, left, and Brett Bateman head to the dugout during third inning MLB baseball action against the Kansas City Royals in Toronto, on Wednesday, Aug. 26, 2026.' width='620' height='349' title='Toronto Blue Jays&apos; Jesus Sanchez, left, and Brett Bateman head to the dugout during third inning MLB baseball action against the Kansas City Royals in Toronto, on Wednesday, Aug. 26, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>In part two of an eight-part series on Toronto's sports teams, CBC's Greg Ross gives an inside look at a hard year for the Blue Jays who tried to live up to high expectations following their 2025 World Series run.</p>]]></description>
-         <pubDate>Thu, 24 Dec 2026 04:00:00 EST</pubDate>
-         <guid isPermaLink="false">9.7470743</guid>
-         <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
          <title><![CDATA[Bike Share Toronto sees surge in ridership with plans to expand program]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/bike-share-toronto-popularity-9.7473765?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/b661bf3c-e1fa-4263-8f51-6e73bb57d5a7,1798063175410/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C6000%2C3375%29%3B' alt='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan' width='620' height='349' title='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>Bike Share Toronto saw an increase in riders this year and plans are in the works to expand the program in parts of the city.</p>]]></description>
@@ -41,6 +32,26 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7473765</guid>
          <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[65-year-old man charged after fatal Newmarket hit-and-run]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/65-year-old-man-charged-newmarket-hit-and-run-9.7474338?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7b1d019c-467b-441a-9209-089cfd475c81,1797905138030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Newmarket fatal hit and run' width='620' height='349' title='Newmarket fatal hit and run'/><p>A 65-year-man from Newmarket has been charged after allegedly failing to remain at the scene of a fatal collision on Monday that left a 71-year-old pedestrian dead.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 10:48:46 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7474338</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Blue Jays: Everything that happened in 2026]]></title>
+         <link>https://www.cbc.ca/player/play/9.7470743?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/506b2952-b6ca-4512-a208-4d214236ffd3,1797884403987/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C6000%2C3375%29%3B' alt='Toronto Blue Jays&apos; Jesus Sanchez, left, and Brett Bateman head to the dugout during third inning MLB baseball action against the Kansas City Royals in Toronto, on Wednesday, Aug. 26, 2026.' width='620' height='349' title='Toronto Blue Jays&apos; Jesus Sanchez, left, and Brett Bateman head to the dugout during third inning MLB baseball action against the Kansas City Royals in Toronto, on Wednesday, Aug. 26, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>In part two of an eight-part series on Toronto's sports teams, CBC's Greg Ross gives an inside look at a hard year for the Blue Jays who tried to live up to high expectations following their 2025 World Series run.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 04:00:00 EST</pubDate>
+         <guid isPermaLink="false">9.7470743</guid>
+         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
@@ -208,16 +219,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471845</guid>
          <dc:creator>Eleanor Yuneun Park</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Is the HST rebate creating a 'tale of two markets'? An industry group says condo buyers left out]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/hst-rebate-9.7472647?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/ccbb754c-79ba-40cb-b0df-77e46a87ea16,1797983970725/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C8064%2C4536%29%3B' alt='Aerial (drone) images of construction of the Cielo Condos in the Annex. City skyline in the background.' width='620' height='349' title='Aerial (drone) images of construction of the Cielo Condos in the Annex. City skyline in the background.'/><p>The Building Industry and Land Development Association is calling for an adjustment to the ongoing HST rebate program so that purchasers of pre-construction highrise units can benefit, saying current restrictions are contributing to a "tale of two markets."</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 19:17:24 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7472647</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
