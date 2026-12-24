@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 24 Dec 2026 11:54:46 EST</lastBuildDate>
+      <lastBuildDate>Thu, 24 Dec 2026 13:38:42 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -25,22 +25,33 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Bike Share Toronto sees surge in ridership with plans to expand program]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/bike-share-toronto-popularity-9.7473765?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/b661bf3c-e1fa-4263-8f51-6e73bb57d5a7,1798063175410/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C6000%2C3375%29%3B' alt='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan' width='620' height='349' title='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>Bike Share Toronto saw an increase in riders this year and plans are in the works to expand the program in parts of the city.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 20:53:04 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7473765</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
          <title><![CDATA[One person dead after hit-and-run involving 2 pedestrians: police]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/toronto-police-collision-pedestrian-hit-and-run-9.7474405?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/46db2395-18e1-46d4-b363-d8ddfb316727,1798129264772/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A police cruiser parked at the intersection of a city street, with flashing lights in front of yellow caution tape.' width='620' height='349' title='Emergency crews responded to reports of a collision involving two pedestrians at Queen Street W. and Bathurst Street at 1:20 a.m., police said in a post on the social media platform X.'/><p>One person is dead and another remains in hospital with life-threatening injuries after a hit-and-run in Toronto's downtown early Thursday morning, police say.</p>]]></description>
          <pubDate>Thu, 24 Dec 2026 11:54:46 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7474405</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Rhinoclear nasal rinse product recalled for bacterial contamination]]></title>
+         <link>https://www.cbc.ca/news/health/rhinorinse-nasal-rinse-recall-bacteria-9.7474498?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/26014d05-3763-4fd1-8a86-ff886944fca1,1798136572946/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='a bag of nasal irrigation solution' width='620' height='349' title='Health Canada issues a recall advisory for one lot of Rhinorinse, a nasal irrigation solution produced by Rhinoclear, in five provinces on Thursday.'/><p>A nasal rinse solution produced by Rhinoclear is being recalled in Alberta, British Columbia, Manitoba, Ontario and Saskatchewan due to a bacterial contamination that’s affecting one lot of the product.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 13:25:35 EST</pubDate>
+         <category>News/Health</category>
+         <guid isPermaLink="false">9.7474498</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Bike Share Toronto sees surge in ridership with plans to expand program]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/bike-share-toronto-popularity-9.7473765?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/b661bf3c-e1fa-4263-8f51-6e73bb57d5a7,1798063175410/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C6000%2C3375%29%3B' alt='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan' width='620' height='349' title='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>Bike Share Toronto saw an increase in riders this year and plans are in the works to expand the program in parts of the city.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 20:53:04 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7473765</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -207,17 +218,6 @@
          <category>News/Health</category>
          <guid isPermaLink="false">9.7471871</guid>
          <dc:creator>Nick Logan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[10 micro-shelters under construction in Scarborough, but local councillor has concerns]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/tiny-tiny-homes-micro-shelters-unhoused-people-scarborough-site-9.7472430?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/e1551fc2-88d4-4979-89c9-fcab7dfcee00,1797977119333/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C708%2C5712%2C3213%29%3B' alt='Ryan Donais' width='620' height='349' title='Ryan Donais'/><p>Ten micro-shelters for unhoused people are under construction in Scarborough, but a local councillor is not convinced their location is the best fit for the neighbourhood.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 18:54:04 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7472430</guid>
-         <dc:creator>Muriel Draaisma, Dale Manucdoc</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
