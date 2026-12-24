@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 23 Dec 2026 17:02:28 EST</lastBuildDate>
+      <lastBuildDate>Wed, 23 Dec 2026 19:26:57 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[2 Brampton men killed in crash that left 4 dead in northern Ontario: police]]></title>
+         <link>https://www.cbc.ca/news/canada/manitoba/winnipeg-men-killed-collision-northern-ontario-highway-9.7473808?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.4136673,1687219235000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C4896%2C2754%29%3B' alt=' Ontario Provincial Police vehicles' width='620' height='349' title='Emergency crews and Wellington County OPP responded to the single-vehicle collision on the East-West Garafraxa Town Line Saturday night.'/><p>Provincial police say two men from Brampton, Ont., and two men from Winnipeg were killed when two tractor-trailers collided on a highway near Geraldton, Ont., last week. Police say officers and emergency crews responded to the crash on Highway 11 on the morning of Dec. 17.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 19:26:57 EST</pubDate>
+         <category>News/Canada/Manitoba</category>
+         <guid isPermaLink="false">9.7473808</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Toronto readies for high winds, freezing rain ahead of Christmas]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/high-winds-freezing-rain-ahead-of-christmas-9.7473523?cmp=rss</link>
@@ -25,11 +35,21 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Can Toronto's new council cover a $1.1-billion budget hole?]]></title>
-         <link>https://www.cbc.ca/player/play/9.7473623?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/f2f60fed-3eb1-4d36-a27d-bb4a76ec678d,1798062270866/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C600%2C5760%2C3240%29%3B' alt='City Hall of Toronto at Nathan Phillips square, Ontario, Canada.' width='620' height='349' title='City Hall of Toronto at Nathan Phillips square, Ontario, Canada. Photo ID:  189496562 Media Digital License'/><p>After a defining election in 2026, the city is faced with the challenge of filling a $1.1-billion budget hole. Two city hall journalists take a closer look at the year and unpack the challenges and dynamics as we head into 2027.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 16:44:56 EST</pubDate>
-         <guid isPermaLink="false">9.7473623</guid>
+         <title><![CDATA[Canadian Blood Services says it's responding to cybersecurity incident as donor centres remain open]]></title>
+         <link>https://www.cbc.ca/news/canada/ottawa/canadian-blood-services-cybersecurity-incident-9.7473953?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.5180649,1560895113000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B' alt='' width='620' height='349' title='The Canadian Blood Services says right now, their registry is almost 70 percent Caucasian. '/><p>Canadian Blood Services is alerting the public to a recent cybersecurity incident affecting the organization. In a release on Tuesday, it says it's responding to the incident and has taken immediate steps to contain it while working to restore affected systems.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 19:20:39 EST</pubDate>
+         <category>News/Canada/Ottawa</category>
+         <guid isPermaLink="false">9.7473953</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Where to celebrate New Year's Eve in Toronto]]></title>
+         <link>https://www.cbc.ca/player/play/9.7473941?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.6700974,1798070802079/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C332%2C4000%2C2250%29%3B' alt='A cluster of fireworks explosions hangs in a dark sky. People in silhouette hold up personal electronic devices.' width='620' height='349' title='The New Year&apos;s fireworks display over Toronto&apos;s inner harbour, photographed after midnight from Ireland Park, on Sunday, Jan. 1, 2023.  THE CANADIAN PRESS/ Tijana Martin'/><p>New Year's Eve in Toronto is just around the corner. And most of the city’s official programming is happening at the harbourfront. CBC's Tyler Cheese has everything you need to know.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 19:06:55 EST</pubDate>
+         <guid isPermaLink="false">9.7473941</guid>
          <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -42,6 +62,15 @@
          <guid isPermaLink="false">9.7473394</guid>
          <dc:creator>Gregory Strong</dc:creator>
          <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Can Toronto's new council cover a $1.1-billion budget hole?]]></title>
+         <link>https://www.cbc.ca/player/play/9.7473623?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/f2f60fed-3eb1-4d36-a27d-bb4a76ec678d,1798062270866/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C600%2C5760%2C3240%29%3B' alt='City Hall of Toronto at Nathan Phillips square, Ontario, Canada.' width='620' height='349' title='City Hall of Toronto at Nathan Phillips square, Ontario, Canada. Photo ID:  189496562 Media Digital License'/><p>After a defining election in 2026, the city is faced with the challenge of filling a $1.1-billion budget hole. Two city hall journalists take a closer look at the year and unpack the challenges and dynamics as we head into 2027.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 16:44:56 EST</pubDate>
+         <guid isPermaLink="false">9.7473623</guid>
+         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
@@ -190,38 +219,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471893</guid>
          <dc:creator>Alina Snisarenko</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto man charged after police discover $1M worth of illegal drugs]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-man-charged-one-million-dollars-drugs-found-9.7471810?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/b311b298-db07-46a1-b742-0c45692fe7d9,1797958068639/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Stacks of seized drugs displayed around a Peel Regional Police podium at police headquarters.' width='620' height='349' title='While executing two search warrants, police found a large amount of illicit substances including one kilogram of fentanyl, one kilogram of cocaine, 1.2 kilograms of ecstasy, 200 grams of methamphetamines and firearm-related paraphernalia, Peel police say.'/><p>A 37-year-old Toronto man is facing dozens of charges after a Peel police investigation discovered about $1 million worth of drugs, a firearm and ammunition, police said Tuesday.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 12:09:25 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471810</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Tiny worlds: why some Torontonians are taking refuge in miniatures]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-miniatures-resurgence-popularity-social-media-9.7460554?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/4b014404-7432-4caf-a4d0-ae26d50c010f,1797361483544/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C1915%2C1077%29%3B' alt='Image showcases a room inside a dollhouse' width='620' height='349' title='A room in one of Martha McLean&apos;s dollhouses. She is a member of the Miniature Enthusiasts of Toronto, established in 1976.'/><p>Miniatures are having a moment worldwide and here, in Toronto. There are no global figures measuring the miniature market. However, Miniatures.com, one of the leading American retailers in the sector, has seen its net revenue more than triple over the past two years, according to The Economist.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7460554</guid>
-         <dc:creator>Sarah Tomlinson</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Woman found dead after explosion at Richmond Hill believed to be encampment site: police]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/woman-dead-richmond-hill-explosion-9.7471554?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/f356cb50-cd8f-4032-96e9-87515bf6230b,1796865882295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C1790%2C1006%29%3B' alt='Investigators are asking anyone who may have seen or heard anything to contact police or Crime Stoppers. (Jeremy Cohn/CBC)' width='620' height='349' title='Investigators are asking anyone who may have seen or heard anything to contact police or Crime Stoppers. (Jeremy Cohn/CBC)'/><p>A 25-year-old woman is dead after an explosion on Sunday in an area of Richmond Hill believed to be an encampment, York police say.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 10:36:31 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471554</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
