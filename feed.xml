@@ -6,13 +6,22 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 23 Dec 2026 23:01:10 EST</lastBuildDate>
+      <lastBuildDate>Thu, 24 Dec 2026 04:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Blue Jays: Everything that happened in 2026]]></title>
+         <link>https://www.cbc.ca/player/play/9.7470743?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/506b2952-b6ca-4512-a208-4d214236ffd3,1797884403987/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C6000%2C3375%29%3B' alt='Toronto Blue Jays&apos; Jesus Sanchez, left, and Brett Bateman head to the dugout during third inning MLB baseball action against the Kansas City Royals in Toronto, on Wednesday, Aug. 26, 2026.' width='620' height='349' title='Toronto Blue Jays&apos; Jesus Sanchez, left, and Brett Bateman head to the dugout during third inning MLB baseball action against the Kansas City Royals in Toronto, on Wednesday, Aug. 26, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>In part two of an eight-part series on Toronto's sports teams, CBC's Greg Ross gives an inside look at a hard year for the Blue Jays who tried to live up to high expectations following their 2025 World Series run.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 04:00:00 EST</pubDate>
+         <guid isPermaLink="false">9.7470743</guid>
+         <dc:type>video</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Bike Share Toronto sees surge in ridership with plans to expand program]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/bike-share-toronto-popularity-9.7473765?cmp=rss</link>
@@ -207,17 +216,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471574</guid>
          <dc:creator>Sadeen Mohsen</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Auto thefts down, safety concerns persist: Peel's police chief reflects on 2026]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/peel-police-chief-year-ender-2026-2027-9.7469480?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/9b160ed1-daa8-4312-aee2-8500262b00c2,1797776925382/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B' alt='two men sitting at a table' width='620' height='349' title='Peel Regional Police Chief Nishan Duraiappah sits down with CBC News Peel for a one-on-one interview looking back at 2026 and highlighting his priorities for 2027.'/><p>In a year-end interview with CBC News Peel, the region's police Chief Nishan Duraiappah says 2026 saw some key progress made while adding that officers have learned lessons about how they can address some of the region's biggest crime issues.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 11:16:10 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7469480</guid>
-         <dc:creator>Dana Roberts</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
