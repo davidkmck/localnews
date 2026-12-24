@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 23 Dec 2026 19:26:57 EST</lastBuildDate>
+      <lastBuildDate>Wed, 23 Dec 2026 20:53:04 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Bike Share Toronto sees increase in ridership with plans to expand program]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/bike-share-toronto-popularity-9.7473765?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/b661bf3c-e1fa-4263-8f51-6e73bb57d5a7,1798063175410/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C6000%2C3375%29%3B' alt='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan' width='620' height='349' title='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>Bike Share Toronto saw an increase in riders this year and plans are in the works to expand the program in parts of the city.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 20:53:04 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7473765</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[2 Brampton men killed in crash that left 4 dead in northern Ontario: police]]></title>
          <link>https://www.cbc.ca/news/canada/manitoba/winnipeg-men-killed-collision-northern-ontario-highway-9.7473808?cmp=rss</link>
@@ -208,17 +218,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7469480</guid>
          <dc:creator>Dana Roberts</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[TTC to close parking lots at 2 North York stations]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/ttc-commuter-parking-lots-closing-9.7471893?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/0631a964-d8cb-4576-883a-bc226cdfbabd,1797967913653/full/max/0/default.jpg?im=Crop%2Crect%3D%28285%2C126%2C1601%2C900%29%3B' alt='A big sign bearing a &quot;P&quot; in a red circle with a slash through it that reads &quot;permanent parking lot closure.&quot;' width='620' height='349' title='Starting as early as Dec. 31, the commuter parking lot at Yorkdale Station will be closed, according to the TTC. As early as Jan. 12, the parking lot at Pioneer Village Station will also close.'/><p>The Toronto Transit Commission is closing nearly 3,000 commuter parking lot spaces at two of its uptown Toronto stations over the next month.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 14:45:54 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471893</guid>
-         <dc:creator>Alina Snisarenko</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
