@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 23 Dec 2026 20:53:04 EST</lastBuildDate>
+      <lastBuildDate>Wed, 23 Dec 2026 21:28:41 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,12 +14,23 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[Bike Share Toronto sees increase in ridership with plans to expand program]]></title>
+         <title><![CDATA[Bike Share Toronto sees surge in ridership with plans to expand program]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/bike-share-toronto-popularity-9.7473765?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/b661bf3c-e1fa-4263-8f51-6e73bb57d5a7,1798063175410/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C6000%2C3375%29%3B' alt='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan' width='620' height='349' title='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>Bike Share Toronto saw an increase in riders this year and plans are in the works to expand the program in parts of the city.</p>]]></description>
          <pubDate>Wed, 23 Dec 2026 20:53:04 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7473765</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Toronto readies for high winds, heavy rain ahead of Christmas]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/high-winds-freezing-rain-ahead-of-christmas-9.7473523?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/5df1589c-6049-4720-9d54-67f8fd8a8607,1798054156819/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C168%2C5683%2C3196%29%3B' alt='a woman scrapes ice off her car' width='620' height='349' title='Environment Canada is forecasting rain, heavy winds and freezing temperatures for Toronto from Wednesday to Thursday.'/><p>The city of Toronto says it's activated its winter response plan as it prepares for heavy rain, high winds and freezing temperatures overnight Wednesday into Thursday.</p>]]></description>
+         <pubDate>Wed, 23 Dec 2026 14:51:06 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7473523</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -30,17 +41,6 @@
          <pubDate>Wed, 23 Dec 2026 19:26:57 EST</pubDate>
          <category>News/Canada/Manitoba</category>
          <guid isPermaLink="false">9.7473808</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto readies for high winds, freezing rain ahead of Christmas]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/high-winds-freezing-rain-ahead-of-christmas-9.7473523?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/5df1589c-6049-4720-9d54-67f8fd8a8607,1798054156819/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C168%2C5683%2C3196%29%3B' alt='a woman scrapes ice off her car' width='620' height='349' title='Environment Canada is forecasting rain, heavy winds and freezing temperatures for Toronto from Wednesday to Thursday.'/><p>The City of Toronto is activating its winter response plan as it prepares for rain, high winds and freezing temperatures from Wednesday through Thursday.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 14:51:06 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7473523</guid>
-         <dc:creator>Linus Mulherin</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
