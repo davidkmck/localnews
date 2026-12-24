@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 24 Dec 2026 16:11:55 EST</lastBuildDate>
+      <lastBuildDate>Thu, 24 Dec 2026 17:03:24 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[17-year-old charged, police searching for 3 suspects in Etobicoke home invasion]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/17-year-old-charged-in-etobicoke-home-invasion-9.7474674?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/ecf14a4b-9452-44db-af5c-6fb16d517653,1798148585432/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1180%2C663%29%3B' alt='Tps stock' width='620' height='349' title='Tps stock'/><p>Toronto police arrested and charged a 17-year-old and say they are searching for three suspects in connection to a home invasion Thursday morning in Etobicoke.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 17:03:24 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7474674</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Heavy wind and rains to batter southern Ontario, prompting weather alert]]></title>
          <link>https://www.cbc.ca/news/canada/ontario/heavy-wind-rains-southern-ontario-christmas-eve-9.7474654?cmp=rss</link>
@@ -206,17 +216,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7472386</guid>
          <dc:creator>Mercedes Gaztambide</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Parts of Ontario will get 'way above average' temperatures just before Christmas]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/rain-warm-weather-christmas-toronto-9.7471574?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/188cab55-72c8-4e05-8b4e-34c32a41f712,1797953292224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C306%2C5881%2C3308%29%3B' alt='Pedestrians crossing King Street on Simcoe with umbrellas in rainy weather.' width='620' height='349' title='Toronto could see up to 15 millimetres of rain on Wednesday with more to come on Christmas eve, according to Environment Canada.'/><p>As the winter holidays begin, Toronto will be enjoying a strange warm weather episode just before flurries kick in.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 10:54:40 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471574</guid>
-         <dc:creator>Sadeen Mohsen</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
