@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 24 Dec 2026 05:00:00 EST</lastBuildDate>
+      <lastBuildDate>Thu, 24 Dec 2026 06:12:41 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -61,6 +61,17 @@
          <pubDate>Wed, 23 Dec 2026 19:26:57 EST</pubDate>
          <category>News/Canada/Manitoba</category>
          <guid isPermaLink="false">9.7473808</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Bernie Farber, former head of Canadian Jewish Congress and prominant anti-hate advocate, dead at 75]]></title>
+         <link>https://www.cbc.ca/news/canada/ottawa/bernie-farber-dead-at-75-9.7474075?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.4174463,1759891839000/full/max/0/default.jpg?im=Crop%2Crect%3D%28192%2C132%2C3072%2C1728%29%3B' alt='A man with a blue blazer and tie and glasses. ' width='620' height='349' title='Bernie Farber says racially-motivated violence is at a &apos;major peak&apos; in both the U.S. and Canada.'/><p>Bernie Farber, the former head of the Canadian Jewish Congress, has died at the age of 75. Farber's passing was announced on social media by the Centre for Israel and Jewish Affairs on Wednesday. Farber was a vocal advocate for Canada's Jewish community, working for the Canadian Jewish Congress from 1984 to 2011 and eventually rising to become the organization's CEO.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 06:12:41 EST</pubDate>
+         <category>News/Canada/Ottawa</category>
+         <guid isPermaLink="false">9.7474075</guid>
+         <dc:creator>Liam Baker</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -207,16 +218,6 @@
          <pubDate>Tue, 22 Dec 2026 19:17:24 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7472647</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Natalie Spooner scores twice, Sceptres beat Sirens 4-2 in PWHL]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/hkn-sirens-sceptres-9.7472764?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/2bd3bce2-d1c7-4798-8de2-cc18925f5344,1797994851722/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C113%2C5888%2C3312%29%3B' alt='Toronto Sceptres&apos; Natalie Spooner (24) celebrates her goal against the New York Sirens during first period PWHL hockey action in Toronto on Tuesday, Dec. 22, 2026. THE CANADIAN PRESS/Frank Gunn' width='620' height='349' title='Toronto Sceptres&apos; Natalie Spooner (24) celebrates her goal against the New York Sirens during first period PWHL hockey action in Toronto on Tuesday, Dec. 22, 2026. THE CANADIAN PRESS/Frank Gunn'/><p>Natalie Spooner scored twice, including with a short-handed go-ahead goal, as the Toronto Sceptres beat the New York Sirens 4-2 on Tuesday night in the Professional Women’s Hockey League.</p>]]></description>
-         <pubDate>Tue, 22 Dec 2026 22:06:15 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7472764</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
