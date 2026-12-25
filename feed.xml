@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Fri, 25 Dec 2026 05:00:00 EST</lastBuildDate>
+      <lastBuildDate>Fri, 25 Dec 2026 13:57:26 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,24 +14,13 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[Will driverless cars work in Toronto winters? Experts say it'll be a challenge]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two Waymo vehicles parked in a snow-covered field.' width='620' height='349' title='With service expected to launch in Toronto in 2028, the automated driverless taxi service says it&apos;s testing its vehicles in Alaska as well as in simulations to train it for winter conditions.'/><p>As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 05:00:00 EST</pubDate>
+         <title><![CDATA[Toronto holiday food bank donations down from last year: Daily Bread CEO]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B' alt='People working at a food bank.' width='620' height='349' title='Volunteers sort and pack food donations at the Daily Bread Food Bank’s spring public food sort in Toronto, on Saturday, April 4, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 13:57:26 EST</pubDate>
          <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7463990</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Why 'neuralese' has AI safety experts so worried]]></title>
-         <link>https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/daf2430b-d421-49bd-8c66-de9c2757895c,1791994845194/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C359%2C4032%2C2268%29%3B' alt='The words &quot;Artificial Intelligence&quot; overlaying dense, colorful lines of PyTorch and deep learning computer code displayed on a dark screen.' width='620' height='349' title=''/><p>At a time when each day brings news of another cyberattack and warnings of an "AI catastrophe," the idea of AI agents lying and cheating while speaking in a secret language may seem downright dystopian. But the concept of neuralese stretches back to the beginnings of the AI revolution.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/World</category>
-         <guid isPermaLink="false">9.7472280</guid>
-         <dc:creator>Eli Glasner</dc:creator>
+         <guid isPermaLink="false">9.7474879</guid>
+         <dc:creator>Sadeen Mohsen</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -47,9 +36,41 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Driver wanted for attempted murder after 'targeted' hit and run]]></title>
+         <title><![CDATA[Will driverless cars work in Toronto winters? Experts say it'll be a challenge]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two Waymo vehicles parked in a snow-covered field.' width='620' height='349' title='With service expected to launch in Toronto in 2028, the automated driverless taxi service says it&apos;s testing its vehicles in Alaska as well as in simulations to train it for winter conditions.'/><p>As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7463990</guid>
+         <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[David Willmot, top horse breeder and former Woodbine Entertainment CEO, dies]]></title>
+         <link>https://www.cbc.ca/news/entertainment/david-willmot-dead-9.7474728?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/c3117852-5999-4ee3-b560-9fb44f9c7d14,1798154358985/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C38%2C3500%2C1968%29%3B' alt='A man in a top hat talks to Queen Elizabeth' width='620' height='349' title='Britain&apos;s Queen Elizabeth and David Willmot, Chairman of the Woodbine Entertainment Group, walk to the winner&apos;s circle after the 151st Queen&apos;s Plate horse race in Toronto July 4, 2010.  REUTERS/Fred Thornhill (CANADA - Tags: ROYALS SPORT HORSE RACING)'/><p>Former Woodbine Entertainment president, CEO and chairman David Willmot has died. Born in 1950 in St. Catharines, Ont., Willmot was president and CEO from 1995-2010 and chairman from 2001-2012.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 18:35:00 EST</pubDate>
+         <category>News/Entertainment</category>
+         <guid isPermaLink="false">9.7474728</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Why 'neuralese' has AI safety experts so worried]]></title>
+         <link>https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/daf2430b-d421-49bd-8c66-de9c2757895c,1791994845194/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C359%2C4032%2C2268%29%3B' alt='The words &quot;Artificial Intelligence&quot; overlaying dense, colorful lines of PyTorch and deep learning computer code displayed on a dark screen.' width='620' height='349' title=''/><p>At a time when each day brings news of another cyberattack and warnings of an "AI catastrophe," the idea of AI agents lying and cheating while speaking in a secret language may seem downright dystopian. But the concept of neuralese stretches back to the beginnings of the AI revolution.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/World</category>
+         <guid isPermaLink="false">9.7472280</guid>
+         <dc:creator>Eli Glasner</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Driver wanted for attempted murder after 'targeted' hit-and-run: Toronto police]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/driver-wanted-for-attempted-murder-after-targeted-hit-and-run-9.7474800?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/00baceaf-2fab-412a-9f1e-1e454e7f0af0,1797447720280/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C138%2C2653%2C1492%29%3B' alt='A yellow, circular badge on a navy sleeve.' width='620' height='349' title='A Toronto Police Service logo patch is shown in Toronto, on Tuesday, Sept. 5, 2023. THE CANADIAN PRESS/Spencer Colby'/><p>Toronto Police are seeking a suspect in an attempted murder investigation, after a Wednesday hit-and-run in the city’s east end.</p>]]></description>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.2542438,1392761865000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B' alt='' width='620' height='349' title='Toronto police.'/><p>Toronto Police are seeking a suspect in an attempted murder investigation, after a Wednesday hit-and-run in the city’s east end.</p>]]></description>
          <pubDate>Thu, 24 Dec 2026 20:57:42 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7474800</guid>
@@ -197,26 +218,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7473394</guid>
          <dc:creator>Gregory Strong</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Can Toronto's new council cover a $1.1-billion budget hole?]]></title>
-         <link>https://www.cbc.ca/player/play/9.7473623?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/f2f60fed-3eb1-4d36-a27d-bb4a76ec678d,1798062270866/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C600%2C5760%2C3240%29%3B' alt='City Hall of Toronto at Nathan Phillips square, Ontario, Canada.' width='620' height='349' title='City Hall of Toronto at Nathan Phillips square, Ontario, Canada. Photo ID:  189496562 Media Digital License'/><p>After a defining election in 2026, the city is faced with the challenge of filling a $1.1-billion budget hole. Two city hall journalists take a closer look at the year and unpack the challenges and dynamics as we head into 2027.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 16:44:56 EST</pubDate>
-         <guid isPermaLink="false">9.7473623</guid>
-         <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Metrolinx considering phased openings for 4 major Toronto transit projects, CEO says]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-transit-projects-latest-9.7470756?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/81e08c23-e1ed-460d-8f1e-1e187bc5e1c2,1797959052927/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Metrolinx CEO Michael Lindsay sits in his office during an interview.' width='620' height='349' title='Metrolinx CEO Michael Lindsay answers questions from CBC Toronto in his office above Union Station.'/><p>Work is well underway on four major transit expansions in Toronto, but their completion is still years away. Metrolinx CEO Michael Lindsay says he's toying with opening them in phases when construction wraps.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 05:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7470756</guid>
-         <dc:creator>Isaac Callan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
