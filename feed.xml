@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 24 Dec 2026 17:03:24 EST</lastBuildDate>
+      <lastBuildDate>Thu, 24 Dec 2026 20:57:42 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Driver wanted for attempted murder after 'targeted' hit and run]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/driver-wanted-for-attempted-murder-after-targeted-hit-and-run-9.7474800?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/00baceaf-2fab-412a-9f1e-1e454e7f0af0,1797447720280/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C138%2C2653%2C1492%29%3B' alt='A yellow, circular badge on a navy sleeve.' width='620' height='349' title='A Toronto Police Service logo patch is shown in Toronto, on Tuesday, Sept. 5, 2023. THE CANADIAN PRESS/Spencer Colby'/><p>Toronto Police are seeking a suspect in an attempted murder investigation, after a Wednesday hit-and-run in the city’s east end.</p>]]></description>
+         <pubDate>Thu, 24 Dec 2026 20:57:42 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7474800</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[17-year-old charged, police searching for 3 suspects in Etobicoke home invasion]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/17-year-old-charged-in-etobicoke-home-invasion-9.7474674?cmp=rss</link>
@@ -205,17 +215,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7460637</guid>
          <dc:creator>Kirthana Sasitharan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Dog owners beware: experts say warm weather is extending tick season]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/tick-season-extended-9.7472386?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/b0aa694a-56a0-4e8b-a490-53247efc7e2f,1797975929795/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B' alt='a collage of a dog getting its ears checked and images of ticks' width='620' height='349' title='Ticks look for blood meals in dogs and can often burrow into folds like the ears or neck. When they eat, they become engorged.'/><p>Ticks aren't taking winter off this year. Mild temperatures mean they are sticking around longer and posing a threat to our four-legged friends. Vets and experts weigh in on why and how to protect your dog.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 12:20:52 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7472386</guid>
-         <dc:creator>Mercedes Gaztambide</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
