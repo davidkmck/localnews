@@ -6,13 +6,46 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 24 Dec 2026 20:57:42 EST</lastBuildDate>
+      <lastBuildDate>Fri, 25 Dec 2026 05:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Will driverless cars work in Toronto winters? Experts say it'll be a challenge]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two Waymo vehicles parked in a snow-covered field.' width='620' height='349' title='With service expected to launch in Toronto in 2028, the automated driverless taxi service says it&apos;s testing its vehicles in Alaska as well as in simulations to train it for winter conditions.'/><p>As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7463990</guid>
+         <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Why 'neuralese' has AI safety experts so worried]]></title>
+         <link>https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/daf2430b-d421-49bd-8c66-de9c2757895c,1791994845194/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C359%2C4032%2C2268%29%3B' alt='The words &quot;Artificial Intelligence&quot; overlaying dense, colorful lines of PyTorch and deep learning computer code displayed on a dark screen.' width='620' height='349' title=''/><p>At a time when each day brings news of another cyberattack and warnings of an "AI catastrophe," the idea of AI agents lying and cheating while speaking in a secret language may seem downright dystopian. But the concept of neuralese stretches back to the beginnings of the AI revolution.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/World</category>
+         <guid isPermaLink="false">9.7472280</guid>
+         <dc:creator>Eli Glasner</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[What's open and closed in Toronto on Christmas Day]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/open-closed-christmas-2026-toronto-9.7471980?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/4374d32a-478d-4595-82e4-4ff4ea2228ad,1797963466935/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C293%2C5000%2C2812%29%3B' alt='People gathered to skate in Toronto' width='620' height='349' title='Toronto City Hall, Christmas, TORONTO sign, ice skating rink, night, lights Toronto, Ontario, CRD Nov 30 2015'/><p>A guide to what is open and closed across Toronto on Christmas Day, detailing holiday schedules for transit, city services, retail stores, shopping malls and recreational attractions.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7471980</guid>
+         <dc:creator>Ishitaa Chopra</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Driver wanted for attempted murder after 'targeted' hit and run]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/driver-wanted-for-attempted-murder-after-targeted-hit-and-run-9.7474800?cmp=rss</link>
@@ -184,37 +217,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7470756</guid>
          <dc:creator>Isaac Callan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Boy under 12 in stable condition after Mississauga stabbing: police]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/mississauga-stabbing-youth-life-threatening-police-9.7473196?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/0f18879e-4947-4a99-b155-ac227965fab6,1798054088148/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two white police cars are parked behind a yellow police tape, with houses in the background under a grey sky.' width='620' height='349' title=''/><p>A boy under 12 is in serious condition after a stabbing in Mississauga Wednesday morning, Peel Regional Police say.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 12:05:42 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7473196</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[2 arrested in fraud probe involving over 13,000 gift cards, police say]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/ont-gift-card-theft-9.7473520?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/fc0f1936-962d-4989-98b6-0581d2209db8,1798054432174/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C3891%2C2188%29%3B' alt='The Durham Regional Police East Division building is shown in Bowmanville, Ont. on Saturday March 15, 2025. THE CANADIAN PRESS/Doug Ives' width='620' height='349' title='The Durham Regional Police East Division building is shown in Bowmanville, Ont. on Saturday March 15, 2025. THE CANADIAN PRESS/Doug Ives'/><p>Police east of Toronto say they have charged two people and seized more than 13,000 gift cards in a theft and fraud investigation.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 14:46:40 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7473520</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Should Toronto host more music residencies? This is why the city says yes]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-support-musician-residencies-backstreet-boys-boost-tourism-9.7460637?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/a0df5c01-5bcf-4fc4-a511-305184e7d2d3,1792018100069/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C3741%2C2104%29%3B' alt='Five men stand on a big stage with bright lights, wearing all white and holding microphones, gesturing on stage during a live performance.' width='620' height='349' title='Kevin Richardson, from left, AJ McLean, Nick Carter, Howie Dorough, and Brian Littrell of the Backstreet Boys perform during BottleRock Napa Valley on Sunday, May 24, 2026, at the Napa Valley Expo in Napa, Calif.'/><p>As The Backstreet Boys get ready to perform 12 shows at the Rogers Centre in February, the City of Toronto wants to see more musicians take up residencies in the city, especially during off-peak periods to help boost the city's tourism industry.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7460637</guid>
-         <dc:creator>Kirthana Sasitharan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
