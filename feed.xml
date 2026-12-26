@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Fri, 25 Dec 2026 23:39:49 EST</lastBuildDate>
+      <lastBuildDate>Sat, 26 Dec 2026 04:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Foreign-trained doctors face many barriers to working here. This program lends a hand with 'medical English']]></title>
+         <link>https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/8cedf046-bc79-412f-9bcf-0b430d17341a,1797968012143/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B' alt='Two women sit in a dining room.' width='620' height='349' title='Ouassila Madani, right, meets with Dr. Janet Nuth weekly to go through mock patient-physician scenarios, but also to understand what some have called &apos;medical English.&apos;'/><p>The process for an internationally-trained physician can be lengthy, expensive, and difficult to navigate. That's why Health Education Language Pro (HELP) was created to help newcomer health-care workers understand medical culture in Canada as they try to get a job in health care.</p>]]></description>
+         <pubDate>Sat, 26 Dec 2026 04:00:00 EST</pubDate>
+         <category>Radio/White Coat, Black Art</category>
+         <guid isPermaLink="false">9.7470072</guid>
+         <dc:creator>Stephanie Dubois</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Don't delay winter tires because of warm weather, experts say]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/winter-tires-winter-weather-9.7474961?cmp=rss</link>
@@ -210,15 +221,6 @@
          <category>News/Canada/Ottawa</category>
          <guid isPermaLink="false">9.7473953</guid>
          <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Where to celebrate New Year's Eve in Toronto]]></title>
-         <link>https://www.cbc.ca/player/play/9.7473941?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.6700974,1798070802079/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C332%2C4000%2C2250%29%3B' alt='A cluster of fireworks explosions hangs in a dark sky. People in silhouette hold up personal electronic devices.' width='620' height='349' title='The New Year&apos;s fireworks display over Toronto&apos;s inner harbour, photographed after midnight from Ireland Park, on Sunday, Jan. 1, 2023.  THE CANADIAN PRESS/ Tijana Martin'/><p>New Year's Eve in Toronto is just around the corner. And most of the city’s official programming is happening at the harbourfront. CBC's Tyler Cheese has everything you need to know.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 19:06:55 EST</pubDate>
-         <guid isPermaLink="false">9.7473941</guid>
-         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
