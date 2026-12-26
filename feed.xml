@@ -14,17 +14,6 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[Man dead in Stoney Creek house fire]]></title>
-         <link>https://www.cbc.ca/news/canada/hamilton/man-dead-stoney-creek-house-fire-9.7474975?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/f956af79-c75b-4a45-b748-352307d3c159,1798292806854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B' alt='a police forensics officer walking' width='620' height='349' title='Hamilton emergency services say a man is dead after they responded to calls of a residential fire in Stoney Creek on Friday.'/><p>One man is dead after a residential fire in Stoney Creek on Christmas Day, according to Hamilton police and firefighters.</p>]]></description>
-         <pubDate>Sat, 26 Dec 2026 08:47:16 EST</pubDate>
-         <category>News/Canada/Hamilton</category>
-         <guid isPermaLink="false">9.7474975</guid>
-         <dc:creator>Linus Mulherin</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
          <title><![CDATA[A look back at Toronto's biggest stories in 2026]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/top-stories-toronto-ontario-2026-9.7467603?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/b43022c9-bc1e-4f52-ba0a-8396bfc35214,1797612556775/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B' alt='A collage of three photos of water being used to melt a large ice tower in a parking lot, Cristiano Ronaldo preparing to kick a ball and a crowd gathered around Mayor Olivia Chow.' width='620' height='349' title='A look back at some of the biggest stories of 2026 in Toronto, including the city melting the ice installation promoting Drake&apos;s newest album, Cristiano Ronaldo playing at the FIFA World Cup and Olivia Chow&apos;s victory in the municipal election.'/><p>Take a step back to review some of the biggest stories CBC Toronto has covered this year.</p>]]></description>
@@ -65,6 +54,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7463990</guid>
          <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Man dead in Stoney Creek house fire]]></title>
+         <link>https://www.cbc.ca/news/canada/hamilton/man-dead-stoney-creek-house-fire-9.7474975?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/f956af79-c75b-4a45-b748-352307d3c159,1798292806854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B' alt='a police forensics officer walking' width='620' height='349' title='Hamilton emergency services say a man is dead after they responded to calls of a residential fire in Stoney Creek on Friday.'/><p>One man is dead after a residential fire in Stoney Creek on Christmas Day, according to Hamilton police and firefighters.</p>]]></description>
+         <pubDate>Sat, 26 Dec 2026 08:47:16 EST</pubDate>
+         <category>News/Canada/Hamilton</category>
+         <guid isPermaLink="false">9.7474975</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
