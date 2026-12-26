@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Fri, 25 Dec 2026 22:07:40 EST</lastBuildDate>
+      <lastBuildDate>Fri, 25 Dec 2026 23:39:49 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Don't delay winter tires because of warm weather, experts say]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/winter-tires-winter-weather-9.7474961?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/d3087a40-4e1a-4dbc-94f4-f2903b8ea678,1798259183729/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5184%2C2916%29%3B' alt='Wintery road conditions.' width='620' height='349' title='Cars drive along Toronto&apos;s Lakeshore Drive as visibility diminishes through falling hail, snow, and rain in Toronto on April 14, 2018. THE CANADIAN PRESS/Cole Burston'/><p>If you've delayed putting winter tires on your vehicle because of scant snow across parts of southern Ontario, experts warn an unusually balmy December is no reason to skimp on road safety.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 23:39:49 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7474961</guid>
+         <dc:creator>Sharif Hassan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Will driverless cars work in Toronto winters? Experts say it'll be a challenge]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss</link>
@@ -25,13 +36,13 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[What's open and closed in Toronto on Christmas Day]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/open-closed-christmas-2026-toronto-9.7471980?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/4374d32a-478d-4595-82e4-4ff4ea2228ad,1797963466935/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C293%2C5000%2C2812%29%3B' alt='People gathered to skate in Toronto' width='620' height='349' title='Toronto City Hall, Christmas, TORONTO sign, ice skating rink, night, lights Toronto, Ontario, CRD Nov 30 2015'/><p>A guide to what is open and closed across Toronto on Christmas Day, detailing holiday schedules for transit, city services, retail stores, shopping malls and recreational attractions.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 04:00:00 EST</pubDate>
+         <title><![CDATA[Toronto holiday food bank donations down from last year: Daily Bread CEO]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B' alt='People working at a food bank.' width='620' height='349' title='Volunteers sort and pack food donations at the Daily Bread Food Bank’s spring public food sort in Toronto, on Saturday, April 4, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 13:57:26 EST</pubDate>
          <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471980</guid>
-         <dc:creator>Ishitaa Chopra</dc:creator>
+         <guid isPermaLink="false">9.7474879</guid>
+         <dc:creator>Sadeen Mohsen</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -43,17 +54,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7474939</guid>
          <dc:creator>Amy van den Berg</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto holiday food bank donations down from last year: Daily Bread CEO]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B' alt='People working at a food bank.' width='620' height='349' title='Volunteers sort and pack food donations at the Daily Bread Food Bank’s spring public food sort in Toronto, on Saturday, April 4, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 13:57:26 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7474879</guid>
-         <dc:creator>Sadeen Mohsen</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
