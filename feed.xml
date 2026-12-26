@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 26 Dec 2026 04:00:00 EST</lastBuildDate>
+      <lastBuildDate>Sat, 26 Dec 2026 05:14:04 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,7 +14,18 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[Foreign-trained doctors face many barriers to working here. This program lends a hand with 'medical English']]></title>
+         <title><![CDATA[A look back at Toronto's biggest stories in 2026]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/top-stories-toronto-ontario-2026-9.7467603?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/b43022c9-bc1e-4f52-ba0a-8396bfc35214,1797612556775/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B' alt='A collage of three photos of water being used to melt a large ice tower in a parking lot, Cristiano Ronaldo preparing to kick a ball and a crowd gathered around Mayor Olivia Chow.' width='620' height='349' title='A look back at some of the biggest stories of 2026 in Toronto, including the city melting the ice installation promoting Drake&apos;s newest album, Cristiano Ronaldo playing at the FIFA World Cup and Olivia Chow&apos;s victory in the municipal election.'/><p>Take a step back to review some of the biggest stories CBC Toronto has covered this year.</p>]]></description>
+         <pubDate>Sat, 26 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7467603</guid>
+         <dc:creator>Arrthy Thayaparan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them]]></title>
          <link>https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/8cedf046-bc79-412f-9bcf-0b430d17341a,1797968012143/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B' alt='Two women sit in a dining room.' width='620' height='349' title='Ouassila Madani, right, meets with Dr. Janet Nuth weekly to go through mock patient-physician scenarios, but also to understand what some have called &apos;medical English.&apos;'/><p>The process for an internationally-trained physician can be lengthy, expensive, and difficult to navigate. That's why Health Education Language Pro (HELP) was created to help newcomer health-care workers understand medical culture in Canada as they try to get a job in health care.</p>]]></description>
          <pubDate>Sat, 26 Dec 2026 04:00:00 EST</pubDate>
@@ -210,16 +221,6 @@
          <category>News/Canada/Ottawa</category>
          <guid isPermaLink="false">9.7474075</guid>
          <dc:creator>Liam Baker</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Canadian Blood Services says it's responding to cybersecurity incident as donor centres remain open]]></title>
-         <link>https://www.cbc.ca/news/canada/ottawa/canadian-blood-services-cybersecurity-incident-9.7473953?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.5180649,1560895113000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B' alt='' width='620' height='349' title='The Canadian Blood Services says right now, their registry is almost 70 percent Caucasian. '/><p>Canadian Blood Services is alerting the public to a recent cybersecurity incident affecting the organization. In a release on Tuesday, it says it's responding to the incident and has taken immediate steps to contain it while working to restore affected systems.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 19:20:39 EST</pubDate>
-         <category>News/Canada/Ottawa</category>
-         <guid isPermaLink="false">9.7473953</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
