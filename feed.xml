@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 26 Dec 2026 05:14:04 EST</lastBuildDate>
+      <lastBuildDate>Sat, 26 Dec 2026 08:47:16 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Man dead in Stoney Creek house fire]]></title>
+         <link>https://www.cbc.ca/news/canada/hamilton/man-dead-stoney-creek-house-fire-9.7474975?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/f956af79-c75b-4a45-b748-352307d3c159,1798292806854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B' alt='a police forensics officer walking' width='620' height='349' title='Hamilton emergency services say a man is dead after they responded to calls of a residential fire in Stoney Creek on Friday.'/><p>One man is dead after a residential fire in Stoney Creek on Christmas Day, according to Hamilton police and firefighters.</p>]]></description>
+         <pubDate>Sat, 26 Dec 2026 08:47:16 EST</pubDate>
+         <category>News/Canada/Hamilton</category>
+         <guid isPermaLink="false">9.7474975</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[A look back at Toronto's biggest stories in 2026]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/top-stories-toronto-ontario-2026-9.7467603?cmp=rss</link>
@@ -210,17 +221,6 @@
          <pubDate>Wed, 23 Dec 2026 19:26:57 EST</pubDate>
          <category>News/Canada/Manitoba</category>
          <guid isPermaLink="false">9.7473808</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Bernie Farber, former head of Canadian Jewish Congress and prominent anti-hate advocate, dead at 75]]></title>
-         <link>https://www.cbc.ca/news/canada/ottawa/bernie-farber-dead-at-75-9.7474075?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.4174463,1759891839000/full/max/0/default.jpg?im=Crop%2Crect%3D%28192%2C132%2C3072%2C1728%29%3B' alt='A man with a blue blazer and tie and glasses. ' width='620' height='349' title='Bernie Farber says racially-motivated violence is at a &apos;major peak&apos; in both the U.S. and Canada.'/><p>Bernie Farber, the former head of the Canadian Jewish Congress, has died at the age of 75. Farber's passing was announced on social media by the Centre for Israel and Jewish Affairs on Wednesday. Farber was a vocal advocate for Canada's Jewish community, working for the Canadian Jewish Congress from 1984 to 2011 and eventually rising to become the organization's CEO.</p>]]></description>
-         <pubDate>Thu, 24 Dec 2026 06:12:41 EST</pubDate>
-         <category>News/Canada/Ottawa</category>
-         <guid isPermaLink="false">9.7474075</guid>
-         <dc:creator>Liam Baker</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
