@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 26 Dec 2026 13:16:56 EST</lastBuildDate>
+      <lastBuildDate>Sat, 26 Dec 2026 17:00:12 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7467603</guid>
          <dc:creator>Arrthy Thayaparan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Ontario doctor urges permanent drug coverage for menopause cream after Pfizer pulls similar product]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/ontario-extend-drug-coverage-hormonal-vaginal-cream-9.7475081?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/ef007e39-8559-4ca8-99c6-8d269779b0e2,1798315182607/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C4200%2C2362%29%3B' alt='Person with mask walks across parking lot with Apotex on building in background.' width='620' height='349' title='Drug company Apotex Inc. has signed a deal to buy Searchlight Pharma Inc. Apotex workers are shown in Toronto on Friday, April 9, 2021. THE CANADIAN PRESS/Nathan Denette'/><p>Ontario says it will temporarily extend drug coverage to a hormone-replacement vaginal cream after the previous one it covered was discontinued. Updates to the Ontario Drug Benefit program posted online say Estragyn vaginal cream will be temporarily covered beginning on Dec. 30.</p>]]></description>
+         <pubDate>Sat, 26 Dec 2026 17:00:12 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475081</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -211,17 +221,6 @@
          <pubDate>Thu, 24 Dec 2026 04:00:00 EST</pubDate>
          <guid isPermaLink="false">9.7470743</guid>
          <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[65-year-old man charged after fatal Newmarket hit-and-run]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/65-year-old-man-charged-newmarket-hit-and-run-9.7474338?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/7b1d019c-467b-441a-9209-089cfd475c81,1797905138030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Newmarket fatal hit and run' width='620' height='349' title='Newmarket fatal hit and run'/><p>A 65-year-man from Newmarket has been charged after allegedly failing to remain at the scene of a fatal collision on Monday that left a 71-year-old pedestrian dead.</p>]]></description>
-         <pubDate>Thu, 24 Dec 2026 10:48:46 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7474338</guid>
-         <dc:creator>Linus Mulherin</dc:creator>
-         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
