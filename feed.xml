@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Fri, 25 Dec 2026 13:57:26 EST</lastBuildDate>
+      <lastBuildDate>Fri, 25 Dec 2026 18:41:34 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,13 +14,13 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[Toronto holiday food bank donations down from last year: Daily Bread CEO]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B' alt='People working at a food bank.' width='620' height='349' title='Volunteers sort and pack food donations at the Daily Bread Food Bank’s spring public food sort in Toronto, on Saturday, April 4, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 13:57:26 EST</pubDate>
+         <title><![CDATA[Will driverless cars work in Toronto winters? Experts say it'll be a challenge]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two Waymo vehicles parked in a snow-covered field.' width='620' height='349' title='With service expected to launch in Toronto in 2028, the automated driverless taxi service says it&apos;s testing its vehicles in Alaska as well as in simulations to train it for winter conditions.'/><p>As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 05:00:00 EST</pubDate>
          <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7474879</guid>
-         <dc:creator>Sadeen Mohsen</dc:creator>
+         <guid isPermaLink="false">9.7463990</guid>
+         <dc:creator>Olivia Piercey</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -36,13 +36,24 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Will driverless cars work in Toronto winters? Experts say it'll be a challenge]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two Waymo vehicles parked in a snow-covered field.' width='620' height='349' title='With service expected to launch in Toronto in 2028, the automated driverless taxi service says it&apos;s testing its vehicles in Alaska as well as in simulations to train it for winter conditions.'/><p>As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 05:00:00 EST</pubDate>
+         <title><![CDATA[Pedestrian dead after being hit by vehicles in Vaughan, police say]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/fatal-vaughan-pedestrian-collison-9.7474939?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.6331282,1669242388000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C780%2C438%29%3B' alt='A photo of a York Regional Police car.' width='620' height='349' title='York Regional Police are searching for suspects in connection with six home invasions.'/><p>A pedestrian is dead one day after they were struck by two vehicles in Vaughan, Ont., according to York police.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 18:41:25 EST</pubDate>
          <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7463990</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
+         <guid isPermaLink="false">9.7474939</guid>
+         <dc:creator>Amy van den Berg</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Toronto holiday food bank donations down from last year: Daily Bread CEO]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B' alt='People working at a food bank.' width='620' height='349' title='Volunteers sort and pack food donations at the Daily Bread Food Bank’s spring public food sort in Toronto, on Saturday, April 4, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.</p>]]></description>
+         <pubDate>Fri, 25 Dec 2026 13:57:26 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7474879</guid>
+         <dc:creator>Sadeen Mohsen</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -208,17 +219,6 @@
          <pubDate>Wed, 23 Dec 2026 19:06:55 EST</pubDate>
          <guid isPermaLink="false">9.7473941</guid>
          <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Newmarket's chief positivity officer, who spread optimism through the town, dies at 53]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/town-of-newmarket-jamie-boyle-chief-positivity-officer-dead-9.7473394?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/5a880ffa-8f83-4a58-a119-262b585e29e3,1798061803587/full/max/0/default.jpg?im=Crop%2Crect%3D%283097%2C1885%2C3796%2C2135%29%3B' alt='a man sits on a small hill' width='620' height='349' title='Newmarket&apos;s chief positivity officer Jamie Boyle died last week at 53.'/><p>Jamie Boyle, the Town of Newmarket's chief positivity officer, has died at 53. Boyle was responsible for raising spirits and spreading positivity in the community, a role he began during the COVID-19 pandemic.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 13:25:01 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7473394</guid>
-         <dc:creator>Gregory Strong</dc:creator>
-         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
