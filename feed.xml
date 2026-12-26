@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 26 Dec 2026 12:29:41 EST</lastBuildDate>
+      <lastBuildDate>Sat, 26 Dec 2026 13:16:56 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -32,6 +32,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475026</guid>
          <dc:creator>Jordan Omstead</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Man arrested, charged after Leslieville hit-and-run: TPS]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/man-arrested-attempted-murder-leslieville-tps-9.7475039?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.5439802,1579897345000/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C714%2C401%29%3B' alt='' width='620' height='349' title='Toronto police were called to a property on Brunswick Ave., south of Dupont St. on Wedensday afternoon after contractors unearthed remains.'/><p>A 23-year-old man has been arrested and charged with dangerous driving causing bodily harm and failing to remain at the scene after he allegedly struck another person with a vehicle in Leslieville, according to Toronto police.</p>]]></description>
+         <pubDate>Sat, 26 Dec 2026 13:16:56 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475039</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -210,17 +220,6 @@
          <pubDate>Thu, 24 Dec 2026 10:48:46 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7474338</guid>
-         <dc:creator>Linus Mulherin</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto readies for high winds, heavy rain ahead of Christmas]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/high-winds-freezing-rain-ahead-of-christmas-9.7473523?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/5df1589c-6049-4720-9d54-67f8fd8a8607,1798054156819/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C168%2C5683%2C3196%29%3B' alt='a woman scrapes ice off her car' width='620' height='349' title='Environment Canada is forecasting rain, heavy winds and freezing temperatures for Toronto from Wednesday to Thursday.'/><p>The city of Toronto says it's activated its winter response plan as it prepares for heavy rain, high winds and freezing temperatures overnight Wednesday into Thursday.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 14:51:06 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7473523</guid>
          <dc:creator>Linus Mulherin</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
