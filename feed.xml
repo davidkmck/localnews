@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 26 Dec 2026 19:24:51 EST</lastBuildDate>
+      <lastBuildDate>Sat, 26 Dec 2026 22:44:45 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -62,6 +62,16 @@
          <pubDate>Sat, 26 Dec 2026 13:16:56 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475039</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Sceptres slip past Havoc 3-2 in PWHL shootout]]></title>
+         <link>https://www.cbc.ca/sports/hockey/pwhl/toronto-sceptres-hamilton-havoc-recap-dec26-9.7475090?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/97a7c52f-bb62-44c9-8afe-4278459867eb,1798340394608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C332%2C5052%2C2841%29%3B' alt='Toronto Sceptres&apos; Kirsten Simms scores her third goal of the game against Hamilton Havoc goaltender Emma-Sofie Nordstrom (33) during third period PWHL hockey action in Toronto, on Tuesday, Dec. 8, 2026.' width='620' height='349' title='Toronto Sceptres&apos; Kirsten Simms, pictured on Dec. 8, scored the game winner in the shootout during Toronto&apos;s 3-2 win over the Hamilton Havoc on Saturday night in Hamilton.'/><p>The Hamilton Havoc forced the Toronto Sceptres into a Boxing Day shootout but fell 3-2, leaving the expansion squad (0-1-2-2) without a regulation win after their first five games, and last in the six-team Eastern Conference.</p>]]></description>
+         <pubDate>Sat, 26 Dec 2026 22:40:10 EST</pubDate>
+         <category>Sports/Hockey/PWHL</category>
+         <guid isPermaLink="false">9.7475090</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -211,16 +221,6 @@
          <category>News/Health</category>
          <guid isPermaLink="false">9.7474498</guid>
          <dc:creator>Linus Mulherin</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Bike Share Toronto sees surge in ridership with plans to expand program]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/bike-share-toronto-popularity-9.7473765?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/b661bf3c-e1fa-4263-8f51-6e73bb57d5a7,1798063175410/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C6000%2C3375%29%3B' alt='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan' width='620' height='349' title='A cyclist rides a Bike Share E-bike in a bike lane on Bloor Street West, travelling in a stretch set to be removed by the province, in Toronto, on Tuesday, Oct. 13, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>Bike Share Toronto saw an increase in riders this year and plans are in the works to expand the program in parts of the city.</p>]]></description>
-         <pubDate>Wed, 23 Dec 2026 20:53:04 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7473765</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
