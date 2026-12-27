@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 26 Dec 2026 17:00:12 EST</lastBuildDate>
+      <lastBuildDate>Sat, 26 Dec 2026 18:49:01 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -31,6 +31,16 @@
          <pubDate>Sat, 26 Dec 2026 17:00:12 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475081</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Man in his 70s in serious condition after being struck by public transit bus: York police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/man-70s-transit-bus-collision-york-viva-9.7475146?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.1307898,1378945152000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B' alt='' width='620' height='349' title=''/><p>A man in his 70s is in hospital with serious injuries after a collision involving a York Region Transit (YRT) Viva bus in Richmond Hill Saturday, according to the municipality and emergency services.</p>]]></description>
+         <pubDate>Sat, 26 Dec 2026 18:49:01 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475146</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -212,15 +222,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7473765</guid>
          <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Blue Jays: Everything that happened in 2026]]></title>
-         <link>https://www.cbc.ca/player/play/9.7470743?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/506b2952-b6ca-4512-a208-4d214236ffd3,1797884403987/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C6000%2C3375%29%3B' alt='Toronto Blue Jays&apos; Jesus Sanchez, left, and Brett Bateman head to the dugout during third inning MLB baseball action against the Kansas City Royals in Toronto, on Wednesday, Aug. 26, 2026.' width='620' height='349' title='Toronto Blue Jays&apos; Jesus Sanchez, left, and Brett Bateman head to the dugout during third inning MLB baseball action against the Kansas City Royals in Toronto, on Wednesday, Aug. 26, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>In part two of an eight-part series on Toronto's sports teams, CBC's Greg Ross gives an inside look at a hard year for the Blue Jays who tried to live up to high expectations following their 2025 World Series run.</p>]]></description>
-         <pubDate>Thu, 24 Dec 2026 04:00:00 EST</pubDate>
-         <guid isPermaLink="false">9.7470743</guid>
-         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
