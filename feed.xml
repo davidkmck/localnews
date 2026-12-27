@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sat, 26 Dec 2026 22:44:45 EST</lastBuildDate>
+      <lastBuildDate>Sun, 27 Dec 2026 00:20:04 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7467603</guid>
          <dc:creator>Arrthy Thayaparan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Search conducted after Toronto Islands ferry incident]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/ferry-toronto-islands-passenger-9.7475226?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/5cd7ae99-92f1-4107-a858-f0f540cec726,1798347587052/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C1174%2C660%29%3B' alt='Ferry incident Toronto.' width='620' height='349' title='Ferry incident Toronto.'/><p>First responders conducted a search of the waters near the Jack Layton Ferry Terminal late Saturday night after an incident with a passenger.</p>]]></description>
+         <pubDate>Sun, 27 Dec 2026 00:19:01 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475226</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -210,17 +220,6 @@
          <pubDate>Thu, 24 Dec 2026 11:54:46 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7474405</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Rhinoclear nasal rinse product recalled for bacterial contamination]]></title>
-         <link>https://www.cbc.ca/news/health/rhinorinse-nasal-rinse-recall-bacteria-9.7474498?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/26014d05-3763-4fd1-8a86-ff886944fca1,1798136572946/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='a bag of nasal irrigation solution' width='620' height='349' title='Health Canada issues a recall advisory for one lot of Rhinorinse, a nasal irrigation solution produced by Rhinoclear, in five provinces on Thursday.'/><p>A nasal rinse solution produced by Rhinoclear is being recalled in Alberta, British Columbia, Manitoba, Ontario and Saskatchewan due to a bacterial contamination that’s affecting one lot of the product.</p>]]></description>
-         <pubDate>Thu, 24 Dec 2026 13:25:35 EST</pubDate>
-         <category>News/Health</category>
-         <guid isPermaLink="false">9.7474498</guid>
-         <dc:creator>Linus Mulherin</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
