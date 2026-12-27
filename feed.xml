@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sun, 27 Dec 2026 04:00:00 EST</lastBuildDate>
+      <lastBuildDate>Sun, 27 Dec 2026 05:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Mississauga food bank turns cooking classes into fresh meal donations]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/eden-food-for-change-group-cooking-9.7472089?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/2156fb92-568c-407a-9509-fc89b325178e,1797969809768/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C165%2C5712%2C3213%29%3B' alt='Meals lay on a rack in front of volunteers packaging more meals for a foodbank.' width='620' height='349' title='Eden Food for Change&apos;s commercial kitchen offers corporations and groups cooking sessions to feed those in need.'/><p>At Eden Food for Change in Mississauga's west end, team-bonding events double as meal donations for the charity's food bank.</p>]]></description>
+         <pubDate>Sun, 27 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7472089</guid>
+         <dc:creator>Jayden Dill</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Police and experts say education and social supports are key to tackling youth crime in Toronto]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/tackling-youth-crime-toronto-9.7466087?cmp=rss</link>
@@ -210,17 +221,6 @@
          <pubDate>Thu, 24 Dec 2026 16:11:55 EST</pubDate>
          <category>News/Canada/Ontario</category>
          <guid isPermaLink="false">9.7474654</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto may have missed a measles outbreak, but work for Toronto Public Health still piled up]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-public-health-measles-9.7473426?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/75905b95-a4d7-4a10-bf1b-9cfcd219fa27,1798051494288/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C156%2C3000%2C1687%29%3B' alt='A measles rash is show on on someone&apos;s arm.' width='620' height='349' title='Measles rash.'/><p>The City of Toronto appears to have survived the 2024 to 2025 Ontario measles outbreak relatively unscathed. But while cases in the city remain low, the number of investigations to determine who has contracted the disease has grown significantly, burdening local public health staff.</p>]]></description>
-         <pubDate>Thu, 24 Dec 2026 05:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7473426</guid>
-         <dc:creator>Isaac Callan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
