@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sun, 27 Dec 2026 00:20:04 EST</lastBuildDate>
+      <lastBuildDate>Sun, 27 Dec 2026 04:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Police and experts say education and social supports are key to tackling youth crime in Toronto]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/tackling-youth-crime-toronto-9.7466087?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/ec91a3a2-7c74-4bf9-93a7-8a57bcf769fc,1797535640961/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C290%2C5568%2C3132%29%3B' alt='Toronto police Chief Myron Demkiw speaks during a news conference in Toronto.' width='620' height='349' title='Toronto police Chief Myron Demkiw says policing can only go so far to address youth crime and there needs to be a multi-sector approach.'/><p>From stricter punishments to social supports, police and youth crime experts weigh in on what tactics are needed to keep youth on a safe path forward as crime rates involving young people remain an issue in Toronto.</p>]]></description>
+         <pubDate>Sun, 27 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7466087</guid>
+         <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[A look back at Toronto's biggest stories in 2026]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/top-stories-toronto-ontario-2026-9.7467603?cmp=rss</link>
@@ -210,16 +221,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7473426</guid>
          <dc:creator>Isaac Callan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Woman, 29, dead after hit-and-run involving 2 pedestrians in Toronto's downtown: police]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-police-collision-pedestrian-hit-and-run-9.7474405?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/46db2395-18e1-46d4-b363-d8ddfb316727,1798129264772/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A police cruiser parked at the intersection of a city street, with flashing lights in front of yellow caution tape.' width='620' height='349' title='Emergency crews responded to reports of a collision involving two pedestrians at Queen Street W. and Bathurst Street at 1:20 a.m., police said in a post on the social media platform X.'/><p>A 29-year-old woman is dead and another person remains in hospital with life-threatening injuries after a hit-and-run in Toronto's downtown early Thursday morning, police say.</p>]]></description>
-         <pubDate>Thu, 24 Dec 2026 11:54:46 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7474405</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
