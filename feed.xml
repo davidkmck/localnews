@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Sun, 27 Dec 2026 12:47:50 EST</lastBuildDate>
+      <lastBuildDate>Sun, 27 Dec 2026 13:37:35 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,9 +14,9 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[Square One Shopping Centre reopens after safety concerns prompt Boxing Day closure]]></title>
+         <title><![CDATA[Disturbances by more than 200 youths at Square One prompted Boxing Day closure: police]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798388334268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C480%2C270%29%3B' alt='An exterior of Square One Shopping Centre' width='620' height='349' title='An exterior of Square One Shopping Centre'/><p>Square One Shopping Centre will be opening as usual Sunday after an incident at the Mississauga mall led to an early closure on Boxing Day for safety reasons, said a spokesperson.</p>]]></description>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798388334268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C480%2C270%29%3B' alt='An exterior of Square One Shopping Centre' width='620' height='349' title='An exterior of Square One Shopping Centre'/><p>Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a heightened security presence, a spokesperson said.</p>]]></description>
          <pubDate>Sun, 27 Dec 2026 09:49:28 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475291</guid>
@@ -42,6 +42,16 @@
          <pubDate>Sun, 27 Dec 2026 00:19:01 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475226</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[PWHL rescinds Roberts' one-game ban for illegal check to the head]]></title>
+         <link>https://www.cbc.ca/sports/hockey/pwhl/pwhl-rescinds-katelyn-roberts-illegal-check-to-head-9.7475331?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/2bc94999-ca05-42a3-9843-ea3d2d78dd55,1798395038576/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C142%2C4829%2C2716%29%3B' alt='A closeup of the PWHL logo prior to the game between the New York Sirens and the Toronto Sceptres at Prudential Center on December 18, 2024 in Newark, New Jersey. The game is the first home game in the Sirens&apos; second season in the PWHL.' width='620' height='349' title='The Professional Women&apos;s Hockey League announced Sunday that the one-game suspension assessed to New York Sirens forward Katelyn Roberts has been rescinded and replaced with a warning.'/><p>The Professional Women's Hockey League announced Sunday that the one-game suspension assessed to New York Sirens forward Katelyn Roberts has been rescinded and replaced with a warning.</p>]]></description>
+         <pubDate>Sun, 27 Dec 2026 13:11:40 EST</pubDate>
+         <category>Sports/Hockey/PWHL</category>
+         <guid isPermaLink="false">9.7475331</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -212,16 +222,6 @@
          <pubDate>Thu, 24 Dec 2026 20:57:42 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7474800</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[17-year-old charged, police searching for 3 suspects in Etobicoke home invasion]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/17-year-old-charged-in-etobicoke-home-invasion-9.7474674?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/ecf14a4b-9452-44db-af5c-6fb16d517653,1798148585432/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1180%2C663%29%3B' alt='Tps stock' width='620' height='349' title='Tps stock'/><p>Toronto police arrested and charged a 17-year-old and say they are searching for three suspects in connection to a home invasion Thursday morning in Etobicoke.</p>]]></description>
-         <pubDate>Thu, 24 Dec 2026 17:03:24 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7474674</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
