@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Mon, 28 Dec 2026 13:04:52 EST</lastBuildDate>
+      <lastBuildDate>Mon, 28 Dec 2026 14:35:25 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -42,6 +42,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475752</guid>
          <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Raptors star Barnes resumes on-court activities after suffering knee injury]]></title>
+         <link>https://www.cbc.ca/sports/basketball/nba/scottie-barnes-knee-injury-update-9.7475816?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/e622fa6d-0abe-43f7-ba88-4febfce908af,1798486460179/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C54%2C3479%2C1956%29%3B' alt='A men&apos;s basketball player dribbles during a game.' width='620' height='349' title='Toronto Raptors forward Scottie Barnes, seen during a game earlier in December, has resumed on-court activities after suffering a hyperextended right knee, the team announced Monday.'/><p>Toronto Raptors star Scottie Barnes has resumed on-court activities as part of his return-to-play progression, the NBA team said Monday.</p>]]></description>
+         <pubDate>Mon, 28 Dec 2026 14:35:25 EST</pubDate>
+         <category>Sports/Basketball/NBA</category>
+         <guid isPermaLink="false">9.7475816</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -212,17 +222,6 @@
          <category>Radio/White Coat, Black Art</category>
          <guid isPermaLink="false">9.7470072</guid>
          <dc:creator>Stephanie Dubois</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Will driverless cars work in Toronto winters? Experts say it'll be a challenge]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two Waymo vehicles parked in a snow-covered field.' width='620' height='349' title='With service expected to launch in Toronto in 2028, the automated driverless taxi service says it&apos;s testing its vehicles in Alaska as well as in simulations to train it for winter conditions.'/><p>As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 05:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7463990</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
