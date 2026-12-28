@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Mon, 28 Dec 2026 15:55:56 EST</lastBuildDate>
+      <lastBuildDate>Mon, 28 Dec 2026 16:41:29 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Cubans in Toronto react to U.S. airstrikes, voice mixed feelings about Trump administration's actions]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-cuba-reaction-us-havana-strikes-9.7475933?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/3e28d507-993b-4dfa-b80d-36fcbc9175d6,1798492317123/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C640%2C5712%2C3213%29%3B' alt='A man smiles at the camera, wearing a black cap and black short-sleeve shirt in front of a door coloured like the Cuban flag.' width='620' height='349' title='Felix King, owner and founder of Cubano Kings in Toronto, said he has &quot;mixed feelings&quot; about the strikes.'/><p>Some Cubans in Toronto are sharing mixed reactions after the U.S. launched military strikes on a naval shipyard in the country's capital, Havana, early Monday morning.</p>]]></description>
+         <pubDate>Mon, 28 Dec 2026 16:41:29 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475933</guid>
+         <dc:creator>Alina Snisarenko</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Durham Region's new chair on council size, affordability and a possible 6.5% property tax hike]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/durham-region-chair-kevin-ashe-interview-9.7462450?cmp=rss</link>
@@ -210,17 +221,6 @@
          <pubDate>Sat, 26 Dec 2026 22:40:10 EST</pubDate>
          <category>Sports/Hockey/PWHL</category>
          <guid isPermaLink="false">9.7475090</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Don't delay winter tires because of warm weather, experts say]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/winter-tires-winter-weather-9.7474961?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/d3087a40-4e1a-4dbc-94f4-f2903b8ea678,1798259183729/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5184%2C2916%29%3B' alt='Wintery road conditions.' width='620' height='349' title='Cars drive along Toronto&apos;s Lakeshore Drive as visibility diminishes through falling hail, snow, and rain in Toronto on April 14, 2018. THE CANADIAN PRESS/Cole Burston'/><p>If you've delayed putting winter tires on your vehicle because of scant snow across parts of southern Ontario, experts warn an unusually balmy December is no reason to skimp on road safety.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 23:39:49 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7474961</guid>
-         <dc:creator>Sharif Hassan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
