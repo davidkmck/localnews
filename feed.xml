@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Mon, 28 Dec 2026 14:35:25 EST</lastBuildDate>
+      <lastBuildDate>Mon, 28 Dec 2026 15:55:56 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7462450</guid>
          <dc:creator>Rochelle Raveendran</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Toronto police seeking public’s help in search for missing, vulnerable senior]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-police-search-missing-senior-9.7475857?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/eda73db8-47c7-4316-8fd1-aca41b1c7d25,1798489041758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C852%2C479%29%3B' alt='Manuel, 78, is described as as five feet and eight inches tall with a thin build and white hair.' width='620' height='349' title='Police say anyone with information about the location of the man or his bicycle should contact them immediately.'/><p>Toronto police are asking for the public’s help locating a missing and vulnerable 78-year-old man last seen biking in the city’s west end on Saturday</p>]]></description>
+         <pubDate>Mon, 28 Dec 2026 15:54:48 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475857</guid>
+         <dc:creator>Olivia Piercey</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -41,7 +52,6 @@
          <pubDate>Mon, 28 Dec 2026 13:03:29 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475752</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -211,17 +221,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7474961</guid>
          <dc:creator>Sharif Hassan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them]]></title>
-         <link>https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/8cedf046-bc79-412f-9bcf-0b430d17341a,1797968012143/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B' alt='Two women sit in a dining room.' width='620' height='349' title='Ouassila Madani, right, meets with Dr. Janet Nuth weekly to go through mock patient-physician scenarios, but also to understand what some have called &apos;medical English.&apos;'/><p>The process for an internationally-trained physician can be lengthy, expensive, and difficult to navigate. That's why Health Education Language Pro (HELP) was created to help newcomer health-care workers understand medical culture in Canada as they try to get a job in health care.</p>]]></description>
-         <pubDate>Sat, 26 Dec 2026 04:00:00 EST</pubDate>
-         <category>Radio/White Coat, Black Art</category>
-         <guid isPermaLink="false">9.7470072</guid>
-         <dc:creator>Stephanie Dubois</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
