@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Mon, 28 Dec 2026 06:08:02 EST</lastBuildDate>
+      <lastBuildDate>Mon, 28 Dec 2026 09:07:19 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,7 +14,7 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[Toronto Maple Leafs fire head coach Jim Hiller after 40 games]]></title>
+         <title><![CDATA[Toronto Maple Leafs fire Jim Hiller, hire Gerard Gallant as interim coach]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/jim-hiller-toronto-maple-leafs-fired-9.7475518?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/9faadc7a-c955-4597-916d-b3b29dec730a,1798454411750/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C46%2C5888%2C3312%29%3B' alt='Hockey players and coach on the bench' width='620' height='349' title='Toronto fired head coach Jim Hiller on Sunday night as the Maple Leafs languish in the Eastern Conference basement with a 12-21-7 record, including seven straight losses.'/><p>The Toronto Maple Leafs fired its first-year head coach on Sunday night as the Original Six franchise languishes in the Eastern Conference basement with a 12-21-7 record, including seven straight losses.</p>]]></description>
          <pubDate>Mon, 28 Dec 2026 06:08:02 EST</pubDate>
@@ -64,6 +64,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475356</guid>
          <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[She used to do manicures. Now she's building Canada's nuclear future]]></title>
+         <link>https://www.cbc.ca/news/canada/canada-nuclear-workforce-shortage-9.7465151?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/a5bd998b-c53b-469b-b476-f1de95db40b2,1797537580040/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Emma Heckbert wearing a hard hat and safety glasses on the factory floor at BWXT.' width='620' height='349' title='Emma Heckbert, a former esthetician, now works as a nuclear welder at BWXT in Cambridge, Ont., where she helps build steam generators for Canadian nuclear power plants.'/><p>Canada's nuclear industry needs tens of thousands of new workers over the next 25 years as it grapples with a slew of new builds and refurbishments, a coming wave of retirements and growing competition for talent.</p>]]></description>
+         <pubDate>Mon, 28 Dec 2026 00:00:00 EST</pubDate>
+         <category>News/Canada</category>
+         <guid isPermaLink="false">9.7465151</guid>
+         <dc:creator>Colin Butler</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -212,17 +223,6 @@
          <category>News/Canada/Hamilton</category>
          <guid isPermaLink="false">9.7474975</guid>
          <dc:creator>Linus Mulherin</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Toronto holiday food bank donations down from last year: Daily Bread CEO]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B' alt='People working at a food bank.' width='620' height='349' title='Volunteers sort and pack food donations at the Daily Bread Food Bank’s spring public food sort in Toronto, on Saturday, April 4, 2026. THE CANADIAN PRESS/Sammy Kogan'/><p>The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 13:57:26 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7474879</guid>
-         <dc:creator>Sadeen Mohsen</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
