@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Mon, 28 Dec 2026 04:00:00 EST</lastBuildDate>
+      <lastBuildDate>Mon, 28 Dec 2026 06:08:02 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Toronto Maple Leafs fire head coach Jim Hiller after 40 games]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/jim-hiller-toronto-maple-leafs-fired-9.7475518?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/9faadc7a-c955-4597-916d-b3b29dec730a,1798454411750/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C46%2C5888%2C3312%29%3B' alt='Hockey players and coach on the bench' width='620' height='349' title='Toronto fired head coach Jim Hiller on Sunday night as the Maple Leafs languish in the Eastern Conference basement with a 12-21-7 record, including seven straight losses.'/><p>The Toronto Maple Leafs fired its first-year head coach on Sunday night as the Original Six franchise languishes in the Eastern Conference basement with a 12-21-7 record, including seven straight losses.</p>]]></description>
+         <pubDate>Mon, 28 Dec 2026 06:08:02 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475518</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Durham Region's new chair on council size, affordability and a possible 6.5% property tax hike]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/durham-region-chair-kevin-ashe-interview-9.7462450?cmp=rss</link>
@@ -213,17 +223,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7474879</guid>
          <dc:creator>Sadeen Mohsen</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Pedestrian dead after being hit by vehicles in Vaughan, police say]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/fatal-vaughan-pedestrian-collison-9.7474939?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.6331282,1669242388000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C780%2C438%29%3B' alt='A photo of a York Regional Police car.' width='620' height='349' title='York Regional Police are searching for suspects in connection with six home invasions.'/><p>A pedestrian is dead one day after they were struck by two vehicles in Vaughan, Ont., according to York police.</p>]]></description>
-         <pubDate>Fri, 25 Dec 2026 18:41:25 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7474939</guid>
-         <dc:creator>Amy van den Berg</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
