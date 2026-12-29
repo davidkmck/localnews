@@ -6,24 +6,13 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 29 Dec 2026 10:36:18 EST</lastBuildDate>
+      <lastBuildDate>Tue, 29 Dec 2026 11:42:36 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
-      <item>
-         <title><![CDATA[What a Mississauga man's struggle with chronic homelessness reveals about life on the street]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/what-a-mississauga-man-s-struggle-with-chronic-homelessness-reveals-about-life-on-the-street-9.7461291?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/777c10af-c57c-47fa-86c9-982863d49a0a,1797286722062/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C398%2C5712%2C3213%29%3B' alt='Man wearing green t-shirt with yellow sleeves and cross chain standing outside UofT campus in downtown Toronto.' width='620' height='349' title='Brian Allen, 47, of Mississauga, Ont., has been chronically homeless over the last few years. He participated in a wrestling tournament to raise awareness about the challenges mental illness and homelessness play in securing housing and wants Peel Region to build more rent-geared-to-income housing.'/><p>A 47-year-old Mississauga man is sharing his experience of life on the street to highlight what he and others without housing face amid growing levels of homelessness in Peel Region.</p>]]></description>
-         <pubDate>Tue, 29 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7461291</guid>
-         <dc:creator>Isha Bhargava, Gaurav Bhatt</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
       <item>
          <title><![CDATA[Finance minister urges Ontario municipalities to rein in their spending]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/bethlenfalvy-year-end-interview-9.7471161?cmp=rss</link>
@@ -32,6 +21,27 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471161</guid>
          <dc:creator>Shawn Jeffords</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Police investigating homicide after 64-year-old man found dead in Scarborough]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/gary-wells-homicide-investigation-toronto-police-9.7476429?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/e286b0f2-347d-42af-85bd-0a7a14840493,1798561468222/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B' alt='Grainy photo of a man with white hari' width='620' height='349' title='Gary Wells was found dead on Dec. 26, 2026 and has been identified as Toronto&apos;s 40th homicide victim of the year, police said.'/><p>Toronto police are investigating a homicide after a 64-year-old man was found dead in Scarborough on Saturday.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 11:35:11 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7476429</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[What a Mississauga man's struggle with chronic homelessness reveals about life on the street]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/what-a-mississauga-man-s-struggle-with-chronic-homelessness-reveals-about-life-on-the-street-9.7461291?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/777c10af-c57c-47fa-86c9-982863d49a0a,1797286722062/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C398%2C5712%2C3213%29%3B' alt='Man wearing green t-shirt with yellow sleeves and cross chain standing outside UofT campus in downtown Toronto.' width='620' height='349' title='Brian Allen, 47, of Mississauga, Ont., has been chronically homeless over the last few years. He participated in a wrestling tournament to raise awareness about the challenges mental illness and homelessness play in securing housing and wants Peel Region to build more rent-geared-to-income housing.'/><p>A 47-year-old Mississauga man is sharing his experience of life on the street to highlight what he and others without housing face amid growing levels of homelessness in Peel Region.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7461291</guid>
+         <dc:creator>Isha Bhargava, Gaurav Bhatt</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -213,16 +223,6 @@
          <pubDate>Sun, 27 Dec 2026 00:19:01 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475226</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[PWHL rescinds Roberts' one-game ban for illegal check to the head]]></title>
-         <link>https://www.cbc.ca/sports/hockey/pwhl/pwhl-rescinds-katelyn-roberts-illegal-check-to-head-9.7475331?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/2bc94999-ca05-42a3-9843-ea3d2d78dd55,1798395038576/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C142%2C4829%2C2716%29%3B' alt='A closeup of the PWHL logo prior to the game between the New York Sirens and the Toronto Sceptres at Prudential Center on December 18, 2024 in Newark, New Jersey. The game is the first home game in the Sirens&apos; second season in the PWHL.' width='620' height='349' title='The Professional Women&apos;s Hockey League announced Sunday that the one-game suspension assessed to New York Sirens forward Katelyn Roberts has been rescinded and replaced with a warning.'/><p>The Professional Women's Hockey League announced Sunday that the one-game suspension assessed to New York Sirens forward Katelyn Roberts has been rescinded and replaced with a warning.</p>]]></description>
-         <pubDate>Sun, 27 Dec 2026 13:11:40 EST</pubDate>
-         <category>Sports/Hockey/PWHL</category>
-         <guid isPermaLink="false">9.7475331</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
