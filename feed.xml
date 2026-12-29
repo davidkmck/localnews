@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 29 Dec 2026 14:56:29 EST</lastBuildDate>
+      <lastBuildDate>Tue, 29 Dec 2026 15:39:42 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -132,13 +132,12 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Toronto police seeking public’s help in search for missing, vulnerable senior]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/toronto-police-search-missing-senior-9.7475857?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/eda73db8-47c7-4316-8fd1-aca41b1c7d25,1798489041758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C852%2C479%29%3B' alt='Manuel, 78, is described as as five feet and eight inches tall with a thin build and white hair.' width='620' height='349' title='Police say anyone with information about the location of the man or his bicycle should contact them immediately.'/><p>Toronto police are asking for the public’s help locating a missing and vulnerable 78-year-old man last seen biking in the city’s west end on Saturday</p>]]></description>
+         <title><![CDATA[Missing 78-year-old man located: Toronto police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-police-located-missing-senior-9.7475857?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.5439802,1579897345000/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C714%2C401%29%3B' alt='' width='620' height='349' title='Toronto police were called to a property on Brunswick Ave., south of Dupont St. on Wedensday afternoon after contractors unearthed remains.'/><p>Police say they have located a man who had been missing since Saturday, when he was last seen in the city’s west end.</p>]]></description>
          <pubDate>Mon, 28 Dec 2026 15:54:48 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475857</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
