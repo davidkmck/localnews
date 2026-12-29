@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Mon, 28 Dec 2026 16:41:29 EST</lastBuildDate>
+      <lastBuildDate>Mon, 28 Dec 2026 18:37:27 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Michael Garron Hospital reopens after police deem threat 'unfounded']]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/michael-garron-hospital-police-investigating-9.7475985?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/c528fca7-8dba-4104-b0c4-cf5e7429355c,1798499009459/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C436%2C6275%2C3529%29%3B' alt='Ambulances in front of the hospital.' width='620' height='349' title='Ambulance, Michael Garron Hospital An ambulance entering the Michael Garron Hospital emergency department.'/><p>No injuries reported after police and explosive disposal unit investigated area of hospital in East York.</p>]]></description>
+         <pubDate>Mon, 28 Dec 2026 18:18:35 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475985</guid>
+         <dc:creator>Eleanor Yuneun Park</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Cubans in Toronto react to U.S. airstrikes, voice mixed feelings about Trump administration's actions]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/toronto-cuba-reaction-us-havana-strikes-9.7475933?cmp=rss</link>
@@ -211,16 +222,6 @@
          <pubDate>Sat, 26 Dec 2026 13:16:56 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475039</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Sceptres slip past Havoc 3-2 in PWHL shootout]]></title>
-         <link>https://www.cbc.ca/sports/hockey/pwhl/toronto-sceptres-hamilton-havoc-recap-dec26-9.7475090?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/97a7c52f-bb62-44c9-8afe-4278459867eb,1798340394608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C332%2C5052%2C2841%29%3B' alt='Toronto Sceptres&apos; Kirsten Simms scores her third goal of the game against Hamilton Havoc goaltender Emma-Sofie Nordstrom (33) during third period PWHL hockey action in Toronto, on Tuesday, Dec. 8, 2026.' width='620' height='349' title='Toronto Sceptres&apos; Kirsten Simms, pictured on Dec. 8, scored the game winner in the shootout during Toronto&apos;s 3-2 win over the Hamilton Havoc on Saturday night in Hamilton.'/><p>The Hamilton Havoc forced the Toronto Sceptres into a Boxing Day shootout but fell 3-2, leaving the expansion squad (0-1-2-2) without a regulation win after their first five games, and last in the six-team Eastern Conference.</p>]]></description>
-         <pubDate>Sat, 26 Dec 2026 22:40:10 EST</pubDate>
-         <category>Sports/Hockey/PWHL</category>
-         <guid isPermaLink="false">9.7475090</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
