@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 29 Dec 2026 15:39:42 EST</lastBuildDate>
+      <lastBuildDate>Tue, 29 Dec 2026 17:16:01 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -42,6 +42,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7461291</guid>
          <dc:creator>Isha Bhargava, Gaurav Bhatt</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[4 people charged in connection with violent smash-and-grab robbery of Hamilton jewelry store: police]]></title>
+         <link>https://www.cbc.ca/news/canada/hamilton/robbery-smash-and-grab-jewelry-store-9.7476654?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/6b8b9d4c-1350-4135-98ea-d85e8389cd02,1798580123397/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C532%2C1320%2C742%29%3B' alt='A screengrab shows a store front smashed in on a dark night.' width='620' height='349' title='The aftermath of a Nov. 16 smash and grab at R&amp;R Jewellers on Fennell Avenue E. in Hamilton. More than a month later, Hamilton police have charged four people.'/><p>Four people have been arrested and charged in connection with a smash-and-grab robbery of a Hamilton jewelry store in November, say Hamilton police. The incident left an employee injured.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 17:16:01 EST</pubDate>
+         <category>News/Canada/Hamilton</category>
+         <guid isPermaLink="false">9.7476654</guid>
+         <dc:creator>Paul Forsyth</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -212,17 +223,6 @@
          <category>News/Canada</category>
          <guid isPermaLink="false">9.7465151</guid>
          <dc:creator>Colin Butler</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Mississauga food bank turns cooking classes into fresh meal donations]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/eden-food-for-change-group-cooking-9.7472089?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/2156fb92-568c-407a-9509-fc89b325178e,1797969809768/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C165%2C5712%2C3213%29%3B' alt='Meals lay on a rack in front of volunteers packaging more meals for a foodbank.' width='620' height='349' title='Eden Food for Change&apos;s commercial kitchen offers corporations and groups cooking sessions to feed those in need.'/><p>At Eden Food for Change in Mississauga's west end, team-bonding events double as meal donations for the charity's food bank.</p>]]></description>
-         <pubDate>Sun, 27 Dec 2026 05:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7472089</guid>
-         <dc:creator>Jayden Dill</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
