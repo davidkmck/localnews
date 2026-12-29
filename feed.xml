@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 29 Dec 2026 13:42:09 EST</lastBuildDate>
+      <lastBuildDate>Tue, 29 Dec 2026 14:56:29 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -53,6 +53,17 @@
          <category>Sports/Basketball</category>
          <guid isPermaLink="false">9.7476315</guid>
          <dc:creator>John Chidley-Hill</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA['I felt distraught': U.S. strikes on Cuba leave Ontarians worried about what's next]]></title>
+         <link>https://www.cbc.ca/news/canada/kitchener-waterloo/u-s-strikes-cuba-ontario-worried-9.7476481?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/3f889d8b-8756-4a92-a745-60e669eaaaa2,1798568004058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C2048%2C1152%29%3B' alt='Photo Jennifer with a frail Cuban man.' width='620' height='349' title='Jennifer Raymer is director of Together for Cuba, a London-based humanitarian organization that has spent nearly 12 years delivering medical supplies, food and other essentials to the island.'/><p>The U.S. military strikes on Cuba have prompted a mixed response from people across Ontario, with some seeing it as a chance for political change while others fear it will create more conflict.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 14:23:30 EST</pubDate>
+         <category>News/Canada/Kitchener-Waterloo</category>
+         <guid isPermaLink="false">9.7476481</guid>
+         <dc:creator>Diego Pizarro</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -213,16 +224,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7472089</guid>
          <dc:creator>Jayden Dill</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Search continues after Toronto Island ferry incident]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/ferry-toronto-islands-passenger-9.7475226?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/5cd7ae99-92f1-4107-a858-f0f540cec726,1798347587052/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C1174%2C660%29%3B' alt='Ferry incident Toronto.' width='620' height='349' title='Ferry incident Toronto.'/><p>A search of the waters near the Jack Layton Ferry Terminal has resumed Sunday, one day after a ferry passenger reportedly went overboard, Toronto police say.</p>]]></description>
-         <pubDate>Sun, 27 Dec 2026 00:19:01 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7475226</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
