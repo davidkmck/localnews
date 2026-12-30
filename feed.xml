@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 30 Dec 2026 04:00:00 EST</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 05:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,28 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7476471</guid>
          <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Metrolinx piloting cameras to spot fare evasion and coordinate enforcement blitzes]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/metrolinx-fare-enforcement-cameras-9.7475681?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1077767d-e08b-4334-aaa4-11bd32630b79,1798474857356/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C251%2C4810%2C2705%29%3B' alt='A group of people walk across the road in Toronto. In the background, a green GO Train departs the city.' width='620' height='349' title='Trains depart from Union Station, in Toronto, on June 22, 2026.'/><p>Metrolinx CEO Michael Lindsay says the agency is in the midst of an overhaul of how its fare technology works. Among the changes is a move to use anonymized cameras to create a "heat map" of which stations are worst for fare dodging on the GO Transit network.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475681</guid>
+         <dc:creator>Isaac Callan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Here's why these high school students in Brampton, Ont. are repurposing soap bars]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/brampton-high-school-students-repurposing-soap-bars-for-the-homeless-9.7461634?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/2c9ed9ea-0e03-456d-b2fd-efb936400c36,1797353217256/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B' alt='Two boys are working in a kitchen.' width='620' height='349' title='Pratim Singh and Humdaan Waheed are the founders of Relavco, a company that repurposes used soap to provide to the homeless.'/><p>Two high school students have teamed up to create Relavco, a company that is working to get soap bars into the hands of people who are unhoused.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7461634</guid>
+         <dc:creator>Dana Roberts</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -201,28 +223,6 @@
          <pubDate>Mon, 28 Dec 2026 14:35:25 EST</pubDate>
          <category>Sports/Basketball/NBA</category>
          <guid isPermaLink="false">9.7475816</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Here's how a Toronto breast milk bank could use AI to improve babies' nutrition]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/donor-milk-ai-premature-babies-9.7461067?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/e384b182-a1e4-4603-b4b2-46f9cd1a79ed,1797271040299/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Bottles of donated breast milk being filled at the Rogers Hixon Ontario Human Milk Bank in Toronto.' width='620' height='349' title='The Rogers Hixon Ontario Human Milk Bank could start tailoring the nutritional contents of the milk to babies&apos; varying needs using AI technology that determines which donations to mix together to get the optimal amount of protein and fat to each patient.'/><p>A Toronto hospital is working with AI technology that could help better feed babies during the first critical days and weeks of their lives by optimizing nutrients in donated breast milk.</p>]]></description>
-         <pubDate>Mon, 28 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7461067</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Disturbances by more than 200 youths at Square One prompted Boxing Day closure: police]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798388334268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C480%2C270%29%3B' alt='An exterior of Square One Shopping Centre' width='620' height='349' title='An exterior of Square One Shopping Centre'/><p>Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a heightened security presence, a spokesperson said.</p>]]></description>
-         <pubDate>Sun, 27 Dec 2026 09:49:28 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7475291</guid>
-         <dc:creator>Arrthy Thayaparan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
