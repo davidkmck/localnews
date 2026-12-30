@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 29 Dec 2026 17:16:01 EST</lastBuildDate>
+      <lastBuildDate>Tue, 29 Dec 2026 22:58:04 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Man taken to hospital after electronic charger burns him on Toronto-bound United flight]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/united-flight-ohare-airport-electronic-charger-9.7476929?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1d17e0f8-aeaf-47d5-a0dc-580c11e6a820,1798601697782/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C213%2C6000%2C3375%29%3B' alt='A white airplane sits horizontally with the blue letters reading &quot;UNITED&quot; on the side.' width='620' height='349' title='FILE - A United Airlines jet begins to taxi at O&apos;Hara International Airport in Chicago, May 29, 2025. (AP Photo/Gene J. Puskar, File)'/><p>A man has been taken to hospital after sustaining burns from an electronic charging device on a Toronto-bound United flight at Chicago's O'Hare airport on Tuesday night.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 22:58:04 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7476929</guid>
+         <dc:creator>Eleanor Yuneun Park</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Finance minister urges Ontario municipalities to rein in their spending]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/bethlenfalvy-year-end-interview-9.7471161?cmp=rss</link>
@@ -212,17 +223,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475356</guid>
          <dc:creator>Olivia Piercey</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[She used to do manicures. Now she's building Canada's nuclear future]]></title>
-         <link>https://www.cbc.ca/news/canada/canada-nuclear-workforce-shortage-9.7465151?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/a5bd998b-c53b-469b-b476-f1de95db40b2,1797537580040/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Emma Heckbert wearing a hard hat and safety glasses on the factory floor at BWXT.' width='620' height='349' title='Emma Heckbert, a former esthetician, now works as a nuclear welder at BWXT in Cambridge, Ont., where she helps build steam generators for Canadian nuclear power plants.'/><p>Canada's nuclear industry needs tens of thousands of new workers over the next 25 years as it grapples with a slew of new builds and refurbishments, a coming wave of retirements and growing competition for talent.</p>]]></description>
-         <pubDate>Mon, 28 Dec 2026 00:00:00 EST</pubDate>
-         <category>News/Canada</category>
-         <guid isPermaLink="false">9.7465151</guid>
-         <dc:creator>Colin Butler</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
