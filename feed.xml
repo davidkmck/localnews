@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Tue, 29 Dec 2026 22:58:04 EST</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 04:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Ontario drivers will have to slow down, move over for maintenance vehicles in 2027]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/slow-down-move-over-rule-expansion-9.7476471?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/c962bdcf-9426-48a9-adbb-8c1aabbaf1ee,1798564994532/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='a work crew on a road' width='620' height='349' title='Aerial (drone) images of workers drilling boreholes as part of exploratory work to extend the Hazel McCallion LRT Line into downtown Brampton.'/><p>Drivers in Ontario will have to slow down and move over for certain stopped work vehicles starting Jan. 1 — the same as they currently have to do for emergency vehicles and tow trucks.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7476471</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Man taken to hospital after electronic charger burns him on Toronto-bound United flight]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/united-flight-ohare-airport-electronic-charger-9.7476929?cmp=rss</link>
@@ -212,17 +223,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475291</guid>
          <dc:creator>Arrthy Thayaparan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Cybersecurity 'incident' at electronic health records service blamed for Ontario care home outages]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/cybersecurity-incident-health-service-gta-care-homes-9.7475356?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/b03745ab-cf98-458c-9aa2-1f9ed643368c,1798398504800/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C1000%2C562%29%3B' alt='Doctor reading patient health record chart and working on laptop computer on white desk in hospital.' width='620' height='349' title='Some services through PointClickCare, including senior care electronic health records, billing advising services, prescription management services and apps for patient charts, were disrupted Christmas Day. External cybersecurity experts are investigating the situation as a “security incident,” according to a spokesperson for PointClickCare.'/><p>Multiple long-term care homes in the Greater Toronto Area and elsewhere in Ontario were affected by a Christmas Day software outage that disrupted seniors' health records and other digital services.</p>]]></description>
-         <pubDate>Sun, 27 Dec 2026 14:55:30 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7475356</guid>
-         <dc:creator>Olivia Piercey</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
