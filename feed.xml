@@ -6,13 +6,23 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 30 Dec 2026 13:44:46 EST</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 15:58:15 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Toronto's wait for measurable snow is now the longest on record]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/bcb21c7b-bf6a-4f09-a905-6a1aa3f2845e,1798662271231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C325%2C6232%2C3505%29%3B' alt='Visitors are pictured at the Distillery Winter Village, in Toronto, Ont., on Dec. 23, 2026.' width='620' height='349' title='Visitors are pictured at the Distillery Winter Village, in Toronto, Ont., on Dec. 23, 2026.'/><p>Toronto's lack of snow has set a new record, according to an Environment Canada meteorologist, as the city continues to see mild winter weather.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 15:58:15 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477468</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA['Where are the parents?': Doug Ford points fingers after Boxing Day fights at Mississauga mall]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/doug-ford-ontario-boxing-day-fights-square-one-9.7477348?cmp=rss</link>
@@ -210,16 +220,6 @@
          <pubDate>Tue, 29 Dec 2026 10:33:32 EST</pubDate>
          <category>Sports/Hockey</category>
          <guid isPermaLink="false">9.7476308</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[New Toronto Maple Leafs coach Gerard Gallant eager to get started]]></title>
-         <link>https://www.cbc.ca/sports/hockey/nhl/toronto-maple-leafs-gerard-gallant-9.7476077?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/2818a424-5429-4167-81ea-1f02d3eee328,1798505277505/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C87%2C3000%2C1687%29%3B' alt='Two men speak during a press conference.' width='620' height='349' title='Gerard Gallant, left, new interim head coach of the Toronto Maple Leafs, speaks along GM John Chayka during an introductory conference in Newport Beach, Calif., on Monday.'/><p>New Toronto Maple Leafs head coach Gerard Gallant knows his last-place club has its work cut out for it over the second half of the NHL season. He's looking forward to the challenge of trying to turn things around.</p>]]></description>
-         <pubDate>Mon, 28 Dec 2026 19:51:26 EST</pubDate>
-         <category>Sports/Hockey/NHL</category>
-         <guid isPermaLink="false">9.7476077</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
