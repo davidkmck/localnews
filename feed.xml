@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 30 Dec 2026 15:58:15 EST</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 16:25:37 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -30,6 +30,7 @@
          <pubDate>Wed, 30 Dec 2026 13:44:46 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7477348</guid>
+         <dc:creator>Paola Loriggio</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
