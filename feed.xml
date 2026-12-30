@@ -6,23 +6,13 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 30 Dec 2026 10:49:22 EST</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 12:43:52 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
-      <item>
-         <title><![CDATA[Canadian man killed in Mexico was Ontario university student, school confirms]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/ontario-student-canadian-man-killed-mexico-9.7477011?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1758c269-d602-4914-9bad-ae8c3093e7f3,1798637349313/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C893%2C502%29%3B' alt='A photo of Jordan De Leur pulled from the Go Fund Me supporting his family in seeking justice.' width='620' height='349' title='Ontario Tech University confirmed the deceased was Jordan De Leur,  a third-year nuclear engineering student studying at the Oshawa, Ont., school.'/><p>Authorities in Mexico say three Canadians were arrested on suspicion of murder in the death of a Canadian man at a hotel in the state of Quintana Roo. Social media posts and an online fundraiser identify the victim as Jordan De Leur, a student at Ontario Tech University.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 08:40:38 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7477011</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
       <item>
          <title><![CDATA[Ontario drivers will have to slow down, move over for maintenance vehicles starting in 2027]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/slow-down-move-over-rule-expansion-9.7476471?cmp=rss</link>
@@ -35,9 +25,19 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[1 dead following 2-vehicle collision on Highway 401 near Newcastle, Ont.]]></title>
+         <title><![CDATA[Canadian man killed in Mexico was Ontario university student, school confirms]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/ontario-student-canadian-man-killed-mexico-9.7477011?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1758c269-d602-4914-9bad-ae8c3093e7f3,1798637349313/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C893%2C502%29%3B' alt='A photo of Jordan De Leur pulled from the Go Fund Me supporting his family in seeking justice.' width='620' height='349' title='Ontario Tech University confirmed the deceased was Jordan De Leur,  a third-year nuclear engineering student studying at the Oshawa, Ont., school.'/><p>Authorities in Mexico say three Canadians were arrested on suspicion of murder in the death of a Canadian man at a hotel in the state of Quintana Roo. Social media posts and an online fundraiser identify the victim as Jordan De Leur, a student at Ontario Tech University.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 08:40:38 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477011</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Woman dead following 2-vehicle collision on Highway 401 in Bowmanville, Ont.]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/fatal-401-collision-durham-9.7477077?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/f21bd33c-3c1a-4a31-ad8e-5bbe85a3b7c2,1798642354445/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two vechicles damaged and parked in two highway lanes after a fatal collision in the Durham Region.' width='620' height='349' title='At least three people were taken to hospital with non-life threatening injuries, according to police but they did not say exactly how many people were injured.'/><p>A person is dead following a two-vehicle collision on Highway 401 near Newcastle, Ont., Wednesday morning, police say.</p>]]></description>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/f21bd33c-3c1a-4a31-ad8e-5bbe85a3b7c2,1798642354445/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two vechicles damaged and parked in two highway lanes after a fatal collision in the Durham Region.' width='620' height='349' title='At least three people were taken to hospital with non-life threatening injuries, according to police but they did not say exactly how many people were injured.'/><p>A woman is dead following a two-vehicle collision on Highway 401 in Bowmanville, Ont., Wednesday morning.</p>]]></description>
          <pubDate>Wed, 30 Dec 2026 10:16:22 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7477077</guid>
@@ -52,6 +52,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475681</guid>
          <dc:creator>Isaac Callan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Ontario para hockey veteran Adam Dixon retires after Canadian-record 277 international games]]></title>
+         <link>https://www.cbc.ca/sports/paralympics/adam-dixon-retirement-para-hockey-9.7477287?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/47e2d762-82be-4dac-8c7e-d359e0e529bc,1772211353788/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C301%2C6000%2C3375%29%3B' alt='Canadian male Para hockey player.' width='620' height='349' title='Adam Dixon scored for Canada in Paralympic tuneup game against Italy on Friday. '/><p>Adam Dixon has announced his retirement from international Para hockey after a 20-year career that saw him set a Canadian record for international games played.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 12:43:52 EST</pubDate>
+         <category>Sports/Paralympics</category>
+         <guid isPermaLink="false">9.7477287</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -213,17 +223,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475933</guid>
          <dc:creator>Alina Snisarenko</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Durham Region's new chair on council size, affordability and a possible 6.5% property tax hike]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/durham-region-chair-kevin-ashe-interview-9.7462450?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/caecf56a-a5a0-47be-b98e-b3abe97327e0,1797375662846/full/max/0/default.jpg?im=Crop%2Crect%3D%28113%2C51%2C1618%2C910%29%3B' alt='Photo of a man in a grey suit' width='620' height='349' title='Durham Regional Chair Kevin Ashe told CBC News in a sit-down interview that his chief goal as chair is to address affordability by attracting more commercial, industrial and manufacturing investment to the region.'/><p>Durham Region’s new chair says he wants to reduce the size of regional council and attract more jobs and investment to ease affordability pressures. Kevin Ashe is also eyeing a 3.5 per cent property tax increase for the 2027 budget, on top of a possible three per cent hike requested by police.</p>]]></description>
-         <pubDate>Mon, 28 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7462450</guid>
-         <dc:creator>Rochelle Raveendran</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
