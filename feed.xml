@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 30 Dec 2026 11:00:00 EST</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 10:49:22 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,15 +21,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7477011</guid>
          <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[WATCH LIVE | Ontario Premier Doug Ford set to speak with reporters]]></title>
-         <link>https://www.cbc.ca/player/play/9.7476702?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/e711bcb6-515b-4de5-b0c6-48eed8c54b74,1798580031549/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='' width='620' height='349' title=''/><p>Doug Ford is set to hold a news conference in Mississauga at 11 a.m. ET Wednesday. The Ontario premier will be joined by the province's attorney general and solicitor general.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 11:00:00 EST</pubDate>
-         <guid isPermaLink="false">9.7476702</guid>
-         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
@@ -222,6 +213,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475933</guid>
          <dc:creator>Alina Snisarenko</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Durham Region's new chair on council size, affordability and a possible 6.5% property tax hike]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/durham-region-chair-kevin-ashe-interview-9.7462450?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/caecf56a-a5a0-47be-b98e-b3abe97327e0,1797375662846/full/max/0/default.jpg?im=Crop%2Crect%3D%28113%2C51%2C1618%2C910%29%3B' alt='Photo of a man in a grey suit' width='620' height='349' title='Durham Regional Chair Kevin Ashe told CBC News in a sit-down interview that his chief goal as chair is to address affordability by attracting more commercial, industrial and manufacturing investment to the region.'/><p>Durham Region’s new chair says he wants to reduce the size of regional council and attract more jobs and investment to ease affordability pressures. Kevin Ashe is also eyeing a 3.5 per cent property tax increase for the 2027 budget, on top of a possible three per cent hike requested by police.</p>]]></description>
+         <pubDate>Mon, 28 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7462450</guid>
+         <dc:creator>Rochelle Raveendran</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
