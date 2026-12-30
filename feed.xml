@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 30 Dec 2026 16:25:37 EST</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 17:37:58 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[CEO of Toronto's largest food bank shares his wish list to combat food insecurity in 2027]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/daily-bread-ceo-food-insecurity-wishlist-2027-9.7477512?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/b47b7f4b-a4fc-4643-bab4-3d362e3c5345,1798666180897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C211%2C5000%2C2812%29%3B' alt='volunteers at a food bank' width='620' height='349' title='Volunteers sort and pack food donations at the Daily Bread Food Bank’s spring public food sort in Toronto, on Saturday, April 4, 2026.'/><p>After a year of high food prices and low donation numbers, the CEO of Toronto’s largest food bank is sharing his year-end wish list for ways to combat food insecurity in 2027.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 17:37:58 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477512</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Toronto's wait for measurable snow is now the longest on record]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468?cmp=rss</link>
@@ -211,16 +222,6 @@
          <category>News/Canada/Nova Scotia</category>
          <guid isPermaLink="false">9.7475905</guid>
          <dc:creator>Anjuli Patil</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Expansion Clutch remain unbeaten in regulation, defeating Sceptres]]></title>
-         <link>https://www.cbc.ca/sports/hockey/clutch-sceptres-recap-pwhl-markowski-simms-9.7476308?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/3cc1760b-c9ba-4510-9127-6935eed11e64,1798557874280/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B' alt='New York Sirens forward Paetyn Levis handles the puck against Detroit Clutch defenceman Stephanie Markowski during a December 12, 2026 PWHL regular-season game in Michigan.' width='620' height='349' title='Defender Stephanie Markowski, right, is pictured in a PWHL game earlier this month. She gave Clutch a 2-0 lead in the second period Monday against the visiting Sceptres, scoring on the power play, then at even-strength.'/><p>Stephanie Markowski scored twice in the second period to offset a two-goal night by Toronto rookie Kirsten Simms and the expansion Detroit Clutch held off the visiting Sceptres 4-3 on Monday night.</p>]]></description>
-         <pubDate>Tue, 29 Dec 2026 10:33:32 EST</pubDate>
-         <category>Sports/Hockey</category>
-         <guid isPermaLink="false">9.7476308</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
