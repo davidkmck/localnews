@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 31 Dec 2026 09:00:23 EST</lastBuildDate>
+      <lastBuildDate>Thu, 31 Dec 2026 11:58:16 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -14,16 +14,18 @@
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
       <item>
-         <title><![CDATA[Ontario opposition leaders outline battle ahead to take on Doug Ford in 2027]]></title>
-         <link>https://www.cbc.ca/player/play/9.7476693?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/23f10f2f-a851-4c4e-9aba-2e1d17fcc5e2,1798580064674/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3264%2C1836%29%3B' alt='Ontario Premier Doug Ford attends a photo op at the Ontario Legislature, in Toronto on Monday March 2, 2026. THE CANADIAN PRESS/Chris Young' width='620' height='349' title='Ontario Premier Doug Ford attends a photo op at the Ontario Legislature, in Toronto on Monday March 2, 2026. THE CANADIAN PRESS/Chris Young'/><p>Two of Ontario’s main political leaders hope to be the ones to replace Premier Doug Ford in the next election. But they’ve got their work cut out for them in 2027.</p>]]></description>
-         <pubDate>Thu, 31 Dec 2026 04:00:00 EST</pubDate>
-         <guid isPermaLink="false">9.7476693</guid>
-         <dc:type>video</dc:type>
+         <title><![CDATA[Here's what's happening in Toronto on New Year's Eve]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/new-year-s-eve-toronto-events-9.7478076?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/be79a813-d7bc-4c00-9c0b-a0ee87e2d452,1798732215082/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6144%2C3456%29%3B' alt='fireworks in Toronto harbour' width='620' height='349' title='Aerial (drone) images of New Year&apos;s Eve celebratory firework display over Toronto Harbour'/><p>Toronto is getting ready to ring in the New Year with fireworks, skating and much more across the city.</p>]]></description>
+         <pubDate>Thu, 31 Dec 2026 11:00:59 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7478076</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[The new year could bring big changes to the city’s heritage landscape]]></title>
+         <title><![CDATA[Thousands of heritage properties in Toronto to lose protected status in new year]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/heritage-homes-ontario-development-demolition-9.7476502?cmp=rss</link>
          <description><![CDATA[<img src='https://i.cbc.ca/ais/0b7ffc0b-37a3-46c6-aff3-40a514be7573,1798566758974/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='Heritage architect Michael McClelland says the province is making a big mistake, by forcing municipalities to purge the heritage lists on Jan. 1. He says paving the way for developers to remove heritage homes will damage the city culturally and do li' width='620' height='349' title='Heritage architect Michael McClelland says the province is making a big mistake, by forcing municipalities to purge the heritage lists on Jan. 1. He says paving the way for developers to remove heritage homes will damage the city culturally and do little to solve the housing crisis.'/><p>At midnight on Jan. 1, thousands of historic Toronto properties will lose some of the protections that shield them from demolition.</p>]]></description>
          <pubDate>Thu, 31 Dec 2026 05:00:00 EST</pubDate>
@@ -31,6 +33,15 @@
          <guid isPermaLink="false">9.7476502</guid>
          <dc:creator>Michael Smee</dc:creator>
          <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Ontario opposition leaders outline battle ahead to take on Doug Ford in 2027]]></title>
+         <link>https://www.cbc.ca/player/play/9.7476693?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/23f10f2f-a851-4c4e-9aba-2e1d17fcc5e2,1798580064674/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3264%2C1836%29%3B' alt='Ontario Premier Doug Ford attends a photo op at the Ontario Legislature, in Toronto on Monday March 2, 2026. THE CANADIAN PRESS/Chris Young' width='620' height='349' title='Ontario Premier Doug Ford attends a photo op at the Ontario Legislature, in Toronto on Monday March 2, 2026. THE CANADIAN PRESS/Chris Young'/><p>Two of Ontario’s main political leaders hope to be the ones to replace Premier Doug Ford in the next election. But they’ve got their work cut out for them in 2027.</p>]]></description>
+         <pubDate>Thu, 31 Dec 2026 04:00:00 EST</pubDate>
+         <guid isPermaLink="false">9.7476693</guid>
+         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
@@ -207,17 +218,6 @@
          <pubDate>Wed, 30 Dec 2026 08:11:42 EST</pubDate>
          <category>Sports/Hockey/NHL</category>
          <guid isPermaLink="false">9.7476990</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Museum of Bad Gifts celebrates the presents that leave people scratching their heads]]></title>
-         <link>https://www.cbc.ca/radio/asithappens/bad-gifts-presents-museum-toronto-9.7476686?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/36f4e271-d3cb-496d-9c6d-6a18d6a99cb0,1798583797080/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A composite image showing three bad gifts.' width='620' height='349' title='Pictured are three of the gifts on display at the Museum of Bad Gifts: a giant papier-mâché head stuffed with unwrapped Scotch mints, deceptive gift cards (explained in the story) and pepper spray, from left to right.'/><p>The Museum of Bad Gifts in Toronto turns bizarre and unwanted gifts into a source of laughter, connection and unexpected treasures.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 04:00:00 EST</pubDate>
-         <category>Radio/As It Happens</category>
-         <guid isPermaLink="false">9.7476686</guid>
-         <dc:creator>Catherine Zhu</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
