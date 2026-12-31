@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 31 Dec 2026 11:58:16 EST</lastBuildDate>
+      <lastBuildDate>Thu, 31 Dec 2026 12:46:32 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7478076</guid>
          <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Your stolen health data could help scammers pretend to be your doctor, expert warns]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/stolen-health-data-scams-9.7477488?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.4065173,1679167958000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C3000%2C1687%29%3B' alt='Fingers on a keyboard are pictured in front of a glowing screen.' width='620' height='349' title='U.S. Justice Department has been targeting those who disseminated the sprawling Kelihos botnet, in which compromised computers that sent phoney emails advertising counterfeit drugs and work-at-home scams, harvested users&apos; logins and installed malware that stole account passwords. Pytor Levashov was arrested in Spain on Friday as part of their investigation.'/><p>Scammers could use stolen health information to impersonate medical professionals and target patients with personalized schemes, a cybersecurity expert warns.</p>]]></description>
+         <pubDate>Thu, 31 Dec 2026 12:20:52 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477488</guid>
+         <dc:creator>Rochelle Raveendran</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -208,16 +219,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7476929</guid>
          <dc:creator>Eleanor Yuneun Park</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Leafs give new coach Gallant a win in debut, beating Anaheim 5-2]]></title>
-         <link>https://www.cbc.ca/sports/hockey/nhl/toronto-maple-leafs-gallant-first-win-anaheim-9.7476990?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/d957c594-9c5c-48e9-a562-181f101e6a44,1798635780529/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2971%2C1671%29%3B' alt='A hockey coach talks to players on the bench.' width='620' height='349' title='ANAHEIM, CALIFORNIA - DECEMBER 29: Interim Head coach Gerard Gallant talks to Nick Paul #20 , John Tavares #91, and  Easton Cowan #53 of the Toronto Maple Leafsof the Toronto Maple Leafs from the bench during the first period of a game against the Anaheim Ducks at Honda Center on December 29, 2026 in Anaheim, California. (Photo by Sean M. Haffey/Getty Images)'/><p>With a 5-2 victory over the Anaheim Ducks that ended a seven-game losing streak, new Leafs coach Gerard Gallant got everything he was looking for and more.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 08:11:42 EST</pubDate>
-         <category>Sports/Hockey/NHL</category>
-         <guid isPermaLink="false">9.7476990</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
