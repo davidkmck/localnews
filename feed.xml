@@ -1,17 +1,229 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
    <channel>
-      <title><![CDATA[]]></title>
+      <title><![CDATA[CBC | Toronto News]]></title>
       <description><![CDATA[FOR PERSONAL USE ONLY]]></description>
-      <link></link>
+      <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 30 Dec 2026 19:01:02 EST</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 19:39:35 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
-         <title><![CDATA[]]></title>
+         <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
-         <link></link>
+         <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Boxing Day disturbance at Square One raises questions about mall crowd control]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/boxing-day-square-one-crowd-9.7477386?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798677201431/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C109%2C480%2C270%29%3B' alt='An exterior of Square One Shopping Centre' width='620' height='349' title='An exterior of Square One Shopping Centre'/><p>After fights and disturbances involving more than 200 youths forced Mississauga's Square One Shopping Centre to close early on Boxing Day, a York University emergency-management expert explains why enforcing mall crowd-control measures isn't easy.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 19:39:35 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477386</guid>
+         <dc:creator>Isha Bhargava</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[CEO of Toronto's largest food bank shares his wish list to combat food insecurity in 2027]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/daily-bread-ceo-food-insecurity-wishlist-2027-9.7477512?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/b47b7f4b-a4fc-4643-bab4-3d362e3c5345,1798666180897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C211%2C5000%2C2812%29%3B' alt='volunteers at a food bank' width='620' height='349' title='Volunteers sort and pack food donations at the Daily Bread Food Bank’s spring public food sort in Toronto, on Saturday, April 4, 2026.'/><p>After a year of high food prices and low donation numbers, the CEO of Toronto’s largest food bank is sharing his year-end wish list for ways to combat food insecurity in 2027.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 17:37:58 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477512</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Toronto's wait for measurable snow is now the longest on record]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/bcb21c7b-bf6a-4f09-a905-6a1aa3f2845e,1798662271231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C325%2C6232%2C3505%29%3B' alt='Visitors are pictured at the Distillery Winter Village, in Toronto, Ont., on Dec. 23, 2026.' width='620' height='349' title='Visitors are pictured at the Distillery Winter Village, in Toronto, Ont., on Dec. 23, 2026.'/><p>Toronto's lack of snow has set a new record, according to an Environment Canada meteorologist, as the city continues to see mild winter weather.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 15:58:15 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477468</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA['Where are the parents?': Doug Ford points fingers after Boxing Day fights at Mississauga mall]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/doug-ford-ontario-boxing-day-fights-square-one-9.7477348?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/e4d0f81c-1cf8-45a7-a066-528050980aa7,1798655338047/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C230%2C4000%2C2250%29%3B' alt='Premier Doug Ford holds a press conference at the Emil V. Kolb Centre in Mississauga, Ont., on Wednesday, Dec. 30, 2026. T' width='620' height='349' title='Premier Doug Ford holds a press conference at the Emil V. Kolb Centre in Mississauga, Ont., on Wednesday, Dec. 30, 2026. THE CANADIAN PRESS/Laura Proctor'/><p>Ontario Premier Doug Ford is pointing the finger at parents after a series of Boxing Day disturbances involving more than 200 youths at a Mississauga, Ont., mall.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 13:44:46 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477348</guid>
+         <dc:creator>Paola Loriggio</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Ontario drivers will have to slow down, move over for maintenance vehicles starting in 2027]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/slow-down-move-over-rule-expansion-9.7476471?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/c962bdcf-9426-48a9-adbb-8c1aabbaf1ee,1798564994532/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='a work crew on a road' width='620' height='349' title='Aerial (drone) images of workers drilling boreholes as part of exploratory work to extend the Hazel McCallion LRT Line into downtown Brampton.'/><p>Drivers in Ontario will have to slow down and move over for certain stopped work vehicles starting Jan. 1 — the same as they currently have to do for emergency vehicles and tow trucks.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7476471</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Ford's year in review: Spending scandals, private jets and a polling reality check]]></title>
+         <link>https://www.cbc.ca/player/play/9.7477334?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7ca10b34-10cc-4fbd-b99d-40a3aa8b5fde,1794327732341/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1920%2C1080%29%3B' alt='Doug Ford' width='620' height='349' title=''/><p>Three political strategists weigh in on the year in Ontario provincial politics, including Premier Doug Ford's major moments, new tariffs rolling in, and the selection of a new Liberal leader.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 13:35:41 EST</pubDate>
+         <guid isPermaLink="false">9.7477334</guid>
+         <dc:type>video</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Canadian man killed in Mexico was Ontario university student, school confirms]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/ontario-student-canadian-man-killed-mexico-9.7477011?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1758c269-d602-4914-9bad-ae8c3093e7f3,1798637349313/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C893%2C502%29%3B' alt='A photo of Jordan De Leur pulled from the Go Fund Me supporting his family in seeking justice.' width='620' height='349' title='Ontario Tech University confirmed the deceased was Jordan De Leur,  a third-year nuclear engineering student studying at the Oshawa, Ont., school.'/><p>Authorities in Mexico say three Canadians were arrested on suspicion of murder in the death of a Canadian man at a hotel in the state of Quintana Roo. Social media posts and an online fundraiser identify the victim as Jordan De Leur, a student at Ontario Tech University.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 08:40:38 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477011</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Woman dead following 2-vehicle collision on Highway 401 in Bowmanville, Ont.]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/fatal-401-collision-durham-9.7477077?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/f21bd33c-3c1a-4a31-ad8e-5bbe85a3b7c2,1798642354445/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two vechicles damaged and parked in two highway lanes after a fatal collision in the Durham Region.' width='620' height='349' title='At least three people were taken to hospital with non-life threatening injuries, according to police but they did not say exactly how many people were injured.'/><p>A woman is dead following a two-vehicle collision on Highway 401 in Bowmanville, Ont., Wednesday morning.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 10:16:22 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477077</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Metrolinx piloting cameras to spot fare evasion and co-ordinate enforcement blitzes]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/metrolinx-fare-enforcement-cameras-9.7475681?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1077767d-e08b-4334-aaa4-11bd32630b79,1798474857356/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C251%2C4810%2C2705%29%3B' alt='A group of people walk across the road in Toronto. In the background, a green GO Train departs the city.' width='620' height='349' title='Trains depart from Union Station, in Toronto, on June 22, 2026.'/><p>Metrolinx CEO Michael Lindsay says the agency is in the midst of an overhaul of how its fare technology works. Among the changes is a move to use anonymized cameras to create a "heat map" of which stations are worst for fare dodging on the GO Transit network.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7475681</guid>
+         <dc:creator>Isaac Callan</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Ontario para hockey veteran Adam Dixon retires after Canadian-record 277 international games]]></title>
+         <link>https://www.cbc.ca/sports/paralympics/adam-dixon-retirement-para-hockey-9.7477287?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/47e2d762-82be-4dac-8c7e-d359e0e529bc,1772211353788/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C301%2C6000%2C3375%29%3B' alt='Canadian male Para hockey player.' width='620' height='349' title='Adam Dixon scored for Canada in Paralympic tuneup game against Italy on Friday. '/><p>Adam Dixon has announced his retirement from international Para hockey after a 20-year career that saw him set a Canadian record for international games played.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 12:43:52 EST</pubDate>
+         <category>Sports/Paralympics</category>
+         <guid isPermaLink="false">9.7477287</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Here's why these high school students in Brampton, Ont. are repurposing soap bars]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/brampton-high-school-students-repurposing-soap-bars-for-the-homeless-9.7461634?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/2c9ed9ea-0e03-456d-b2fd-efb936400c36,1797353217256/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B' alt='Two boys are working in a kitchen.' width='620' height='349' title='Pratim Singh and Humdaan Waheed are the founders of Relavco, a company that repurposes used soap to provide to the homeless.'/><p>Two high school students have teamed up to create Relavco, a company that is working to get soap bars into the hands of people who are unhoused.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7461634</guid>
+         <dc:creator>Dana Roberts</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Man taken to hospital after electronic charger burns him on Toronto-bound United flight]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/united-flight-ohare-airport-electronic-charger-9.7476929?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1d17e0f8-aeaf-47d5-a0dc-580c11e6a820,1798601697782/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C213%2C6000%2C3375%29%3B' alt='A white airplane sits horizontally with the blue letters reading &quot;UNITED&quot; on the side.' width='620' height='349' title='FILE - A United Airlines jet begins to taxi at O&apos;Hara International Airport in Chicago, May 29, 2025. (AP Photo/Gene J. Puskar, File)'/><p>A man has been taken to hospital after sustaining burns from an electronic charging device on a Toronto-bound United flight at Chicago's O'Hare airport on Tuesday night.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 22:58:04 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7476929</guid>
+         <dc:creator>Eleanor Yuneun Park</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Leafs give new coach Gallant a win in debut, beating Anaheim 5-2]]></title>
+         <link>https://www.cbc.ca/sports/hockey/nhl/toronto-maple-leafs-gallant-first-win-anaheim-9.7476990?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/d957c594-9c5c-48e9-a562-181f101e6a44,1798635780529/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2971%2C1671%29%3B' alt='A hockey coach talks to players on the bench.' width='620' height='349' title='ANAHEIM, CALIFORNIA - DECEMBER 29: Interim Head coach Gerard Gallant talks to Nick Paul #20 , John Tavares #91, and  Easton Cowan #53 of the Toronto Maple Leafsof the Toronto Maple Leafs from the bench during the first period of a game against the Anaheim Ducks at Honda Center on December 29, 2026 in Anaheim, California. (Photo by Sean M. Haffey/Getty Images)'/><p>With a 5-2 victory over the Anaheim Ducks that ended a seven-game losing streak, new Leafs coach Gerard Gallant got everything he was looking for and more.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 08:11:42 EST</pubDate>
+         <category>Sports/Hockey/NHL</category>
+         <guid isPermaLink="false">9.7476990</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Museum of Bad Gifts celebrates the presents that leave people scratching their heads]]></title>
+         <link>https://www.cbc.ca/radio/asithappens/bad-gifts-presents-museum-toronto-9.7476686?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/36f4e271-d3cb-496d-9c6d-6a18d6a99cb0,1798583797080/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A composite image showing three bad gifts.' width='620' height='349' title='Pictured are three of the gifts on display at the Museum of Bad Gifts: a giant papier-mâché head stuffed with unwrapped Scotch mints, deceptive gift cards (explained in the story) and pepper spray, from left to right.'/><p>The Museum of Bad Gifts in Toronto turns bizarre and unwanted gifts into a source of laughter, connection and unexpected treasures.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 04:00:00 EST</pubDate>
+         <category>Radio/As It Happens</category>
+         <guid isPermaLink="false">9.7476686</guid>
+         <dc:creator>Catherine Zhu</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Finance minister urges Ontario municipalities to rein in their spending]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/bethlenfalvy-year-end-interview-9.7471161?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7266909a-8e6e-4f6b-b524-319eb51c7478,1797896657568/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C354%2C6801%2C3825%29%3B' alt='A man in a suit points up in the air.' width='620' height='349' title='Finance minister Peter Bethlenfalvy points to the gallery after tabling the provincial budget, at Queen’s Park, in Toronto, on March 26, 2026. Bethlenfalvy says the 2027 spring budget will be &apos;prudent&apos;, and is urging municipalities across Ontario to &apos;tighten their belts&apos; when it comes to their spending.'/><p>Ontario’s finance minister says Toronto, and all municipalities, will need to "tighten their belts" in the new year as the province signals there will be no new aid coming from the province.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7471161</guid>
+         <dc:creator>Shawn Jeffords</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Police investigating homicide after 64-year-old man found dead in Scarborough]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/gary-wells-homicide-investigation-toronto-police-9.7476429?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/e286b0f2-347d-42af-85bd-0a7a14840493,1798561468222/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B' alt='Grainy photo of a man with white hari' width='620' height='349' title='Gary Wells was found dead on Dec. 26, 2026 and has been identified as Toronto&apos;s 40th homicide victim of the year, police said.'/><p>Toronto police are investigating a homicide after a 64-year-old man was found dead in Scarborough on Saturday.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 11:35:11 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7476429</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[What a Mississauga man's struggle with chronic homelessness reveals about life on the street]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/what-a-mississauga-man-s-struggle-with-chronic-homelessness-reveals-about-life-on-the-street-9.7461291?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/777c10af-c57c-47fa-86c9-982863d49a0a,1797286722062/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C398%2C5712%2C3213%29%3B' alt='Man wearing green t-shirt with yellow sleeves and cross chain standing outside UofT campus in downtown Toronto.' width='620' height='349' title='Brian Allen, 47, of Mississauga, Ont., has been chronically homeless over the last few years. He participated in a wrestling tournament to raise awareness about the challenges mental illness and homelessness play in securing housing and wants Peel Region to build more rent-geared-to-income housing.'/><p>A 47-year-old Mississauga man is sharing his experience of life on the street to highlight what he and others without housing face amid growing levels of homelessness in Peel Region.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7461291</guid>
+         <dc:creator>Isha Bhargava, Gaurav Bhatt</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[4 people charged in connection with violent smash-and-grab robbery of Hamilton jewelry store: police]]></title>
+         <link>https://www.cbc.ca/news/canada/hamilton/robbery-smash-and-grab-jewelry-store-9.7476654?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/6b8b9d4c-1350-4135-98ea-d85e8389cd02,1798580123397/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C532%2C1320%2C742%29%3B' alt='A screengrab shows a store front smashed in on a dark night.' width='620' height='349' title='The aftermath of a Nov. 16 smash and grab at R&amp;R Jewellers on Fennell Avenue E. in Hamilton. More than a month later, Hamilton police have charged four people.'/><p>Four people have been arrested and charged in connection with a smash-and-grab robbery of a Hamilton jewelry store in November, say Hamilton police. The incident left an employee injured.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 17:16:01 EST</pubDate>
+         <category>News/Canada/Hamilton</category>
+         <guid isPermaLink="false">9.7476654</guid>
+         <dc:creator>Paul Forsyth</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Hamilton NBA star Shai Gilgeous-Alexander named CP male athlete of year for 3rd time]]></title>
+         <link>https://www.cbc.ca/sports/basketball/cp-male-athlete-of-year-shai-gilgeous-alexander-9.7476315?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/172f89cd-f1a4-457c-8488-0378b1a5a592,1798558018968/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C166%2C3000%2C1687%29%3B' alt='A basketball player dribbles the ball.' width='620' height='349' title='NEW YORK, NEW YORK - NOVEMBER 30: Shai Gilgeous-Alexander #2 of the Oklahoma City Thunder in action during the game against the Brooklyn Nets at Barclays Center on November 30, 2026 in the Brooklyn borough of New York City. The Thunder won 109-101. NOTE TO USER: User expressly acknowledges and agrees that, by downloading and or using this photograph, User is consenting to the terms and conditions of the Getty Images License Agreement.  (Photo by Sarah Stier/Getty Images)'/><p>Shai Gilgeous-Alexander was voted The Canadian Press male athlete of the year on Tuesday, making the Oklahoma Thunder star only the sixth person in the award's 94-year history to win it three or more times.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 10:34:25 EST</pubDate>
+         <category>Sports/Basketball</category>
+         <guid isPermaLink="false">9.7476315</guid>
+         <dc:creator>John Chidley-Hill</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA['I felt distraught': U.S. strikes on Cuba leave Ontarians worried about what's next]]></title>
+         <link>https://www.cbc.ca/news/canada/kitchener-waterloo/u-s-strikes-cuba-ontario-worried-9.7476481?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/3f889d8b-8756-4a92-a745-60e669eaaaa2,1798568004058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C2048%2C1152%29%3B' alt='Photo Jennifer with a frail Cuban man.' width='620' height='349' title='Jennifer Raymer is director of Together for Cuba, a London-based humanitarian organization that has spent nearly 12 years delivering medical supplies, food and other essentials to the island.'/><p>The U.S. military strikes on Cuba have prompted a mixed response from people across Ontario, with some seeing it as a chance for political change while others fear it will create more conflict.</p>]]></description>
+         <pubDate>Tue, 29 Dec 2026 14:23:30 EST</pubDate>
+         <category>News/Canada/Kitchener-Waterloo</category>
+         <guid isPermaLink="false">9.7476481</guid>
+         <dc:creator>Diego Pizarro</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
    </channel>
 </rss>
