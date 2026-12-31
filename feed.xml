@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 31 Dec 2026 14:13:46 EST</lastBuildDate>
+      <lastBuildDate>Thu, 31 Dec 2026 17:02:46 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7478076</guid>
          <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Man dead after being found unresponsive at Hydro One substation]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/hydro-one-substation-man-dead-9.7478612?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/5297b991-e9cd-4f64-be9e-3da8b2d013f8,1798754027185/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A red fire truck and emergency vehicles, with people in neon green emergency clothes, stand outside a hydro power station.' width='620' height='349' title='Emergency crews were called to the Hydro One substation in the city&apos;s east end early Thursday afternoon.'/><p>A man is dead after being found unresponsive at a Hydro One substation in the city's east end Thursday, Toronto police say.</p>]]></description>
+         <pubDate>Thu, 31 Dec 2026 17:02:46 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7478612</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -207,17 +217,6 @@
          <pubDate>Wed, 30 Dec 2026 12:43:52 EST</pubDate>
          <category>Sports/Paralympics</category>
          <guid isPermaLink="false">9.7477287</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Here's why these high school students in Brampton, Ont. are repurposing soap bars]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/brampton-high-school-students-repurposing-soap-bars-for-the-homeless-9.7461634?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/2c9ed9ea-0e03-456d-b2fd-efb936400c36,1797353217256/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B' alt='Two boys are working in a kitchen.' width='620' height='349' title='Pratim Singh and Humdaan Waheed are the founders of Relavco, a company that repurposes used soap to provide to the homeless.'/><p>Two high school students have teamed up to create Relavco, a company that is working to get soap bars into the hands of people who are unhoused.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 05:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7461634</guid>
-         <dc:creator>Dana Roberts</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
