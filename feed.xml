@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 31 Dec 2026 04:00:00 EST</lastBuildDate>
+      <lastBuildDate>Thu, 31 Dec 2026 05:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -20,6 +20,17 @@
          <pubDate>Thu, 31 Dec 2026 04:00:00 EST</pubDate>
          <guid isPermaLink="false">9.7476693</guid>
          <dc:type>video</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[The new year could bring big changes to the city’s heritage landscape]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/heritage-homes-ontario-development-demolition-9.7476502?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/0b7ffc0b-37a3-46c6-aff3-40a514be7573,1798566758974/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B' alt='Heritage architect Michael McClelland says the province is making a big mistake, by forcing municipalities to purge the heritage lists on Jan. 1. He says paving the way for developers to remove heritage homes will damage the city culturally and do li' width='620' height='349' title='Heritage architect Michael McClelland says the province is making a big mistake, by forcing municipalities to purge the heritage lists on Jan. 1. He says paving the way for developers to remove heritage homes will damage the city culturally and do little to solve the housing crisis.'/><p>At midnight on Jan. 1, thousands of historic Toronto properties will lose some of the protections that shield them from demolition.</p>]]></description>
+         <pubDate>Thu, 31 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7476502</guid>
+         <dc:creator>Michael Smee</dc:creator>
+         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
@@ -207,16 +218,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7471161</guid>
          <dc:creator>Shawn Jeffords</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Police investigating homicide after 64-year-old man found dead in Scarborough]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/gary-wells-homicide-investigation-toronto-police-9.7476429?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/e286b0f2-347d-42af-85bd-0a7a14840493,1798561468222/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B' alt='Grainy photo of a man with white hari' width='620' height='349' title='Gary Wells was found dead on Dec. 26, 2026 and has been identified as Toronto&apos;s 40th homicide victim of the year, police said.'/><p>Toronto police are investigating a homicide after a 64-year-old man was found dead in Scarborough on Saturday.</p>]]></description>
-         <pubDate>Tue, 29 Dec 2026 11:35:11 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7476429</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
