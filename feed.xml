@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 31 Dec 2026 12:46:32 EST</lastBuildDate>
+      <lastBuildDate>Thu, 31 Dec 2026 13:28:24 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7478076</guid>
          <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Some GTA regions will have higher electricity bills in the new year. Here's what you need to know]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/electricity-bills-going-up-ontario-new-year-9.7478329?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1230151f-3be5-4e13-8011-7caa51ac0780,1793913607066/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='ELECTRICITY' width='620' height='349' title='Budget 2026 commits the federal government to spend more than $50 billion in &quot;bold and ambitious measures.&quot;'/><p>Several regions across the Greater Toronto Area and southern Ontario will have higher electricity bills starting in the new year, as distributor Alectra Utilities changes its rate structure.</p>]]></description>
+         <pubDate>Thu, 31 Dec 2026 13:12:54 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7478329</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -208,17 +218,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7461634</guid>
          <dc:creator>Dana Roberts</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Man taken to hospital after electronic charger burns him on Toronto-bound United flight]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/united-flight-ohare-airport-electronic-charger-9.7476929?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1d17e0f8-aeaf-47d5-a0dc-580c11e6a820,1798601697782/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C213%2C6000%2C3375%29%3B' alt='A white airplane sits horizontally with the blue letters reading &quot;UNITED&quot; on the side.' width='620' height='349' title='FILE - A United Airlines jet begins to taxi at O&apos;Hara International Airport in Chicago, May 29, 2025. (AP Photo/Gene J. Puskar, File)'/><p>A man has been taken to hospital after sustaining burns from an electronic charging device on a Toronto-bound United flight at Chicago's O'Hare airport on Tuesday night.</p>]]></description>
-         <pubDate>Tue, 29 Dec 2026 22:58:04 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7476929</guid>
-         <dc:creator>Eleanor Yuneun Park</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
