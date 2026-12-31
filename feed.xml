@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Wed, 30 Dec 2026 19:39:35 EST</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 20:55:42 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,16 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7477386</guid>
          <dc:creator>Isha Bhargava</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Man charged with 2nd-degree murder after 64-year-old found dead in Scarborough]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/gary-wells-homicide-arrest-toronto-police-9.7477805?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/e286b0f2-347d-42af-85bd-0a7a14840493,1798561468222/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B' alt='Grainy photo of a man with white hari' width='620' height='349' title='Gary Wells was found dead on Dec. 26, 2026 and has been identified as Toronto&apos;s 40th homicide victim of the year, police said.'/><p>A Toronto man has been charged with second-degree murder after a 64-year-old man was found dead in Scarborough on Boxing Day.</p>]]></description>
+         <pubDate>Wed, 30 Dec 2026 20:55:42 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477805</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -211,17 +221,6 @@
          <category>Sports/Basketball</category>
          <guid isPermaLink="false">9.7476315</guid>
          <dc:creator>John Chidley-Hill</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA['I felt distraught': U.S. strikes on Cuba leave Ontarians worried about what's next]]></title>
-         <link>https://www.cbc.ca/news/canada/kitchener-waterloo/u-s-strikes-cuba-ontario-worried-9.7476481?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/3f889d8b-8756-4a92-a745-60e669eaaaa2,1798568004058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C2048%2C1152%29%3B' alt='Photo Jennifer with a frail Cuban man.' width='620' height='349' title='Jennifer Raymer is director of Together for Cuba, a London-based humanitarian organization that has spent nearly 12 years delivering medical supplies, food and other essentials to the island.'/><p>The U.S. military strikes on Cuba have prompted a mixed response from people across Ontario, with some seeing it as a chance for political change while others fear it will create more conflict.</p>]]></description>
-         <pubDate>Tue, 29 Dec 2026 14:23:30 EST</pubDate>
-         <category>News/Canada/Kitchener-Waterloo</category>
-         <guid isPermaLink="false">9.7476481</guid>
-         <dc:creator>Diego Pizarro</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
