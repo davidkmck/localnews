@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 31 Dec 2026 07:15:14 EST</lastBuildDate>
+      <lastBuildDate>Thu, 31 Dec 2026 08:09:54 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -41,6 +41,17 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7456421</guid>
          <dc:creator>Olivia Piercey</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[A look back at Toronto's biggest stories in 2026]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/top-stories-toronto-ontario-2026-9.7467603?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/b43022c9-bc1e-4f52-ba0a-8396bfc35214,1797612556775/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B' alt='A collage of three photos of water being used to melt a large ice tower in a parking lot, Cristiano Ronaldo preparing to kick a ball and a crowd gathered around Mayor Olivia Chow.' width='620' height='349' title='A look back at some of the biggest stories of 2026 in Toronto, including the city melting the ice installation promoting Drake&apos;s newest album, Cristiano Ronaldo playing at the FIFA World Cup and Olivia Chow&apos;s victory in the municipal election.'/><p>Take a step back to review some of the biggest stories CBC Toronto has covered this year.</p>]]></description>
+         <pubDate>Sat, 26 Dec 2026 05:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7467603</guid>
+         <dc:creator>Arrthy Thayaparan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -207,17 +218,6 @@
          <category>Radio/As It Happens</category>
          <guid isPermaLink="false">9.7476686</guid>
          <dc:creator>Catherine Zhu</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Finance minister urges Ontario municipalities to rein in their spending]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/bethlenfalvy-year-end-interview-9.7471161?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/7266909a-8e6e-4f6b-b524-319eb51c7478,1797896657568/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C354%2C6801%2C3825%29%3B' alt='A man in a suit points up in the air.' width='620' height='349' title='Finance minister Peter Bethlenfalvy points to the gallery after tabling the provincial budget, at Queen’s Park, in Toronto, on March 26, 2026. Bethlenfalvy says the 2027 spring budget will be &apos;prudent&apos;, and is urging municipalities across Ontario to &apos;tighten their belts&apos; when it comes to their spending.'/><p>Ontario’s finance minister says Toronto, and all municipalities, will need to "tighten their belts" in the new year as the province signals there will be no new aid coming from the province.</p>]]></description>
-         <pubDate>Tue, 29 Dec 2026 04:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7471161</guid>
-         <dc:creator>Shawn Jeffords</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
