@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 31 Dec 2026 17:02:46 EST</lastBuildDate>
+      <lastBuildDate>Thu, 31 Dec 2026 18:51:51 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -25,12 +25,12 @@
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
       <item>
-         <title><![CDATA[Man dead after being found unresponsive at Hydro One substation]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/hydro-one-substation-man-dead-9.7478612?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/5297b991-e9cd-4f64-be9e-3da8b2d013f8,1798754027185/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A red fire truck and emergency vehicles, with people in neon green emergency clothes, stand outside a hydro power station.' width='620' height='349' title='Emergency crews were called to the Hydro One substation in the city&apos;s east end early Thursday afternoon.'/><p>A man is dead after being found unresponsive at a Hydro One substation in the city's east end Thursday, Toronto police say.</p>]]></description>
-         <pubDate>Thu, 31 Dec 2026 17:02:46 EST</pubDate>
+         <title><![CDATA[Man dead after industrial accident at construction site: police]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/man-dead-etobicoke-industrial-accident-construction-site-9.7478722?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/7536bb0e-6bf7-422d-bc44-d8d50e05a4d7,1798758277972/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1071%2C5712%2C3213%29%3B' alt='Flashing emergency lights from Toronto fire stand in front of a construction site, with caution tape sectioning off an accident scene.' width='620' height='349' title='Police say they responded to calls of an accident at a residential construction site in Etobicoke at around 5:00 p.m.'/><p>A man is dead after an industrial accident at a residential construction site Thursday evening, police say.</p>]]></description>
+         <pubDate>Thu, 31 Dec 2026 18:28:26 EST</pubDate>
          <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7478612</guid>
+         <guid isPermaLink="false">9.7478722</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -41,6 +41,16 @@
          <pubDate>Thu, 31 Dec 2026 13:12:54 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7478329</guid>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Man dead after being found unresponsive at Hydro One substation]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/hydro-one-substation-man-dead-9.7478612?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/5297b991-e9cd-4f64-be9e-3da8b2d013f8,1798754027185/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='A red fire truck and emergency vehicles, with people in neon green emergency clothes, stand outside a hydro power station.' width='620' height='349' title='Emergency crews were called to the Hydro One substation in the city&apos;s east end early Thursday afternoon.'/><p>A man is dead after being found unresponsive at a Hydro One substation in the city's east end Thursday, Toronto police say.</p>]]></description>
+         <pubDate>Thu, 31 Dec 2026 17:02:46 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7478612</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -207,16 +217,6 @@
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7475681</guid>
          <dc:creator>Isaac Callan</dc:creator>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Ontario para hockey veteran Adam Dixon retires after Canadian-record 277 international games]]></title>
-         <link>https://www.cbc.ca/sports/paralympics/adam-dixon-retirement-para-hockey-9.7477287?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/47e2d762-82be-4dac-8c7e-d359e0e529bc,1772211353788/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C301%2C6000%2C3375%29%3B' alt='Canadian male Para hockey player.' width='620' height='349' title='Adam Dixon scored for Canada in Paralympic tuneup game against Italy on Friday. '/><p>Adam Dixon has announced his retirement from international Para hockey after a 20-year career that saw him set a Canadian record for international games played.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 12:43:52 EST</pubDate>
-         <category>Sports/Paralympics</category>
-         <guid isPermaLink="false">9.7477287</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
