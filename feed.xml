@@ -6,13 +6,35 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Thu, 31 Dec 2026 20:18:41 EST</lastBuildDate>
+      <lastBuildDate>Fri, 01 Jan 2027 04:00:00 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Heading out on New Year's Day? Here's what's open in Toronto]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/toronto-new-year-s-day-open-closed-9.7477376?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/2cd0a3e0-2474-444d-8782-22199a88bd9e,1798657421844/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6144%2C3456%29%3B' alt='Aerial (drone) images of the CN Tower at sunset and dusk on a sunny fall day. Taken Nov. 17, 2026.' width='620' height='349' title='Aerial (drone) images of the CN Tower at sunset and dusk on a sunny fall day. Taken Nov. 17, 2026.'/><p>CBC Toronto has you covered with this citywide schedule for New Year’s day.</p>]]></description>
+         <pubDate>Fri, 01 Jan 2027 04:00:00 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7477376</guid>
+         <dc:creator>Maya Fernandez</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Gordie Howe bridge: From international fight to community connector]]></title>
+         <link>https://www.cbc.ca/news/canada/windsor/gordie-howe-bridge-canada-us-open-windsor-detroit-impact-9.7478151?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/6de01292-66d7-44f8-9b73-e22b1e2f2b8a,1798741787575/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Bridge over the detroit river on a clear day' width='620' height='349' title='A drone shot of the Gordie Howe International Bridge linking Windsor, Ont., and Detroit, Mich., before it opened to international traffic this past summer.'/><p>The international saga started as the sun was setting on Feb. 9. In a social media post that came seemingly out of nowhere, the U.S. president threatened to block the opening of the new, multibillion-dollar Gordie Howe bridge — funded by Canadian taxpayers — connecting the American rust belt to Canada's manufacturing heartland.</p>]]></description>
+         <pubDate>Fri, 01 Jan 2027 04:00:00 EST</pubDate>
+         <category>News/Canada/Windsor</category>
+         <guid isPermaLink="false">9.7478151</guid>
+         <dc:creator>Emma Loop</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Here's what's happening in Toronto on New Year's Eve]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/new-year-s-eve-toronto-events-9.7478076?cmp=rss</link>
@@ -196,27 +218,6 @@
          <pubDate>Wed, 30 Dec 2026 08:40:38 EST</pubDate>
          <category>News/Canada/Toronto</category>
          <guid isPermaLink="false">9.7477011</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Woman dead following 2-vehicle collision on Highway 401 in Bowmanville, Ont.]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/fatal-401-collision-durham-9.7477077?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/f21bd33c-3c1a-4a31-ad8e-5bbe85a3b7c2,1798642354445/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Two vechicles damaged and parked in two highway lanes after a fatal collision in the Durham Region.' width='620' height='349' title='At least three people were taken to hospital with non-life threatening injuries, according to police but they did not say exactly how many people were injured.'/><p>A woman is dead following a two-vehicle collision on Highway 401 in Bowmanville, Ont., Wednesday morning.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 10:16:22 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7477077</guid>
-         <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Metrolinx piloting cameras to spot fare evasion and co-ordinate enforcement blitzes]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/metrolinx-fare-enforcement-cameras-9.7475681?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1077767d-e08b-4334-aaa4-11bd32630b79,1798474857356/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C251%2C4810%2C2705%29%3B' alt='A group of people walk across the road in Toronto. In the background, a green GO Train departs the city.' width='620' height='349' title='Trains depart from Union Station, in Toronto, on June 22, 2026.'/><p>Metrolinx CEO Michael Lindsay says the agency is in the midst of an overhaul of how its fare technology works. Among the changes is a move to use anonymized cameras to create a "heat map" of which stations are worst for fare dodging on the GO Transit network.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 05:00:00 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7475681</guid>
-         <dc:creator>Isaac Callan</dc:creator>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
