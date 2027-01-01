@@ -6,13 +6,24 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Fri, 01 Jan 2027 04:00:00 EST</lastBuildDate>
+      <lastBuildDate>Fri, 01 Jan 2027 12:22:40 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
          <url>https://www.cbc.ca/rss/image/cbc_144.gif</url>
          <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       </image>
+      <item>
+         <title><![CDATA[Zebra on the loose in Hamilton, public should keep distance: police]]></title>
+         <link>https://www.cbc.ca/news/canada/hamilton/zebra-on-the-loose-new-year-s-day-flamborough-9.7478954?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/1.3416063,1453499387000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C29%2C817%2C459%29%3B' alt='' width='620' height='349' title='The question of why zebras have stripes has puzzled scientists for over a century.'/><p>A zebra escaped from a horse facility on Thursday and is at large in rural Flamborough, Hamilton police said Friday.</p>]]></description>
+         <pubDate>Fri, 01 Jan 2027 12:22:40 EST</pubDate>
+         <category>News/Canada/Hamilton</category>
+         <guid isPermaLink="false">9.7478954</guid>
+         <dc:creator>Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
       <item>
          <title><![CDATA[Heading out on New Year's Day? Here's what's open in Toronto]]></title>
          <link>https://www.cbc.ca/news/canada/toronto/toronto-new-year-s-day-open-closed-9.7477376?cmp=rss</link>
@@ -209,16 +220,6 @@
          <pubDate>Wed, 30 Dec 2026 13:35:41 EST</pubDate>
          <guid isPermaLink="false">9.7477334</guid>
          <dc:type>video</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Canadian man killed in Mexico was Ontario university student, school confirms]]></title>
-         <link>https://www.cbc.ca/news/canada/toronto/ontario-student-canadian-man-killed-mexico-9.7477011?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/1758c269-d602-4914-9bad-ae8c3093e7f3,1798637349313/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C893%2C502%29%3B' alt='A photo of Jordan De Leur pulled from the Go Fund Me supporting his family in seeking justice.' width='620' height='349' title='Ontario Tech University confirmed the deceased was Jordan De Leur,  a third-year nuclear engineering student studying at the Oshawa, Ont., school.'/><p>Authorities in Mexico say three Canadians were arrested on suspicion of murder in the death of a Canadian man at a hotel in the state of Quintana Roo. Social media posts and an online fundraiser identify the victim as Jordan De Leur, a student at Ontario Tech University.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 08:40:38 EST</pubDate>
-         <category>News/Canada/Toronto</category>
-         <guid isPermaLink="false">9.7477011</guid>
-         <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
