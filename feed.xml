@@ -6,7 +6,7 @@
       <link>https://www.cbc.ca/news/canada/toronto/?cmp=rss</link>
       <copyright><![CDATA[Copyright: (C) Canadian Broadcasting Corporation, http://www.cbc.ca/aboutcbc/discover/termsofuse.html#Rss]]></copyright>
       <docs><![CDATA[https://www.cbc.ca/rss]]></docs>
-      <lastBuildDate>Fri, 01 Jan 2027 20:43:56 EST</lastBuildDate>
+      <lastBuildDate>Fri, 01 Jan 2027 22:14:47 EST</lastBuildDate>
       <atom:link href="https://www.cbc.ca/webfeed/rss/rss-canada-toronto" rel="self" type="application/rss+xml"/>
       <image>
          <title><![CDATA[CBC | Toronto News]]></title>
@@ -21,6 +21,16 @@
          <category>News/Canada/Hamilton</category>
          <guid isPermaLink="false">9.7478954</guid>
          <dc:creator>Jenna Olsen, Linus Mulherin</dc:creator>
+         <dc:type>story</dc:type>
+         <dc:rights>Syndication Allowed</dc:rights>
+      </item>
+      <item>
+         <title><![CDATA[Doug Ford says there was a deadly home invasion on New Year's Eve]]></title>
+         <link>https://www.cbc.ca/news/canada/toronto/doug-ford-says-there-was-a-deadly-home-invasion-new-years-eve-9.7479161?cmp=rss</link>
+         <description><![CDATA[<img src='https://i.cbc.ca/ais/c8079706-b9de-4851-a53b-0461796b6a30,1798675722813/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C196%2C4000%2C2250%29%3B' alt='A man looks off-camera.' width='620' height='349' title='Premier Doug Ford holds a press conference at the Emil V. Kolb Centre in Mississauga, Ont., on Wednesday, Dec. 30, 2026. THE CANADIAN PRESS/Laura Proctor'/><p>Ford posted on social media Friday that the death happened in the community of Bewdley, which is about 50 kilometres northeast of Oshawa.</p>]]></description>
+         <pubDate>Fri, 01 Jan 2027 22:14:47 EST</pubDate>
+         <category>News/Canada/Toronto</category>
+         <guid isPermaLink="false">9.7479161</guid>
          <dc:type>story</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
@@ -211,15 +221,6 @@
          <guid isPermaLink="false">9.7476471</guid>
          <dc:creator>Linus Mulherin</dc:creator>
          <dc:type>story</dc:type>
-         <dc:rights>Syndication Allowed</dc:rights>
-      </item>
-      <item>
-         <title><![CDATA[Ford's year in review: Spending scandals, private jets and a polling reality check]]></title>
-         <link>https://www.cbc.ca/player/play/9.7477334?cmp=rss</link>
-         <description><![CDATA[<img src='https://i.cbc.ca/ais/7ca10b34-10cc-4fbd-b99d-40a3aa8b5fde,1794327732341/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1920%2C1080%29%3B' alt='Doug Ford' width='620' height='349' title=''/><p>Three political strategists weigh in on the year in Ontario provincial politics, including Premier Doug Ford's major moments, new tariffs rolling in, and the selection of a new Liberal leader.</p>]]></description>
-         <pubDate>Wed, 30 Dec 2026 13:35:41 EST</pubDate>
-         <guid isPermaLink="false">9.7477334</guid>
-         <dc:type>video</dc:type>
          <dc:rights>Syndication Allowed</dc:rights>
       </item>
    </channel>
